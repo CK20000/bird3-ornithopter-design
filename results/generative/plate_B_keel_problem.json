@@ -1,0 +1,304 @@
+{
+ "title": "B: generative keel (gearbox centre plate), CFRP 1.5 mm; plate coords = B-frame x (fwd), z (up)",
+ "outline": [
+  [
+   -32,
+   -40
+  ],
+  [
+   37,
+   -40
+  ],
+  [
+   37,
+   30
+  ],
+  [
+   28,
+   37
+  ],
+  [
+   -28,
+   37
+  ],
+  [
+   -32,
+   30
+  ]
+ ],
+ "holes": [
+  {
+   "name": "Crank",
+   "y": 0.0,
+   "z": 0.0,
+   "d": 7.0,
+   "ring": 2.5
+  },
+  {
+   "name": "Idler",
+   "y": 11.7,
+   "z": -20.265,
+   "d": 5.0,
+   "ring": 2.0
+  },
+  {
+   "name": "MotorBoss",
+   "y": 11.7,
+   "z": -26.715,
+   "d": 7.0,
+   "ring": 1.2
+  },
+  {
+   "name": "StandoffF",
+   "y": 27.0,
+   "z": -22.0,
+   "d": 2.2,
+   "ring": 1.8
+  },
+  {
+   "name": "StandoffR",
+   "y": -16.0,
+   "z": -20.0,
+   "d": 2.2,
+   "ring": 1.8
+  },
+  {
+   "name": "TabF",
+   "y": 23.0,
+   "z": 34.0,
+   "d": 1.0,
+   "ring": 2.2
+  },
+  {
+   "name": "TabR",
+   "y": -23.0,
+   "z": 34.0,
+   "d": 1.0,
+   "ring": 2.2
+  },
+  {
+   "name": "MountF",
+   "y": 34.0,
+   "z": -6.0,
+   "d": 2.2,
+   "ring": 2.0
+  },
+  {
+   "name": "MountR",
+   "y": -29.0,
+   "z": -6.0,
+   "d": 2.2,
+   "ring": 2.0
+  },
+  {
+   "name": "MotorM1",
+   "y": 17.3569,
+   "z": -21.0581,
+   "d": 2.2,
+   "ring": 1.5
+  },
+  {
+   "name": "MotorM2",
+   "y": 6.0431,
+   "z": -21.0581,
+   "d": 2.2,
+   "ring": 1.5
+  },
+  {
+   "name": "MotorM3",
+   "y": 6.0431,
+   "z": -32.3719,
+   "d": 2.2,
+   "ring": 1.5
+  },
+  {
+   "name": "MotorM4",
+   "y": 17.3569,
+   "z": -32.3719,
+   "d": 2.2,
+   "ring": 1.5
+  }
+ ],
+ "supports": [
+  "MountF",
+  "MountR"
+ ],
+ "load_cases": [
+  {
+   "name": "crank 180 deg, rod force +90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "Crank",
+     "fy": 62.04,
+     "fz": 180.76
+    },
+    {
+     "hole": "TabF",
+     "fy": -19.52,
+     "fz": -70.63
+    },
+    {
+     "hole": "TabR",
+     "fy": -19.52,
+     "fz": -70.63
+    },
+    {
+     "hole": "Idler",
+     "fy": -22.5,
+     "fz": -15.2
+    },
+    {
+     "hole": "StandoffF",
+     "fy": -10.15,
+     "fz": -2.55
+    },
+    {
+     "hole": "StandoffR",
+     "fy": -10.15,
+     "fz": -2.55
+    },
+    {
+     "hole": "MotorBoss",
+     "fy": 19.8,
+     "fz": -7.2
+    }
+   ]
+  },
+  {
+   "name": "crank 0 deg, rod force -70 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "Crank",
+     "fy": 53.37,
+     "fz": -91.7
+    },
+    {
+     "hole": "TabF",
+     "fy": -15.18,
+     "fz": 56.6
+    },
+    {
+     "hole": "TabR",
+     "fy": -15.18,
+     "fz": 56.6
+    },
+    {
+     "hole": "Idler",
+     "fy": -22.5,
+     "fz": -15.2
+    },
+    {
+     "hole": "StandoffF",
+     "fy": -10.15,
+     "fz": -2.55
+    },
+    {
+     "hole": "StandoffR",
+     "fy": -10.15,
+     "fz": -2.55
+    },
+    {
+     "hole": "MotorBoss",
+     "fy": 19.8,
+     "fz": -7.2
+    }
+   ]
+  },
+  {
+   "name": "crank 90 deg, rod force +50 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "Crank",
+     "fy": 23.0,
+     "fz": 111.35
+    },
+    {
+     "hole": "TabF",
+     "fy": 0.0,
+     "fz": -41.93
+    },
+    {
+     "hole": "TabR",
+     "fy": 0.0,
+     "fz": -41.93
+    },
+    {
+     "hole": "Idler",
+     "fy": -22.5,
+     "fz": -15.2
+    },
+    {
+     "hole": "StandoffF",
+     "fy": -10.15,
+     "fz": -2.55
+    },
+    {
+     "hole": "StandoffR",
+     "fy": -10.15,
+     "fz": -2.55
+    },
+    {
+     "hole": "MotorBoss",
+     "fy": 19.8,
+     "fz": -7.2
+    }
+   ]
+  },
+  {
+   "name": "crank 270 deg, rod force -50 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "Crank",
+     "fy": 23.0,
+     "fz": -65.48
+    },
+    {
+     "hole": "TabF",
+     "fy": 0.0,
+     "fz": 46.49
+    },
+    {
+     "hole": "TabR",
+     "fy": 0.0,
+     "fz": 46.49
+    },
+    {
+     "hole": "Idler",
+     "fy": -22.5,
+     "fz": -15.2
+    },
+    {
+     "hole": "StandoffF",
+     "fy": -10.15,
+     "fz": -2.55
+    },
+    {
+     "hole": "StandoffR",
+     "fy": -10.15,
+     "fz": -2.55
+    },
+    {
+     "hole": "MotorBoss",
+     "fy": 19.8,
+     "fz": -7.2
+    }
+   ]
+  }
+ ],
+ "element": 0.5,
+ "volume_fraction": 0.25,
+ "filter_radius": 1.5,
+ "penalty": 3,
+ "iterations": 90,
+ "min_pocket_area": 10,
+ "pocket_offset": 0.6,
+ "corner_radius": 1.0,
+ "rim": 0,
+ "material_outline": true,
+ "close_radius": 1.2,
+ "open_radius": 0.6
+}

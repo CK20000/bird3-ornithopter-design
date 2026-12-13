@@ -1,0 +1,6 @@
+bird3 ornithopter design
+Copyright 2026 Chanu Kalubowila
+
+Hardware, CAD and documentation are licensed under CERN-OHL-S-2.0 (LICENSE).
+Firmware in firmware/ is licensed under Apache-2.0 (firmware/LICENSE).
+Third-party sources in firmware/vendor.zip keep their own licenses.

@@ -1,0 +1,521 @@
+{
+ "schema": 1,
+ "board": "pcb\\bird3_fc.kicad_pcb",
+ "board_sha256": "97c385ec58adf82142d66ec84103b618e206c43db582950ba265c7136460b835",
+ "checker_version": "0.1.0",
+ "generated": "2026-12-13T19:37:54+05:30",
+ "complete": true,
+ "checks_missing": [
+  "E21"
+ ],
+ "limits_from": "bench/frozen/knowledge_snapshot",
+ "judge_inputs": {
+  "classes": null,
+  "classes_sha256": null,
+  "currents": null,
+  "currents_sha256": null,
+  "planes": null,
+  "planes_sha256": null,
+  "pins": null,
+  "pins_sha256": null,
+  "reference": null
+ },
+ "kicad": {
+  "errors": 0,
+  "errors_by_type": {},
+  "scored_errors": 0,
+  "unconnected": 24,
+  "unconnected_by_net": {
+   "+3V3": 1,
+   "/ADC_SPARE": 1,
+   "/BUZZER": 1,
+   "/CURR_SENSE": 1,
+   "/ESC_SIG": 1,
+   "/FLASH_CS": 1,
+   "/GPS_RX": 1,
+   "/GPS_TX": 1,
+   "/I2C1_SCL": 3,
+   "/I2C1_SDA": 2,
+   "/IMU2_MOSI": 1,
+   "/LED2": 1,
+   "/LED_STRIP": 1,
+   "/NRST": 1,
+   "/SERVO_SENSE": 2,
+   "/SWCLK": 1,
+   "/SWDIO": 1,
+   "/UART3_RX": 1,
+   "Net-(J1-Pin_1)": 1,
+   "Net-(J2-Pin_1)": 1
+  },
+  "parity": 0,
+  "warnings": 14,
+  "zones": 4,
+  "zones_filled": 4,
+  "version": "9.0.6",
+  "capped": {
+   "unconnected": false,
+   "types": []
+  },
+  "unconnected_counted": 24,
+  "unconnected_by_net_from": "KiCad's list",
+  "judged_under": "pcb\\bird3_fc.kicad_pcb"
+ },
+ "planes": {
+  "plane_layers": [
+   "In1.Cu"
+  ],
+  "source": "measured on the judged board (no judge input planes.json)",
+  "measured_here": {
+   "F.Cu": {
+    "ground_share_of_outline": 0.0,
+    "ground_share_of_fillable": 0.0,
+    "signal_track_share": 0.5342,
+    "meets_definition": false
+   },
+   "In1.Cu": {
+    "ground_share_of_outline": 0.8476,
+    "ground_share_of_fillable": 0.8476,
+    "signal_track_share": 0.0,
+    "meets_definition": true
+   },
+   "In2.Cu": {
+    "ground_share_of_outline": 0.0,
+    "ground_share_of_fillable": 0.0,
+    "signal_track_share": 0.0,
+    "meets_definition": false
+   },
+   "B.Cu": {
+    "ground_share_of_outline": 0.0,
+    "ground_share_of_fillable": 0.0,
+    "signal_track_share": 0.4658,
+    "meets_definition": false
+   }
+  },
+  "below_definition": [],
+  "findings": [],
+  "union": [
+   "In1.Cu"
+  ],
+  "union_adds": [],
+  "pieces_here": {
+   "F.Cu": {
+    "ground_pieces": 0,
+    "largest_piece_share": 0.0,
+    "largest_piece_mm2": 0.0,
+    "plane_in_one_piece": false
+   },
+   "In1.Cu": {
+    "ground_pieces": 1,
+    "largest_piece_share": 0.8476,
+    "largest_piece_mm2": 1091.946,
+    "plane_in_one_piece": true
+   },
+   "In2.Cu": {
+    "ground_pieces": 0,
+    "largest_piece_share": 0.0,
+    "largest_piece_mm2": 0.0,
+    "plane_in_one_piece": false
+   },
+   "B.Cu": {
+    "ground_pieces": 0,
+    "largest_piece_share": 0.0,
+    "largest_piece_mm2": 0.0,
+    "plane_in_one_piece": false
+   }
+  },
+  "union_is": "the board's set and every layer that is a ground plane on the judged board in one piece (pieces_here) - the set HR-PWR-01 and HR-SI-01 are judged with (ACCEPTANCE_NOTES N-001b); the E-checks keep plane_layers"
+ },
+ "checks": [
+  {
+   "id": "E1",
+   "name": "ground under fast nets",
+   "critical": true,
+   "applicable": false,
+   "items": [],
+   "sum_mm": 0
+  },
+  {
+   "id": "E2",
+   "name": "fast nets on layers without a reference",
+   "critical": true,
+   "applicable": false,
+   "items": [],
+   "plane_layers": [
+    "In1.Cu"
+   ],
+   "unreferenced_layers": [
+    "In1.Cu",
+    "B.Cu"
+   ],
+   "planes": {
+    "plane_layers": [
+     "In1.Cu"
+    ],
+    "source": "measured on the judged board (no judge input planes.json)",
+    "measured_here": {
+     "F.Cu": {
+      "ground_share_of_outline": 0.0,
+      "ground_share_of_fillable": 0.0,
+      "signal_track_share": 0.5342,
+      "meets_definition": false
+     },
+     "In1.Cu": {
+      "ground_share_of_outline": 0.8476,
+      "ground_share_of_fillable": 0.8476,
+      "signal_track_share": 0.0,
+      "meets_definition": true
+     },
+     "In2.Cu": {
+      "ground_share_of_outline": 0.0,
+      "ground_share_of_fillable": 0.0,
+      "signal_track_share": 0.0,
+      "meets_definition": false
+     },
+     "B.Cu": {
+      "ground_share_of_outline": 0.0,
+      "ground_share_of_fillable": 0.0,
+      "signal_track_share": 0.4658,
+      "meets_definition": false
+     }
+    },
+    "below_definition": [],
+    "findings": []
+   }
+  },
+  {
+   "id": "E3",
+   "name": "parallel runs on adjacent signal layers",
+   "critical": true,
+   "applicable": false,
+   "items": [],
+   "layer_pairs": [
+    [
+     "In2.Cu",
+     "B.Cu"
+    ]
+   ],
+   "runs_over_limit": []
+  },
+  {
+   "id": "E4",
+   "name": "decoupling distance",
+   "critical": false,
+   "applicable": false,
+   "items": [],
+   "pairs": [],
+   "pin_types_from": "the board file, else the decoupling list"
+  },
+  {
+   "id": "E5",
+   "name": "crystal",
+   "critical": true,
+   "applicable": false,
+   "items": []
+  },
+  {
+   "id": "E6",
+   "name": "sensitive parts away from noisy copper",
+   "critical": false,
+   "applicable": false,
+   "items": [],
+   "sensitive_parts": [],
+   "noisy_items": []
+  },
+  {
+   "id": "E7",
+   "name": "converter switch node and hot loop",
+   "critical": false,
+   "applicable": false,
+   "items": []
+  },
+  {
+   "id": "E8",
+   "name": "commutation loop",
+   "critical": true,
+   "applicable": false,
+   "items": [],
+   "definition": "nearest capacitor: smallest sum of the centre distances capacitor+ to high-side drain and low-side source to capacitor-; path: copper of the three nets from pad to pad, zone fills and via barrels included, the way through the parts not counted"
+  },
+  {
+   "id": "E9",
+   "name": "Kelvin sense",
+   "critical": true,
+   "applicable": false,
+   "items": [],
+   "definition": "sense track: tracks from the shunt's pad to the part that picks the voltage up and on to the amplifier pin; gap of the pair copper to copper, projected; distance to power copper on the track's own layers"
+  },
+  {
+   "id": "E10",
+   "name": "track width for the current",
+   "critical": true,
+   "applicable": false,
+   "items": [],
+   "neck_current": "sides",
+   "definition": "current of a track piece: the net's current, or for a bridge the smaller sum of the pad currents on its two sides (N-011; a joint is counted once, N-011b); width from bench/reference_calc.py with the plane of N-010; zone fills by their necks"
+  },
+  {
+   "id": "E11",
+   "name": "vias for the current",
+   "critical": false,
+   "applicable": false,
+   "items": [],
+   "groups_without_current": 0,
+   "definition": "group: vias of the net within 2 mm of each other, chained, when they are the only way between two parts of the net: the current is what falls apart when the group is taken out (N-011). Vias that are one of several ways share the current (N-019c): a piece of copper (what hangs together without a via) is taken out, all vias that join it to one part of what is left are one group, at any distance, with the smaller pad-current sum of the two sides. A group that carries nothing is no item"
+  },
+  {
+   "id": "E12",
+   "name": "power rail in one piece",
+   "critical": true,
+   "applicable": false,
+   "items": [],
+   "regions": [],
+   "power_layers": [],
+   "power_layers_from": "the board itself: inner layers with supply zones of two or more nets, supply nets from the judge input classes.json (N-021a) - never from a layer plan",
+   "note": "not applicable: no inner layer carries supply zones of two or more nets"
+  },
+  {
+   "id": "E13",
+   "name": "ground pours on signal layers",
+   "critical": false,
+   "applicable": false,
+   "items": [],
+   "signal_layers": [
+    "F.Cu",
+    "B.Cu"
+   ]
+  },
+  {
+   "id": "E14",
+   "name": "return via at a layer change",
+   "critical": false,
+   "applicable": false,
+   "items": [],
+   "by_class": {},
+   "plane_layers": [
+    "In1.Cu"
+   ]
+  },
+  {
+   "id": "E15",
+   "name": "manufacturing",
+   "critical": false,
+   "applicable": true,
+   "items": [
+    {
+     "item": "longest run of narrow track",
+     "value": 14.871,
+     "limit": 2.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "/VBAT_SENSE on B.Cu, 0.15 mm wide; 41.79 mm of narrow track in 9 runs",
+     "narrow_mm": 41.788,
+     "runs": 9,
+     "by_net": {
+      "/VBAT_SENSE": 22.767,
+      "/VBUS_SENSE": 14.366,
+      "/HSE_OUT": 4.655
+     }
+    },
+    {
+     "item": "smallest via",
+     "value": 0.5,
+     "limit": 0.4,
+     "unit": "mm",
+     "drill_mm": 0.3,
+     "limit_drill_mm": 0.2,
+     "pass": true,
+     "note": "0.5 / 0.3 mm",
+     "vias": 138
+    },
+    {
+     "item": "vias in SMD pads",
+     "value": 1,
+     "limit": 1,
+     "unit": "vias",
+     "pass": true,
+     "note": "this is the reference",
+     "centres_inside": 0,
+     "holes_inside": 0,
+     "where": [
+      {
+       "at": [
+        92.07,
+        101.68
+       ],
+       "net": "GND",
+       "pad": "C8.2",
+       "centre_inside": false,
+       "hole_inside": false
+      }
+     ]
+    },
+    {
+     "item": "tracks below the minimum width",
+     "value": 0,
+     "limit": 0,
+     "unit": "tracks",
+     "pass": true,
+     "note": ""
+    }
+   ],
+   "narrow_runs": [
+    {
+     "net": "/VBAT_SENSE",
+     "layer": "B.Cu",
+     "length_mm": 14.871,
+     "pieces": 7,
+     "width_mm": 0.15,
+     "at": [
+      104.8,
+      93.55
+     ]
+    },
+    {
+     "net": "/VBUS_SENSE",
+     "layer": "B.Cu",
+     "length_mm": 6.034,
+     "pieces": 4,
+     "width_mm": 0.15,
+     "at": [
+      104.8,
+      108.7
+     ]
+    },
+    {
+     "net": "/HSE_OUT",
+     "layer": "F.Cu",
+     "length_mm": 4.655,
+     "pieces": 4,
+     "width_mm": 0.17,
+     "at": [
+      103.85,
+      86.01
+     ]
+    },
+    {
+     "net": "/VBAT_SENSE",
+     "layer": "F.Cu",
+     "length_mm": 3.996,
+     "pieces": 4,
+     "width_mm": 0.15,
+     "at": [
+      105.2,
+      88.15
+     ]
+    },
+    {
+     "net": "/VBUS_SENSE",
+     "layer": "F.Cu",
+     "length_mm": 3.9,
+     "pieces": 1,
+     "width_mm": 0.15,
+     "at": [
+      108.6,
+      100.35
+     ]
+    },
+    {
+     "net": "/VBUS_SENSE",
+     "layer": "B.Cu",
+     "length_mm": 3.357,
+     "pieces": 4,
+     "width_mm": 0.15,
+     "at": [
+      105.75,
+      99.55
+     ]
+    },
+    {
+     "net": "/VBAT_SENSE",
+     "layer": "F.Cu",
+     "length_mm": 2.05,
+     "pieces": 1,
+     "width_mm": 0.15,
+     "at": [
+      96.5,
+      86.9
+     ]
+    },
+    {
+     "net": "/VBAT_SENSE",
+     "layer": "B.Cu",
+     "length_mm": 1.85,
+     "pieces": 3,
+     "width_mm": 0.15,
+     "at": [
+      92.9,
+      86.2
+     ]
+    },
+    {
+     "net": "/VBUS_SENSE",
+     "layer": "F.Cu",
+     "length_mm": 1.075,
+     "pieces": 1,
+     "width_mm": 0.15,
+     "at": [
+      105.75,
+      98.47
+     ]
+    }
+   ],
+   "narrow_by_width": {
+    "0.15": {
+     "mm": 37.134,
+     "pieces": 25,
+     "longest_piece_mm": 6.223
+    },
+    "0.17": {
+     "mm": 4.656,
+     "pieces": 4,
+     "longest_piece_mm": 2.15
+    }
+   }
+  },
+  {
+   "id": "E16",
+   "name": "route quality",
+   "critical": false,
+   "applicable": false,
+   "items": []
+  },
+  {
+   "id": "E17",
+   "name": "gate-drive parts at the FET",
+   "critical": false,
+   "applicable": false,
+   "items": []
+  },
+  {
+   "id": "E18",
+   "name": "signals across a ground split",
+   "critical": false,
+   "applicable": false,
+   "items": [],
+   "definition": "reference layer: the neighbouring ground plane layer, else the neighbouring layer with the most ground fill; split: the gap between the fills of two ground nets, or a rule area that forbids the pour with ground on both sides; value: half the shortest way through the ground copper of the board from where the track leaves the ground to where it is over ground again"
+  },
+  {
+   "id": "E19",
+   "name": "switching parts under the controller",
+   "critical": false,
+   "applicable": false,
+   "items": [],
+   "note": "not applicable: the board has no main controller"
+  },
+  {
+   "id": "E20",
+   "name": "bus length targets",
+   "critical": false,
+   "applicable": false,
+   "items": [],
+   "note": "not applicable: the board has no main controller"
+  }
+ ],
+ "hard_rules": [],
+ "gate": null,
+ "totals": {
+  "items": 4,
+  "passed": 3
+ },
+ "seconds": 7.0
+}

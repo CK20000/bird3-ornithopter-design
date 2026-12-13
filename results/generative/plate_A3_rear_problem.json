@@ -1,0 +1,201 @@
+{
+ "title": "A3 (hinges at +-22 mm) rear bulkhead (crank journals + rocker bearings), CFRP 1.5 mm",
+ "outline": [
+  [
+   -30,
+   -22
+  ],
+  [
+   30,
+   -22
+  ],
+  [
+   30,
+   36
+  ],
+  [
+   -30,
+   36
+  ]
+ ],
+ "holes": [
+  {
+   "name": "CrankL",
+   "y": 8.5,
+   "z": 0,
+   "d": 8,
+   "ring": 2.0
+  },
+  {
+   "name": "CrankR",
+   "y": -8.5,
+   "z": 0,
+   "d": 8,
+   "ring": 2.0
+  },
+  {
+   "name": "RockerL",
+   "y": 22.0,
+   "z": 26.0,
+   "d": 10,
+   "ring": 1.8
+  },
+  {
+   "name": "RockerR",
+   "y": -22.0,
+   "z": 26.0,
+   "d": 10,
+   "ring": 1.8
+  },
+  {
+   "name": "Mount",
+   "y": 0,
+   "z": -18,
+   "d": 2.2,
+   "ring": 2.0
+  },
+  {
+   "name": "TieL",
+   "y": 15.0,
+   "z": -16.0,
+   "d": 2.2,
+   "ring": 1.8
+  },
+  {
+   "name": "TieR",
+   "y": -15.0,
+   "z": -16.0,
+   "d": 2.2,
+   "ring": 1.8
+  },
+  {
+   "name": "TieTop",
+   "y": 0.0,
+   "z": 31.0,
+   "d": 2.2,
+   "ring": 1.8
+  }
+ ],
+ "supports": [
+  "TieL",
+  "TieR",
+  "TieTop",
+  "Mount"
+ ],
+ "load_cases": [
+  {
+   "name": "rod 80 deg +90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "CrankL",
+     "fy": -7.14,
+     "fz": -40.51
+    },
+    {
+     "hole": "RockerL",
+     "fy": 12.46,
+     "fz": 70.64
+    },
+    {
+     "hole": "CrankR",
+     "fy": 7.14,
+     "fz": -40.51
+    },
+    {
+     "hole": "RockerR",
+     "fy": -12.46,
+     "fz": 70.64
+    }
+   ]
+  },
+  {
+   "name": "rod 80 deg -90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "CrankL",
+     "fy": 7.14,
+     "fz": 40.51
+    },
+    {
+     "hole": "RockerL",
+     "fy": -12.46,
+     "fz": -70.64
+    },
+    {
+     "hole": "CrankR",
+     "fy": -7.14,
+     "fz": 40.51
+    },
+    {
+     "hole": "RockerR",
+     "fy": 12.46,
+     "fz": -70.64
+    }
+   ]
+  },
+  {
+   "name": "rod 100 deg +90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "CrankL",
+     "fy": 7.14,
+     "fz": -40.51
+    },
+    {
+     "hole": "RockerL",
+     "fy": -12.46,
+     "fz": 70.64
+    },
+    {
+     "hole": "CrankR",
+     "fy": -7.14,
+     "fz": -40.51
+    },
+    {
+     "hole": "RockerR",
+     "fy": 12.46,
+     "fz": 70.64
+    }
+   ]
+  },
+  {
+   "name": "rod 100 deg -90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "CrankL",
+     "fy": -7.14,
+     "fz": 40.51
+    },
+    {
+     "hole": "RockerL",
+     "fy": 12.46,
+     "fz": -70.64
+    },
+    {
+     "hole": "CrankR",
+     "fy": 7.14,
+     "fz": 40.51
+    },
+    {
+     "hole": "RockerR",
+     "fy": -12.46,
+     "fz": -70.64
+    }
+   ]
+  }
+ ],
+ "element": 0.5,
+ "volume_fraction": 0.3,
+ "filter_radius": 1.5,
+ "penalty": 3,
+ "iterations": 70,
+ "rim": 0,
+ "material_outline": true,
+ "close_radius": 1.2,
+ "open_radius": 0.6,
+ "min_pocket_area": 10
+}

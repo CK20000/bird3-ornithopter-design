@@ -1,0 +1,369 @@
+{
+ "_doc": "Wiring harness of bird3 (tools/freecad/build_wiring.py): lengths to cut, tightest bend of each centreline, and masses.  Leads that belong to a bought part (battery, ESC, motor, servos, antenna) carry no mass here: it is in the mass of that part.",
+ "total_added_mass_g": 9.41,
+ "parts": [
+  {
+   "name": "LeadBatteryPlus",
+   "what": "Battery lead plus 14 AWG (part of the pack)",
+   "stock": "discharge lead of the battery pack",
+   "length_mm": 120.0,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 5.59,
+   "notes": "leaves the front of the pack, turns back and runs aft along its left side under both straps"
+  },
+  {
+   "name": "LeadBatteryMinus",
+   "what": "Battery lead minus 14 AWG (part of the pack)",
+   "stock": "discharge lead of the battery pack",
+   "length_mm": 120.0,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 5.59,
+   "notes": "leaves the front of the pack, turns back and runs aft along its left side under both straps"
+  },
+  {
+   "name": "PlugBattery",
+   "what": "XT60 of the battery pack (female)",
+   "stock": "XT60 female on the battery leads",
+   "length_mm": 0.0,
+   "mass_g": 0.0,
+   "notes": "mass in the 108 g of the pack; plus at the square end (upper contact), minus at the chamfered end"
+  },
+  {
+   "name": "PlugEsc",
+   "what": "XT60 on the ESC leads (male)",
+   "stock": "Amass XT60 male",
+   "length_mm": 0.0,
+   "mass_g": 3.5,
+   "notes": "soldered to the two ESC leads, heat shrink over the cups; plus at the square end (upper contact), minus at the chamfered end; its shroud takes the nose of the female 7.5 mm deep"
+  },
+  {
+   "name": "TieBatteryLeads",
+   "what": "Cable tie: the two battery leads behind the pack",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": "keeps the pair together between the rear strap and the plug"
+  },
+  {
+   "name": "LeadEscPlus",
+   "what": "ESC lead plus 20 AWG",
+   "stock": "lead of the ESC (100 mm supplied), cut to length",
+   "length_mm": 80.1,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 3.56,
+   "notes": "XT60 behind the pack - tie on the tray - battery pad of the ESC; cut to 86 mm: enough wherever the pack sits on its slide (x 88 - 106), drawn with the pack at x 92.2; mass in the 7 g of the ESC",
+   "cut_length_mm": 85.9
+  },
+  {
+   "name": "LeadEscMinus",
+   "what": "ESC lead minus 20 AWG",
+   "stock": "lead of the ESC (100 mm supplied), cut to length",
+   "length_mm": 80.5,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 5.0,
+   "notes": "XT60 behind the pack - tie on the tray - battery pad of the ESC; cut to 85 mm: enough wherever the pack sits on its slide (x 88 - 106), drawn with the pack at x 92.2; mass in the 7 g of the ESC",
+   "cut_length_mm": 84.7
+  },
+  {
+   "name": "TiePowerLeads",
+   "what": "Cable tie through the tray: the two ESC leads",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": "through the two slots behind the battery pad; its head lies on top of the tray beside the leads (under the tray is the pack at the rear end of its slide)"
+  },
+  {
+   "name": "LeadEscSignal",
+   "what": "Lead flight controller - ESC, 3 wires: motor signal, ground, battery +",
+   "stock": "silicone wire 2 x 28 AWG + 1 x 26 AWG, twisted",
+   "length_mm": 77.0,
+   "mass_g": 0.51,
+   "tightest_bend_mm": 2.5,
+   "notes": "from the pad row on the right edge of the flight controller down to the tray, aft along its right edge (two ties), across over the rear strap and forward between the two ESC leads onto the pads at the rear of the ESC; the third wire brings the battery voltage to the flight controller"
+  },
+  {
+   "name": "TieEscLead1",
+   "what": "Cable tie round the edge of the tray: lead flight controller - ESC",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": "through its slot and round the edge"
+  },
+  {
+   "name": "TieEscLead2",
+   "what": "Cable tie round the edge of the tray: lead flight controller - ESC",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": "through its slot and round the edge"
+  },
+  {
+   "name": "LeadBecInPlus",
+   "what": "BEC input + 26 AWG: battery + from the ESC pad",
+   "stock": "silicone wire 26 AWG",
+   "length_mm": 23.9,
+   "mass_g": 0.06,
+   "tightest_bend_mm": 1.78,
+   "notes": "from the pad 6-30V IN of the BEC forward over the rear strap to the battery + pad at the rear of the ESC, soldered onto the joint of the ESC lead"
+  },
+  {
+   "name": "LeadBecInMinus",
+   "what": "BEC input - 26 AWG: battery - from the ESC pad",
+   "stock": "silicone wire 26 AWG",
+   "length_mm": 49.7,
+   "mass_g": 0.13,
+   "tightest_bend_mm": 1.78,
+   "notes": "from the pad GND (input side) of the BEC forward over the rear strap to the battery - pad at the rear of the ESC, soldered onto the joint of the ESC lead; it runs beside the minus lead of the ESC and crosses to the BEC behind the rear strap, over the two ESC leads"
+  },
+  {
+   "name": "LeadBecOut",
+   "what": "BEC output pair 2 x 26 AWG: 5 V and ground to the servo rail",
+   "stock": "silicone wire 26 AWG, twisted",
+   "length_mm": 65.0,
+   "mass_g": 0.34,
+   "tightest_bend_mm": 2.6,
+   "notes": "from the pads 5V OUT and GND of the BEC over the rear strap, along the left edge of the tray (two ties) and up onto the ground pad and the servo-rail pad on the left edge of the flight controller"
+  },
+  {
+   "name": "TieBecLead1",
+   "what": "Cable tie round the edge of the tray: output pair of the BEC",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": "through its slot and round the edge"
+  },
+  {
+   "name": "TieBecLead2",
+   "what": "Cable tie round the edge of the tray: output pair of the BEC",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": "through its slot and round the edge"
+  },
+  {
+   "name": "LeadMotorA",
+   "what": "Motor lead A 22 AWG",
+   "stock": "lead of the motor, cut to length",
+   "length_mm": 30.2,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 1.8,
+   "notes": "from the end of the motor's cable sleeve over the ESC and down onto its tab; mass in the 20 g of the motor"
+  },
+  {
+   "name": "LeadMotorB",
+   "what": "Motor lead B 22 AWG",
+   "stock": "lead of the motor, cut to length",
+   "length_mm": 27.7,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 1.8,
+   "notes": "from the end of the motor's cable sleeve over the ESC and down onto its tab; mass in the 20 g of the motor"
+  },
+  {
+   "name": "LeadMotorC",
+   "what": "Motor lead C 22 AWG",
+   "stock": "lead of the motor, cut to length",
+   "length_mm": 30.2,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 1.8,
+   "notes": "from the end of the motor's cable sleeve over the ESC and down onto its tab; mass in the 20 g of the motor"
+  },
+  {
+   "name": "LeadServoL",
+   "what": "Servo L lead 3 x 28 AWG as supplied (flat ribbon, drawn round)",
+   "stock": "lead of the Hitec HS-55, not cut",
+   "length_mm": 250.0,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 1.41,
+   "notes": "three runs along the side rail and one hairpin under the servo tray take up the spare length"
+  },
+  {
+   "name": "LeadServoR",
+   "what": "Servo R lead 3 x 28 AWG as supplied (flat ribbon, drawn round)",
+   "stock": "lead of the Hitec HS-55, not cut",
+   "length_mm": 250.0,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 1.41,
+   "notes": "three runs along the side rail and one hairpin under the servo tray take up the spare length"
+  },
+  {
+   "name": "PlugServoL",
+   "what": "Servo L plug (3-pin) on its header",
+   "stock": "part of the servo",
+   "length_mm": 0.0,
+   "mass_g": 0.0,
+   "notes": ""
+  },
+  {
+   "name": "PlugServoR",
+   "what": "Servo R plug (3-pin) on its header",
+   "stock": "part of the servo",
+   "length_mm": 0.0,
+   "mass_g": 0.0,
+   "notes": ""
+  },
+  {
+   "name": "TieServoRailL1",
+   "what": "Cable tie: servo lead on the side rail L",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": ""
+  },
+  {
+   "name": "TieServoRailR1",
+   "what": "Cable tie: servo lead on the side rail R",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": ""
+  },
+  {
+   "name": "TieServoRailL2",
+   "what": "Cable tie: servo lead on the side rail L",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": ""
+  },
+  {
+   "name": "TieServoRailR2",
+   "what": "Cable tie: servo lead on the side rail R",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": ""
+  },
+  {
+   "name": "TieServoRailL3",
+   "what": "Cable tie: servo lead on the side rail L",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": ""
+  },
+  {
+   "name": "TieServoRailR3",
+   "what": "Cable tie: servo lead on the side rail R",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": ""
+  },
+  {
+   "name": "PlugReceiver",
+   "what": "Receiver plug (4-pin, 1 mm pitch) on the flight controller",
+   "stock": "4-pin SH lead",
+   "length_mm": 0.0,
+   "mass_g": 0.1,
+   "notes": ""
+  },
+  {
+   "name": "JumperReceiver",
+   "what": "Receiver jumper 4 x 30 AWG: 5 V, ground, TX, RX",
+   "stock": "4-pin SH lead, cut",
+   "length_mm": 17.9,
+   "mass_g": 0.07,
+   "tightest_bend_mm": 1.8,
+   "notes": ""
+  },
+  {
+   "name": "AntennaMount",
+   "what": "Antenna mount (clip on the right front pillar)",
+   "stock": "print",
+   "length_mm": 0.0,
+   "mass_g": 0.22,
+   "notes": "snaps on the rod of the right front pillar under its knee socket, arm outboard, and is bonded there (CA); the T element is tied to its pad, 11 mm outboard of the carbon rod"
+  },
+  {
+   "name": "AntennaElement",
+   "what": "Receiver antenna: T element 54 mm (2.4 GHz dipole)",
+   "stock": "T antenna of the receiver (65 mm coax)",
+   "length_mm": 0.0,
+   "mass_g": 0.0,
+   "notes": "upright, outboard of the right front pillar: vertical polarisation; mass in the 2.2 g of the receiver"
+  },
+  {
+   "name": "TieAntenna",
+   "what": "Cable tie: T element on the pad of its mount",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": ""
+  },
+  {
+   "name": "PlugAntenna",
+   "what": "U.FL plug of the antenna on the receiver",
+   "stock": "part of the T antenna",
+   "length_mm": 0.0,
+   "mass_g": 0.0,
+   "notes": "the cable leaves sideways through the gap in the right wall of the receiver clip"
+  },
+  {
+   "name": "AntennaCoax",
+   "what": "Receiver antenna coax 1.13 mm (65 mm as supplied)",
+   "stock": "part of the T antenna",
+   "length_mm": 62.3,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 4.5,
+   "notes": "U.FL plug on the receiver; the run across the front of the tray takes up the spare length; no bend under 4.5 mm"
+  },
+  {
+   "name": "PlugGpsModule",
+   "what": "GPS plug (6-pin, 1 mm pitch) on the module",
+   "stock": "6-pin SH lead",
+   "length_mm": 0.0,
+   "mass_g": 0.15,
+   "notes": ""
+  },
+  {
+   "name": "PlugGpsBoard",
+   "what": "GPS plug (6-pin, 1 mm pitch) on the flight controller",
+   "stock": "6-pin SH lead",
+   "length_mm": 0.0,
+   "mass_g": 0.15,
+   "notes": ""
+  },
+  {
+   "name": "LeadGps",
+   "what": "GPS lead 6 x 30 AWG: 5 V, ground, TX, RX, SDA, SCL",
+   "stock": "6-pin SH lead",
+   "length_mm": 71.6,
+   "mass_g": 0.43,
+   "tightest_bend_mm": 3.0,
+   "notes": "from the module forward and down to the inboard side of the right front pillar (two ties), then into the front connector of the flight controller"
+  },
+  {
+   "name": "TiePillar1",
+   "what": "Cable tie: GPS lead and antenna coax on the right front pillar",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": ""
+  },
+  {
+   "name": "TiePillar2",
+   "what": "Cable tie: GPS lead and antenna coax on the right front pillar",
+   "stock": "cable tie 2.5 x 100 mm",
+   "length_mm": 0.0,
+   "mass_g": 0.25,
+   "notes": ""
+  },
+  {
+   "name": "LeadBalance",
+   "what": "Balance lead of the battery 4 x 26 AWG (part of the pack)",
+   "stock": "balance lead of the battery pack",
+   "length_mm": 10.3,
+   "mass_g": 0.0,
+   "tightest_bend_mm": 1.96,
+   "notes": "folded up in front of the pack and taped"
+  },
+  {
+   "name": "PlugBalance",
+   "what": "Balance plug JST-XH 4-pin (part of the pack)",
+   "stock": "part of the battery pack",
+   "length_mm": 0.0,
+   "mass_g": 0.0,
+   "notes": "taped to the front face of the pack"
+  }
+ ]
+}

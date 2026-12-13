@@ -1,0 +1,55 @@
+# 3.3 V for the MCU and the flash (U7), low-noise 3.3 V for the two IMUs and the barometer behind a ferrite
+# bead (U8).  Grid units of 2.54 mm.
+note("3.3 V for MCU and flash; low-noise 3.3 V for the sensors", 10, 61, size=2.0)
+
+# U7: 3.3 V, 0.5 A
+place_by_pin("Regulator_Linear", "TLV75533PDRV", "U7", 6, (24, 65), value="TLV75533PDRV",
+             footprint="Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm", ref=(-3.8, -6.6), val=(6.7, -6.6))
+wire((16, 65), (20, 65), (23, 65), (24, 65))
+supply("+5V", 16, 65)
+junction((20, 65), (23, 65))
+between("Device", "C", "C9", (20, 65), (20, 68), value="1u", footprint=C0402)
+supply("GND", 20, 68)
+wire(at("U7", 4), (23, 66), (23, 65))
+supply("GND", *at("U7", 3))
+wire(at("U7", 1), (34, 65), (38, 65))
+junction((34, 65))
+between("Device", "C", "C10", (34, 65), (34, 68), value="2u2", footprint=C0402)
+supply("GND", 34, 68)
+supply("+3V3", 38, 65)
+no_connect("U7", 2, 5)
+
+# U8: 3.3 V low noise for the sensors, fed through a ferrite bead
+place_by_pin("Regulator_Linear", "LP5907MFX-3.3", "U8", 1, (24, 76), value="LP5907MFX-3.3",
+             footprint="Package_TO_SOT_SMD:SOT-23-5", ref=(-3.8, -6.6), val=(7.3, -6.6))
+# R24 damps the bead with C11: without it a fast step of the 5 V rail rings C11 above the 6 V limit of U8
+supply("+5V", 7, 76)
+wire((7, 76), (8, 76))
+between("Device", "R", "R24", (8, 76), (11, 76), value="4R7", footprint=R0402)
+wire((11, 76), (13, 76))
+note("R24: damps FB1 with C11", 6, 79.6, size=1.27)
+between("Device", "FerriteBead_Small", "FB1", (13, 76), (15, 76), value="BLM15AG601", footprint="Inductor_SMD:L_0402_1005Metric")
+wire((15, 76), (17, 76), (19, 76), (20, 76), (23, 76), (24, 76))
+supply("PWR_FLAG", 17, 76)
+junction((17, 76), (19, 76), (20, 76), (23, 76))
+wire((19, 76), (19, 75))
+label("5V_FILT", (19, 75))
+between("Device", "C", "C11", (20, 76), (20, 79), value="1u", footprint=C0402)
+supply("GND", 20, 79)
+wire(at("U8", 3), (23, 77), (23, 76))
+supply("GND", *at("U8", 2))
+wire(at("U8", 5), (34, 76), (38, 76))
+junction((34, 76))
+between("Device", "C", "C12", (34, 76), (34, 79), value="2u2", footprint=C0402)
+supply("GND", 34, 79)
+supply("3V3_SENS", 38, 76)
+no_connect("U8", 4)
+
+part("U7", "Texas Instruments", "TLV75533PDRVR", "3.3 V 0.5 A LDO, WSON-6 2 x 2 mm")
+part("C9", "Murata", "GRM155R61C105KA12D", "1 uF 16 V X5R")
+part("C10", "Murata", "GRM155R61A225KE95D", "2.2 uF 10 V X5R")
+part("U8", "Texas Instruments", "LP5907MFX-3.3/NOPB", "3.3 V 250 mA low-noise LDO, SOT-23-5")
+part("FB1", "Murata", "BLM15AG601SN1D", "600 Ohm at 100 MHz, 300 mA")
+part("R24", "Yageo", "RC0402FR-074R7L", "1 % 1/16 W")
+part("C11", "Murata", "GRM155R61C105KA12D", "1 uF 16 V X5R")
+part("C12", "Murata", "GRM155R61A225KE95D", "2.2 uF 10 V X5R")

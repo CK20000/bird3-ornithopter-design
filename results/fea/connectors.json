@@ -1,0 +1,1613 @@
+{
+ "_doc": "Finite-element tests of the printed connectors (tools/freecad/connector_fea.py): PA12, second-order tetrahedra, CalculiX.  'outside' = away from the rigid bores.",
+ "material": {
+  "E_MPa": 1700.0,
+  "nu": 0.4,
+  "rho_kg_m3": 1010.0
+ },
+ "allowable_MPa": {
+  "flight": 12.0,
+  "rare": 24.0,
+  "abnormal": 32.0
+ },
+ "runs": [
+  {
+   "part": "KitConnector_RB_T",
+   "run": "KitConnector_RB_T",
+   "class": "rare",
+   "element_size_mm": 0.9,
+   "nodes": 93100,
+   "tetrahedra": 56066,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 7.5,
+   "solve_seconds": 26.0,
+   "fixed_faces": 4,
+   "loaded_sockets": [
+    "RB_T-CR_L",
+    "RB_T-CR_R",
+    "RB_T-CF_T",
+    "LR_L-S1_L",
+    "LR_R-S1_R"
+   ],
+   "peak_vonMises_MPa": 44.68,
+   "peak_at": [
+    41.3,
+    -16.69,
+    33.44
+   ],
+   "outside_vonMises_MPa": 23.17,
+   "outside_principal_MPa": 26.2,
+   "outside_at": [
+    37.02,
+    -18.11,
+    31.62
+   ],
+   "max_displacement_mm": 0.2908,
+   "allowable_MPa": 24.0,
+   "margin_outside": 1.04,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "wing rear knuckles up 17 N each (rare)",
+   "support": "mount holes",
+   "governing_socket": "LR_R-S1_R",
+   "nominal_sleeve_MPa": 7.997
+  },
+  {
+   "part": "KitConnector_TE_L",
+   "run": "KitConnector_TE_L",
+   "class": "abnormal",
+   "element_size_mm": 0.47,
+   "nodes": 82725,
+   "tetrahedra": 52022,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 7.0,
+   "solve_seconds": 33.8,
+   "fixed_faces": 3,
+   "loaded_sockets": [
+    "TE_L-CF_L",
+    "TE_L-NA_L",
+    "TE_L-HD"
+   ],
+   "peak_vonMises_MPa": 49.17,
+   "peak_at": [
+    150.35,
+    20.13,
+    -14.6
+   ],
+   "outside_vonMises_MPa": 16.5,
+   "outside_principal_MPa": -2.25,
+   "outside_at": [
+    147.0,
+    20.93,
+    -15.93
+   ],
+   "max_displacement_mm": 0.1254,
+   "allowable_MPa": 32.0,
+   "margin_outside": 1.94,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from above, tray rigid",
+   "support": "mount holes",
+   "governing_socket": "TE_L-HD",
+   "nominal_sleeve_MPa": 13.965
+  },
+  {
+   "part": "KitConnector_TE_R",
+   "run": "KitConnector_TE_R",
+   "class": "abnormal",
+   "element_size_mm": 0.47,
+   "nodes": 82610,
+   "tetrahedra": 51936,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 7.0,
+   "solve_seconds": 34.7,
+   "fixed_faces": 3,
+   "loaded_sockets": [
+    "TE_R-CF_R",
+    "TE_R-NA_R",
+    "TE_R-HD"
+   ],
+   "peak_vonMises_MPa": 57.93,
+   "peak_at": [
+    150.45,
+    -20.21,
+    -14.6
+   ],
+   "outside_vonMises_MPa": 16.82,
+   "outside_principal_MPa": -2.29,
+   "outside_at": [
+    147.0,
+    -20.93,
+    -15.93
+   ],
+   "max_displacement_mm": 0.1251,
+   "allowable_MPa": 32.0,
+   "margin_outside": 1.9,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from above, tray rigid",
+   "support": "mount holes",
+   "governing_socket": "TE_R-HD",
+   "nominal_sleeve_MPa": 13.965
+  },
+  {
+   "part": "KitConnector_S1_L",
+   "run": "KitConnector_S1_L",
+   "class": "rare",
+   "element_size_mm": 0.45,
+   "nodes": 49910,
+   "tetrahedra": 30334,
+   "collapsed_elements_removed": 4,
+   "mesh_seconds": 4.0,
+   "solve_seconds": 12.1,
+   "fixed_faces": 4,
+   "loaded_sockets": [
+    "S1_L-H1"
+   ],
+   "peak_vonMises_MPa": 4.56,
+   "peak_at": [
+    13.86,
+    19.2,
+    36.42
+   ],
+   "outside_vonMises_MPa": 2.1,
+   "outside_principal_MPa": 2.35,
+   "outside_at": [
+    15.89,
+    18.17,
+    34.81
+   ],
+   "max_displacement_mm": 0.0078,
+   "allowable_MPa": 24.0,
+   "margin_outside": 11.42,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "handling 10 N at H1 +z",
+   "support": "mount holes",
+   "governing_socket": "S1_L-H1",
+   "nominal_sleeve_MPa": 2.945
+  },
+  {
+   "part": "KitConnector_S2_L",
+   "run": "KitConnector_S2_L",
+   "class": "rare",
+   "element_size_mm": 0.45,
+   "nodes": 65981,
+   "tetrahedra": 40086,
+   "collapsed_elements_removed": 8,
+   "mesh_seconds": 5.4,
+   "solve_seconds": 16.7,
+   "fixed_faces": 4,
+   "loaded_sockets": [
+    "S2_L-H1",
+    "S2_L-H2"
+   ],
+   "peak_vonMises_MPa": 4.92,
+   "peak_at": [
+    -30.4,
+    19.0,
+    37.58
+   ],
+   "outside_vonMises_MPa": 2.1,
+   "outside_principal_MPa": 2.24,
+   "outside_at": [
+    -28.25,
+    18.2,
+    34.8
+   ],
+   "max_displacement_mm": 0.0077,
+   "allowable_MPa": 24.0,
+   "margin_outside": 11.41,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "handling 10 N at H2 +z",
+   "support": "mount holes",
+   "governing_socket": "S2_L-H2",
+   "nominal_sleeve_MPa": 2.844
+  },
+  {
+   "part": "KitConnector_AN_L",
+   "run": "KitConnector_AN_L",
+   "class": "rare",
+   "element_size_mm": 0.55,
+   "nodes": 92177,
+   "tetrahedra": 56403,
+   "collapsed_elements_removed": 2,
+   "mesh_seconds": 7.9,
+   "solve_seconds": 27.4,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "LE_L-H2",
+    "LE_L-K_L",
+    "AN_L-ST_L",
+    "AN_L-C71_B",
+    "AN_L-TAIL"
+   ],
+   "peak_vonMises_MPa": 28.34,
+   "peak_at": [
+    -71.24,
+    9.07,
+    33.5
+   ],
+   "outside_vonMises_MPa": 18.89,
+   "outside_principal_MPa": -6.15,
+   "outside_at": [
+    -69.0,
+    16.5,
+    31.75
+   ],
+   "max_displacement_mm": 0.4172,
+   "allowable_MPa": 24.0,
+   "margin_outside": 1.27,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "wing rear knuckles up 17 N each (rare)",
+   "support": "mount holes",
+   "governing_socket": "AN_L-ST_L",
+   "nominal_sleeve_MPa": 2.834
+  },
+  {
+   "part": "KitConnector_S1_R",
+   "run": "KitConnector_S1_R",
+   "class": "rare",
+   "element_size_mm": 0.45,
+   "nodes": 49600,
+   "tetrahedra": 30090,
+   "collapsed_elements_removed": 4,
+   "mesh_seconds": 5.0,
+   "solve_seconds": 11.7,
+   "fixed_faces": 4,
+   "loaded_sockets": [
+    "S1_R-H1"
+   ],
+   "peak_vonMises_MPa": 4.56,
+   "peak_at": [
+    13.86,
+    -19.2,
+    36.42
+   ],
+   "outside_vonMises_MPa": 2.1,
+   "outside_principal_MPa": -0.06,
+   "outside_at": [
+    15.73,
+    -18.21,
+    40.21
+   ],
+   "max_displacement_mm": 0.0078,
+   "allowable_MPa": 24.0,
+   "margin_outside": 11.43,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "handling 10 N at H1 +z",
+   "support": "mount holes",
+   "governing_socket": "S1_R-H1",
+   "nominal_sleeve_MPa": 2.945
+  },
+  {
+   "part": "KitConnector_S2_R",
+   "run": "KitConnector_S2_R",
+   "class": "rare",
+   "element_size_mm": 0.45,
+   "nodes": 65896,
+   "tetrahedra": 40014,
+   "collapsed_elements_removed": 8,
+   "mesh_seconds": 5.8,
+   "solve_seconds": 17.5,
+   "fixed_faces": 4,
+   "loaded_sockets": [
+    "S2_R-H1",
+    "S2_R-H2"
+   ],
+   "peak_vonMises_MPa": 5.67,
+   "peak_at": [
+    -30.38,
+    -19.0,
+    37.66
+   ],
+   "outside_vonMises_MPa": 2.07,
+   "outside_principal_MPa": 2.25,
+   "outside_at": [
+    -28.16,
+    -18.31,
+    34.7
+   ],
+   "max_displacement_mm": 0.0077,
+   "allowable_MPa": 24.0,
+   "margin_outside": 11.58,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "handling 10 N at H2 +z",
+   "support": "mount holes",
+   "governing_socket": "S2_R-H2",
+   "nominal_sleeve_MPa": 2.844
+  },
+  {
+   "part": "KitConnector_AN_R",
+   "run": "KitConnector_AN_R",
+   "class": "rare",
+   "element_size_mm": 0.55,
+   "nodes": 92087,
+   "tetrahedra": 56353,
+   "collapsed_elements_removed": 5,
+   "mesh_seconds": 8.1,
+   "solve_seconds": 27.3,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "LE_R-H2",
+    "LE_R-K_R",
+    "AN_R-ST_R",
+    "AN_R-C71_B",
+    "AN_R-TAIL"
+   ],
+   "peak_vonMises_MPa": 30.67,
+   "peak_at": [
+    -71.64,
+    -9.04,
+    33.5
+   ],
+   "outside_vonMises_MPa": 18.95,
+   "outside_principal_MPa": -5.76,
+   "outside_at": [
+    -69.0,
+    -16.5,
+    31.75
+   ],
+   "max_displacement_mm": 0.4163,
+   "allowable_MPa": 24.0,
+   "margin_outside": 1.27,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "wing rear knuckles up 17 N each (rare)",
+   "support": "mount holes",
+   "governing_socket": "AN_R-ST_R",
+   "nominal_sleeve_MPa": 2.834
+  },
+  {
+   "part": "KitConnector_H1",
+   "run": "KitConnector_H1",
+   "class": "rare",
+   "element_size_mm": 0.42,
+   "nodes": 81403,
+   "tetrahedra": 51577,
+   "collapsed_elements_removed": 16,
+   "mesh_seconds": 3.9,
+   "solve_seconds": 37.3,
+   "fixed_faces": 2,
+   "loaded_sockets": [
+    "H1-S1_L",
+    "H1-S1_R",
+    "H1-S2_R"
+   ],
+   "peak_vonMises_MPa": 9.44,
+   "peak_at": [
+    -3.9,
+    2.49,
+    38.35
+   ],
+   "outside_vonMises_MPa": 4.01,
+   "outside_principal_MPa": -0.08,
+   "outside_at": [
+    -4.97,
+    0.15,
+    35.68
+   ],
+   "max_displacement_mm": 0.0627,
+   "allowable_MPa": 24.0,
+   "margin_outside": 5.98,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Frontal",
+   "load_case": "handling 10 N at H1 +z",
+   "support": "bore of the socket H1-S2_L",
+   "governing_socket": "H1-S1_R",
+   "nominal_sleeve_MPa": 2.986
+  },
+  {
+   "part": "KitConnector_H1",
+   "run": "KitConnector_H1_M100",
+   "class": "",
+   "element_size_mm": 0.42,
+   "nodes": 81357,
+   "tetrahedra": 51541,
+   "collapsed_elements_removed": 16,
+   "mesh_seconds": 4.1,
+   "solve_seconds": 41.4,
+   "fixed_faces": 6,
+   "loaded_sockets": [
+    "H1-S1_R"
+   ],
+   "peak_vonMises_MPa": 16.94,
+   "peak_at": [
+    -0.57,
+    -2.98,
+    37.41
+   ],
+   "outside_vonMises_MPa": 7.01,
+   "outside_principal_MPa": 7.81,
+   "outside_at": [
+    -1.75,
+    -2.95,
+    39.34
+   ],
+   "max_displacement_mm": 0.0648,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on H1-S1_R",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 0.94
+  },
+  {
+   "part": "KitConnector_H2",
+   "run": "KitConnector_H2",
+   "class": "rare",
+   "element_size_mm": 0.45,
+   "nodes": 69429,
+   "tetrahedra": 43494,
+   "collapsed_elements_removed": 16,
+   "mesh_seconds": 6.3,
+   "solve_seconds": 32.6,
+   "fixed_faces": 2,
+   "loaded_sockets": [
+    "H2-LE_L",
+    "H2-S2_R",
+    "H2-LE_R"
+   ],
+   "peak_vonMises_MPa": 8.55,
+   "peak_at": [
+    -42.06,
+    1.5,
+    37.59
+   ],
+   "outside_vonMises_MPa": 4.1,
+   "outside_principal_MPa": 4.66,
+   "outside_at": [
+    -41.94,
+    0.29,
+    39.22
+   ],
+   "max_displacement_mm": 0.063,
+   "allowable_MPa": 24.0,
+   "margin_outside": 5.86,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "handling 10 N at H2 +z",
+   "support": "bore of the socket H2-S2_L",
+   "governing_socket": "H2-LE_R",
+   "nominal_sleeve_MPa": 3.031
+  },
+  {
+   "part": "KitConnector_H2",
+   "run": "KitConnector_H2_M100",
+   "class": "",
+   "element_size_mm": 0.45,
+   "nodes": 69365,
+   "tetrahedra": 43446,
+   "collapsed_elements_removed": 16,
+   "mesh_seconds": 6.2,
+   "solve_seconds": 25.6,
+   "fixed_faces": 6,
+   "loaded_sockets": [
+    "H2-LE_R"
+   ],
+   "peak_vonMises_MPa": 12.45,
+   "peak_at": [
+    -47.4,
+    -1.99,
+    36.63
+   ],
+   "outside_vonMises_MPa": 6.71,
+   "outside_principal_MPa": -0.09,
+   "outside_at": [
+    -45.29,
+    -3.36,
+    35.87
+   ],
+   "max_displacement_mm": 0.0648,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on H2-LE_R",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 0.9
+  },
+  {
+   "part": "KitConnector_C71_B",
+   "run": "KitConnector_C71_B",
+   "class": "abnormal",
+   "element_size_mm": 0.5,
+   "nodes": 85137,
+   "tetrahedra": 53914,
+   "collapsed_elements_removed": 6,
+   "mesh_seconds": 8.0,
+   "solve_seconds": 42.4,
+   "fixed_faces": 2,
+   "loaded_sockets": [
+    "C71_B-ST_L",
+    "C71_B-AN_L",
+    "C71_B-ST_R",
+    "C71_B-AN_R"
+   ],
+   "peak_vonMises_MPa": 38.86,
+   "peak_at": [
+    -64.06,
+    1.61,
+    -7.29
+   ],
+   "outside_vonMises_MPa": 5.4,
+   "outside_principal_MPa": -0.08,
+   "outside_at": [
+    -63.51,
+    2.37,
+    -8.46
+   ],
+   "max_displacement_mm": 0.0415,
+   "allowable_MPa": 32.0,
+   "margin_outside": 5.93,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "one wing blocked: 1.44 N m at the bar anchor",
+   "support": "bore of the socket C71_B-TAIL",
+   "governing_socket": "C71_B-ST_R",
+   "nominal_sleeve_MPa": 4.042
+  },
+  {
+   "part": "KitConnector_C71_B",
+   "run": "KitConnector_C71_B_M100",
+   "class": "",
+   "element_size_mm": 0.5,
+   "nodes": 85147,
+   "tetrahedra": 53923,
+   "collapsed_elements_removed": 6,
+   "mesh_seconds": 7.6,
+   "solve_seconds": 36.0,
+   "fixed_faces": 6,
+   "loaded_sockets": [
+    "C71_B-ST_R"
+   ],
+   "peak_vonMises_MPa": 16.82,
+   "peak_at": [
+    -64.05,
+    -1.61,
+    -7.29
+   ],
+   "outside_vonMises_MPa": 4.99,
+   "outside_principal_MPa": 5.21,
+   "outside_at": [
+    -63.64,
+    -2.35,
+    -8.57
+   ],
+   "max_displacement_mm": 0.0147,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on C71_B-ST_R",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 0.67
+  },
+  {
+   "part": "KitConnector_TAIL",
+   "run": "KitConnector_TAIL",
+   "class": "rare",
+   "element_size_mm": 0.74,
+   "nodes": 101076,
+   "tetrahedra": 63425,
+   "collapsed_elements_removed": 10,
+   "mesh_seconds": 11.0,
+   "solve_seconds": 50.6,
+   "fixed_faces": 3,
+   "loaded_sockets": [
+    "TAIL-AN_L",
+    "TAIL-AN_R",
+    "TAIL-C71_B"
+   ],
+   "peak_vonMises_MPa": 10.98,
+   "peak_at": [
+    -135.75,
+    2.17,
+    23.66
+   ],
+   "outside_vonMises_MPa": 2.85,
+   "outside_principal_MPa": 3.04,
+   "outside_at": [
+    -135.61,
+    -3.64,
+    24.05
+   ],
+   "max_displacement_mm": 0.0084,
+   "allowable_MPa": 24.0,
+   "margin_outside": 8.41,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "handling 10 N at TAIL +y",
+   "support": "mount holes",
+   "governing_socket": "TAIL-AN_R",
+   "nominal_sleeve_MPa": 1.637
+  },
+  {
+   "part": "KitConnector_CR_L",
+   "run": "KitConnector_CR_L",
+   "class": "abnormal",
+   "element_size_mm": 0.45,
+   "nodes": 57710,
+   "tetrahedra": 36322,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 4.4,
+   "solve_seconds": 24.1,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "CR_L-CF_L",
+    "CR_L-ST_L"
+   ],
+   "peak_vonMises_MPa": 12.28,
+   "peak_at": [
+    22.94,
+    32.0,
+    -3.0
+   ],
+   "outside_vonMises_MPa": 7.88,
+   "outside_principal_MPa": -0.51,
+   "outside_at": [
+    20.88,
+    30.56,
+    -4.02
+   ],
+   "max_displacement_mm": 0.0294,
+   "allowable_MPa": 32.0,
+   "margin_outside": 4.06,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from the right, tray as a membrane",
+   "support": "bore of the socket CR_L-RB_T",
+   "governing_socket": "CR_L-ST_L",
+   "nominal_sleeve_MPa": 6.4
+  },
+  {
+   "part": "KitConnector_CR_L",
+   "run": "KitConnector_CR_L_M100",
+   "class": "",
+   "element_size_mm": 0.45,
+   "nodes": 57700,
+   "tetrahedra": 36319,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 7.1,
+   "solve_seconds": 22.9,
+   "fixed_faces": 5,
+   "loaded_sockets": [
+    "CR_L-ST_L"
+   ],
+   "peak_vonMises_MPa": 54.55,
+   "peak_at": [
+    17.08,
+    31.48,
+    -3.07
+   ],
+   "outside_vonMises_MPa": 8.35,
+   "outside_principal_MPa": -0.08,
+   "outside_at": [
+    19.64,
+    29.04,
+    -1.78
+   ],
+   "max_displacement_mm": 0.0641,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on CR_L-ST_L",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 1.12
+  },
+  {
+   "part": "KitConnector_CR_R",
+   "run": "KitConnector_CR_R",
+   "class": "abnormal",
+   "element_size_mm": 0.45,
+   "nodes": 57680,
+   "tetrahedra": 36283,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 10.1,
+   "solve_seconds": 25.9,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "CR_R-CF_R",
+    "CR_R-ST_R"
+   ],
+   "peak_vonMises_MPa": 12.23,
+   "peak_at": [
+    22.94,
+    -32.0,
+    -3.0
+   ],
+   "outside_vonMises_MPa": 7.89,
+   "outside_principal_MPa": -0.5,
+   "outside_at": [
+    20.88,
+    -30.56,
+    -4.02
+   ],
+   "max_displacement_mm": 0.0294,
+   "allowable_MPa": 32.0,
+   "margin_outside": 4.06,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from the left, tray as a membrane",
+   "support": "bore of the socket CR_R-RB_T",
+   "governing_socket": "CR_R-ST_R",
+   "nominal_sleeve_MPa": 6.4
+  },
+  {
+   "part": "KitConnector_CR_R",
+   "run": "KitConnector_CR_R_M100",
+   "class": "",
+   "element_size_mm": 0.45,
+   "nodes": 57756,
+   "tetrahedra": 36352,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 5.5,
+   "solve_seconds": 23.1,
+   "fixed_faces": 5,
+   "loaded_sockets": [
+    "CR_R-ST_R"
+   ],
+   "peak_vonMises_MPa": 62.34,
+   "peak_at": [
+    17.08,
+    -31.48,
+    -3.07
+   ],
+   "outside_vonMises_MPa": 8.34,
+   "outside_principal_MPa": -0.32,
+   "outside_at": [
+    19.51,
+    -28.98,
+    -1.71
+   ],
+   "max_displacement_mm": 0.0641,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on CR_R-ST_R",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 1.11
+  },
+  {
+   "part": "KitConnector_HG",
+   "run": "KitConnector_HG",
+   "class": "rare",
+   "element_size_mm": 0.67,
+   "nodes": 120908,
+   "tetrahedra": 70996,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 17.5,
+   "solve_seconds": 44.0,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "HG-NA_L",
+    "HG-FY_R",
+    "HG-NA_R"
+   ],
+   "peak_vonMises_MPa": 17.97,
+   "peak_at": [
+    116.7,
+    2.45,
+    39.72
+   ],
+   "outside_vonMises_MPa": 7.53,
+   "outside_principal_MPa": 8.69,
+   "outside_at": [
+    116.7,
+    1.55,
+    42.07
+   ],
+   "max_displacement_mm": 0.0907,
+   "allowable_MPa": 24.0,
+   "margin_outside": 3.19,
+   "cut_for_meshing": "none",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "handling 10 N at HG +z",
+   "support": "bore of the socket HG-FY_L",
+   "governing_socket": "HG-NA_R",
+   "nominal_sleeve_MPa": 3.276
+  },
+  {
+   "part": "KitConnector_HG",
+   "run": "KitConnector_HG_M100",
+   "class": "",
+   "element_size_mm": 0.67,
+   "nodes": 121885,
+   "tetrahedra": 71737,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 22.2,
+   "solve_seconds": 46.0,
+   "fixed_faces": 3,
+   "loaded_sockets": [
+    "HG-NA_R"
+   ],
+   "peak_vonMises_MPa": 13.8,
+   "peak_at": [
+    122.3,
+    -2.45,
+    37.28
+   ],
+   "outside_vonMises_MPa": 7.98,
+   "outside_principal_MPa": -0.21,
+   "outside_at": [
+    122.82,
+    0.01,
+    35.3
+   ],
+   "max_displacement_mm": 0.0354,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on HG-NA_R",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 1.07
+  },
+  {
+   "part": "plain_C71_B",
+   "run": "plain_C71_B",
+   "class": "abnormal",
+   "element_size_mm": 0.49,
+   "nodes": 68474,
+   "tetrahedra": 43160,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 8.2,
+   "solve_seconds": 26.6,
+   "fixed_faces": 2,
+   "loaded_sockets": [
+    "C71_B-ST_L",
+    "C71_B-AN_L",
+    "C71_B-ST_R",
+    "C71_B-AN_R"
+   ],
+   "peak_vonMises_MPa": 15.3,
+   "peak_at": [
+    -64.22,
+    -1.9,
+    -7.18
+   ],
+   "outside_vonMises_MPa": 4.64,
+   "outside_principal_MPa": 2.64,
+   "outside_at": [
+    -69.29,
+    2.66,
+    -5.4
+   ],
+   "max_displacement_mm": 0.0395,
+   "allowable_MPa": 32.0,
+   "margin_outside": 6.89,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "one wing blocked: 1.44 N m at the bar anchor",
+   "support": "bore of the socket C71_B-TAIL",
+   "governing_socket": "C71_B-ST_R",
+   "nominal_sleeve_MPa": 4.042
+  },
+  {
+   "part": "plain_C71_B",
+   "run": "plain_C71_B_M100",
+   "class": "",
+   "element_size_mm": 0.49,
+   "nodes": 68499,
+   "tetrahedra": 43182,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 5.2,
+   "solve_seconds": 26.4,
+   "fixed_faces": 6,
+   "loaded_sockets": [
+    "C71_B-ST_R"
+   ],
+   "peak_vonMises_MPa": 13.67,
+   "peak_at": [
+    -58.86,
+    -0.0,
+    -5.65
+   ],
+   "outside_vonMises_MPa": 13.67,
+   "outside_principal_MPa": 8.61,
+   "outside_at": [
+    -58.86,
+    -0.0,
+    -5.65
+   ],
+   "max_displacement_mm": 0.0212,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on C71_B-ST_R",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 1.83
+  },
+  {
+   "part": "plain_CF_L",
+   "run": "plain_CF_L",
+   "class": "abnormal",
+   "element_size_mm": 0.45,
+   "nodes": 64983,
+   "tetrahedra": 41158,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 6.9,
+   "solve_seconds": 22.0,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "CF_L-CR_L",
+    "CF_L-TE_L",
+    "CF_L-NA_L"
+   ],
+   "peak_vonMises_MPa": 10.93,
+   "peak_at": [
+    85.57,
+    33.99,
+    -3.0
+   ],
+   "outside_vonMises_MPa": 6.42,
+   "outside_principal_MPa": -2.13,
+   "outside_at": [
+    86.86,
+    33.89,
+    -0.56
+   ],
+   "max_displacement_mm": 0.0408,
+   "allowable_MPa": 32.0,
+   "margin_outside": 4.98,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from above, tray as a membrane",
+   "support": "bore of the socket CF_L-CF_T",
+   "governing_socket": "CF_L-CR_L",
+   "nominal_sleeve_MPa": 5.61
+  },
+  {
+   "part": "plain_CF_L",
+   "run": "plain_CF_L_M100",
+   "class": "",
+   "element_size_mm": 0.45,
+   "nodes": 65002,
+   "tetrahedra": 41171,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 26.1,
+   "solve_seconds": 23.7,
+   "fixed_faces": 6,
+   "loaded_sockets": [
+    "CF_L-CR_L"
+   ],
+   "peak_vonMises_MPa": 14.89,
+   "peak_at": [
+    85.56,
+    31.99,
+    -3.0
+   ],
+   "outside_vonMises_MPa": 11.74,
+   "outside_principal_MPa": 12.67,
+   "outside_at": [
+    86.11,
+    30.7,
+    -1.8
+   ],
+   "max_displacement_mm": 0.0803,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on CF_L-CR_L",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 1.57
+  },
+  {
+   "part": "plain_NA_L",
+   "run": "plain_NA_L",
+   "class": "abnormal",
+   "element_size_mm": 0.53,
+   "nodes": 72914,
+   "tetrahedra": 45367,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 6.1,
+   "solve_seconds": 23.6,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "NA_L-FY_L",
+    "NA_L-TE_L",
+    "NA_L-CF_L",
+    "NA_L-HD",
+    "NA_L-NA_R"
+   ],
+   "peak_vonMises_MPa": 30.1,
+   "peak_at": [
+    146.48,
+    13.97,
+    28.11
+   ],
+   "outside_vonMises_MPa": 12.74,
+   "outside_principal_MPa": 0.09,
+   "outside_at": [
+    152.76,
+    9.87,
+    29.83
+   ],
+   "max_displacement_mm": 0.0792,
+   "allowable_MPa": 32.0,
+   "margin_outside": 2.51,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from the right, tray as a membrane",
+   "support": "bore of the socket NA_L-HG",
+   "governing_socket": "NA_L-HD",
+   "nominal_sleeve_MPa": 12.518
+  },
+  {
+   "part": "plain_NA_L",
+   "run": "plain_NA_L_M100",
+   "class": "",
+   "element_size_mm": 0.53,
+   "nodes": 72942,
+   "tetrahedra": 45387,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 6.1,
+   "solve_seconds": 25.6,
+   "fixed_faces": 11,
+   "loaded_sockets": [
+    "NA_L-HD"
+   ],
+   "peak_vonMises_MPa": 13.0,
+   "peak_at": [
+    153.43,
+    14.1,
+    28.16
+   ],
+   "outside_vonMises_MPa": 6.84,
+   "outside_principal_MPa": -1.11,
+   "outside_at": [
+    152.43,
+    9.74,
+    28.66
+   ],
+   "max_displacement_mm": 0.0308,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on NA_L-HD",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 4.6,
+   "kt_outside": 1.49
+  },
+  {
+   "part": "plain_H2",
+   "run": "plain_H2",
+   "class": "rare",
+   "element_size_mm": 0.45,
+   "nodes": 59071,
+   "tetrahedra": 36946,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 4.3,
+   "solve_seconds": 17.0,
+   "fixed_faces": 2,
+   "loaded_sockets": [
+    "H2-LE_L",
+    "H2-S2_R",
+    "H2-LE_R"
+   ],
+   "peak_vonMises_MPa": 11.26,
+   "peak_at": [
+    -43.12,
+    2.49,
+    38.37
+   ],
+   "outside_vonMises_MPa": 5.19,
+   "outside_principal_MPa": 5.46,
+   "outside_at": [
+    -42.45,
+    0.12,
+    39.41
+   ],
+   "max_displacement_mm": 0.0649,
+   "allowable_MPa": 24.0,
+   "margin_outside": 4.63,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "handling 10 N at H2 +z",
+   "support": "bore of the socket H2-S2_L",
+   "governing_socket": "H2-LE_R",
+   "nominal_sleeve_MPa": 3.031
+  },
+  {
+   "part": "plain_H2",
+   "run": "plain_H2_M100",
+   "class": "",
+   "element_size_mm": 0.45,
+   "nodes": 59097,
+   "tetrahedra": 36962,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 5.0,
+   "solve_seconds": 17.8,
+   "fixed_faces": 6,
+   "loaded_sockets": [
+    "H2-LE_R"
+   ],
+   "peak_vonMises_MPa": 13.07,
+   "peak_at": [
+    -46.88,
+    -2.49,
+    36.63
+   ],
+   "outside_vonMises_MPa": 8.69,
+   "outside_principal_MPa": 9.99,
+   "outside_at": [
+    -45.1,
+    -3.44,
+    38.7
+   ],
+   "max_displacement_mm": 0.068,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on H2-LE_R",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 1.16
+  },
+  {
+   "part": "plain_CR_L",
+   "run": "plain_CR_L",
+   "class": "abnormal",
+   "element_size_mm": 0.45,
+   "nodes": 48366,
+   "tetrahedra": 30499,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 4.0,
+   "solve_seconds": 17.8,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "CR_L-CF_L",
+    "CR_L-ST_L"
+   ],
+   "peak_vonMises_MPa": 12.31,
+   "peak_at": [
+    22.93,
+    31.98,
+    -3.0
+   ],
+   "outside_vonMises_MPa": 9.37,
+   "outside_principal_MPa": -1.25,
+   "outside_at": [
+    20.77,
+    30.72,
+    -4.24
+   ],
+   "max_displacement_mm": 0.0312,
+   "allowable_MPa": 32.0,
+   "margin_outside": 3.42,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from the right, tray as a membrane",
+   "support": "bore of the socket CR_L-RB_T",
+   "governing_socket": "CR_L-ST_L",
+   "nominal_sleeve_MPa": 6.4
+  },
+  {
+   "part": "plain_CR_L",
+   "run": "plain_CR_L_M100",
+   "class": "",
+   "element_size_mm": 0.45,
+   "nodes": 48394,
+   "tetrahedra": 30521,
+   "collapsed_elements_removed": 0,
+   "mesh_seconds": 4.1,
+   "solve_seconds": 15.2,
+   "fixed_faces": 5,
+   "loaded_sockets": [
+    "CR_L-ST_L"
+   ],
+   "peak_vonMises_MPa": 16.26,
+   "peak_at": [
+    18.42,
+    30.18,
+    -2.62
+   ],
+   "outside_vonMises_MPa": 10.59,
+   "outside_principal_MPa": 0.08,
+   "outside_at": [
+    19.83,
+    29.36,
+    -1.91
+   ],
+   "max_displacement_mm": 0.0692,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on CR_L-ST_L",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 1.42
+  },
+  {
+   "part": "KitConnector_CF_T",
+   "run": "KitConnector_CF_T",
+   "class": "abnormal",
+   "element_size_mm": 0.9,
+   "nodes": 141550,
+   "tetrahedra": 87555,
+   "collapsed_elements_removed": 0,
+   "mesh_volume_over_cad": 0.9997,
+   "mesh_seconds": 14.2,
+   "solve_seconds": 81.2,
+   "fixed_faces": 6,
+   "loaded_sockets": [
+    "CF_T-CF_L",
+    "CF_T-CF_R",
+    "CF_T-RB_T",
+    "FY_L-NA_L",
+    "FY_L-HG",
+    "FY_R-NA_R",
+    "FY_R-HG"
+   ],
+   "peak_vonMises_MPa": 69.65,
+   "peak_at": [
+    89.0,
+    8.73,
+    40.0
+   ],
+   "outside_vonMises_MPa": 13.94,
+   "outside_principal_MPa": -1.6,
+   "outside_at": [
+    89.28,
+    15.93,
+    45.13
+   ],
+   "max_displacement_mm": 0.3002,
+   "allowable_MPa": 32.0,
+   "margin_outside": 2.3,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from the right, tray as a membrane",
+   "support": "mount holes",
+   "governing_socket": "FY_L-NA_L",
+   "nominal_sleeve_MPa": 7.456
+  },
+  {
+   "part": "KitConnector_HD",
+   "run": "KitConnector_HD",
+   "class": "abnormal",
+   "element_size_mm": 0.83,
+   "nodes": 105411,
+   "tetrahedra": 61666,
+   "collapsed_elements_removed": 0,
+   "mesh_volume_over_cad": 0.9996,
+   "mesh_seconds": 8.2,
+   "solve_seconds": 28.2,
+   "fixed_faces": 4,
+   "loaded_sockets": [
+    "HD-NA_L",
+    "HD-TE_L",
+    "HD-NA_R",
+    "HD-TE_R"
+   ],
+   "peak_vonMises_MPa": 19.42,
+   "peak_at": [
+    172.74,
+    9.94,
+    20.28
+   ],
+   "outside_vonMises_MPa": 19.42,
+   "outside_principal_MPa": -1.01,
+   "outside_at": [
+    172.74,
+    9.94,
+    20.28
+   ],
+   "max_displacement_mm": 0.0843,
+   "allowable_MPa": 32.0,
+   "margin_outside": 1.65,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from the right, tray as a membrane",
+   "support": "shoulder of the rear wall (where the rim of the head bears)",
+   "governing_socket": "HD-NA_L",
+   "nominal_sleeve_MPa": 18.339
+  },
+  {
+   "part": "KitConnector_CF_L",
+   "run": "KitConnector_CF_L",
+   "class": "abnormal",
+   "element_size_mm": 0.46,
+   "nodes": 83862,
+   "tetrahedra": 53511,
+   "collapsed_elements_removed": 0,
+   "mesh_volume_over_cad": 1.0003,
+   "mesh_seconds": 8.1,
+   "solve_seconds": 49.0,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "CF_L-CR_L",
+    "CF_L-TE_L",
+    "CF_L-NA_L"
+   ],
+   "peak_vonMises_MPa": 12.28,
+   "peak_at": [
+    85.53,
+    34.15,
+    -3.0
+   ],
+   "outside_vonMises_MPa": 6.85,
+   "outside_principal_MPa": -0.31,
+   "outside_at": [
+    84.63,
+    34.96,
+    -4.54
+   ],
+   "max_displacement_mm": 0.0371,
+   "allowable_MPa": 32.0,
+   "margin_outside": 4.67,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from above, tray as a membrane",
+   "support": "bore of the socket CF_L-CF_T",
+   "governing_socket": "CF_L-CR_L",
+   "nominal_sleeve_MPa": 5.619
+  },
+  {
+   "part": "KitConnector_CF_L",
+   "run": "KitConnector_CF_L_M100",
+   "class": "",
+   "element_size_mm": 0.46,
+   "nodes": 83997,
+   "tetrahedra": 53607,
+   "collapsed_elements_removed": 0,
+   "mesh_volume_over_cad": 1.0003,
+   "mesh_seconds": 7.6,
+   "solve_seconds": 41.7,
+   "fixed_faces": 6,
+   "loaded_sockets": [
+    "CF_L-CR_L"
+   ],
+   "peak_vonMises_MPa": 14.91,
+   "peak_at": [
+    85.56,
+    34.0,
+    -3.0
+   ],
+   "outside_vonMises_MPa": 8.15,
+   "outside_principal_MPa": 8.89,
+   "outside_at": [
+    86.04,
+    30.51,
+    -1.81
+   ],
+   "max_displacement_mm": 0.071,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on CF_L-CR_L",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 1.09
+  },
+  {
+   "part": "KitConnector_CF_R",
+   "run": "KitConnector_CF_R",
+   "class": "abnormal",
+   "element_size_mm": 0.46,
+   "nodes": 84240,
+   "tetrahedra": 53791,
+   "collapsed_elements_removed": 0,
+   "mesh_volume_over_cad": 1.0003,
+   "mesh_seconds": 8.8,
+   "solve_seconds": 42.4,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "CF_R-CR_R",
+    "CF_R-TE_R",
+    "CF_R-NA_R"
+   ],
+   "peak_vonMises_MPa": 12.33,
+   "peak_at": [
+    85.53,
+    -34.15,
+    -3.0
+   ],
+   "outside_vonMises_MPa": 6.85,
+   "outside_principal_MPa": -0.31,
+   "outside_at": [
+    84.63,
+    -34.96,
+    -4.54
+   ],
+   "max_displacement_mm": 0.0372,
+   "allowable_MPa": 32.0,
+   "margin_outside": 4.67,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from above, tray as a membrane",
+   "support": "bore of the socket CF_R-CF_T",
+   "governing_socket": "CF_R-CR_R",
+   "nominal_sleeve_MPa": 5.619
+  },
+  {
+   "part": "KitConnector_CF_R",
+   "run": "KitConnector_CF_R_M100",
+   "class": "",
+   "element_size_mm": 0.46,
+   "nodes": 84224,
+   "tetrahedra": 53759,
+   "collapsed_elements_removed": 0,
+   "mesh_volume_over_cad": 1.0003,
+   "mesh_seconds": 11.8,
+   "solve_seconds": 45.9,
+   "fixed_faces": 6,
+   "loaded_sockets": [
+    "CF_R-CR_R"
+   ],
+   "peak_vonMises_MPa": 15.08,
+   "peak_at": [
+    85.56,
+    -34.0,
+    -3.0
+   ],
+   "outside_vonMises_MPa": 8.44,
+   "outside_principal_MPa": 9.09,
+   "outside_at": [
+    86.05,
+    -30.5,
+    -2.02
+   ],
+   "max_displacement_mm": 0.0711,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on CF_R-CR_R",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 7.484,
+   "kt_outside": 1.13
+  },
+  {
+   "part": "KitConnector_NA_L",
+   "run": "KitConnector_NA_L",
+   "class": "abnormal",
+   "element_size_mm": 0.58,
+   "nodes": 121199,
+   "tetrahedra": 74989,
+   "collapsed_elements_removed": 89,
+   "mesh_volume_over_cad": 1.0004,
+   "mesh_seconds": 19.0,
+   "solve_seconds": 89.0,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "NA_L-FY_L",
+    "NA_L-TE_L",
+    "NA_L-CF_L",
+    "NA_L-HD",
+    "NA_L-NA_R"
+   ],
+   "peak_vonMises_MPa": 65.82,
+   "peak_at": [
+    143.18,
+    14.8,
+    32.68
+   ],
+   "outside_vonMises_MPa": 11.02,
+   "outside_principal_MPa": -0.41,
+   "outside_at": [
+    142.96,
+    15.93,
+    33.68
+   ],
+   "max_displacement_mm": 0.0909,
+   "allowable_MPa": 32.0,
+   "margin_outside": 2.9,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from the right, tray as a membrane",
+   "support": "bore of the socket NA_L-HG",
+   "governing_socket": "NA_L-HD",
+   "nominal_sleeve_MPa": 12.522
+  },
+  {
+   "part": "KitConnector_NA_L",
+   "run": "KitConnector_NA_L_M100",
+   "class": "",
+   "element_size_mm": 0.58,
+   "nodes": 121473,
+   "tetrahedra": 75203,
+   "collapsed_elements_removed": 89,
+   "mesh_volume_over_cad": 1.0004,
+   "mesh_seconds": 13.4,
+   "solve_seconds": 77.1,
+   "fixed_faces": 11,
+   "loaded_sockets": [
+    "NA_L-HD"
+   ],
+   "peak_vonMises_MPa": 20.31,
+   "peak_at": [
+    154.2,
+    13.95,
+    29.23
+   ],
+   "outside_vonMises_MPa": 6.03,
+   "outside_principal_MPa": -0.25,
+   "outside_at": [
+    152.96,
+    9.35,
+    28.93
+   ],
+   "max_displacement_mm": 0.0249,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on NA_L-HD",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 4.6,
+   "kt_outside": 1.31
+  },
+  {
+   "part": "KitConnector_NA_R",
+   "run": "KitConnector_NA_R",
+   "class": "abnormal",
+   "element_size_mm": 0.58,
+   "nodes": 121433,
+   "tetrahedra": 75193,
+   "collapsed_elements_removed": 91,
+   "mesh_volume_over_cad": 1.0004,
+   "mesh_seconds": 21.8,
+   "solve_seconds": 85.4,
+   "fixed_faces": 1,
+   "loaded_sockets": [
+    "NA_R-FY_R",
+    "NA_R-TE_R",
+    "NA_R-CF_R",
+    "NA_R-HD",
+    "NA_R-NA_L"
+   ],
+   "peak_vonMises_MPa": 65.74,
+   "peak_at": [
+    143.18,
+    -14.8,
+    32.68
+   ],
+   "outside_vonMises_MPa": 11.01,
+   "outside_principal_MPa": -0.41,
+   "outside_at": [
+    142.96,
+    -15.93,
+    33.68
+   ],
+   "max_displacement_mm": 0.0912,
+   "allowable_MPa": 32.0,
+   "margin_outside": 2.91,
+   "cut_for_meshing": "node",
+   "mesh_algorithm_2d": "Automatic",
+   "load_case": "nose impact 140 N 30 deg from the left, tray as a membrane",
+   "support": "bore of the socket NA_R-HG",
+   "governing_socket": "NA_R-HD",
+   "nominal_sleeve_MPa": 12.522
+  },
+  {
+   "part": "KitConnector_NA_R",
+   "run": "KitConnector_NA_R_M100",
+   "class": "",
+   "element_size_mm": 0.58,
+   "nodes": 121428,
+   "tetrahedra": 75174,
+   "collapsed_elements_removed": 91,
+   "mesh_volume_over_cad": 1.0004,
+   "mesh_seconds": 13.5,
+   "solve_seconds": 65.8,
+   "fixed_faces": 11,
+   "loaded_sockets": [
+    "NA_R-HD"
+   ],
+   "peak_vonMises_MPa": 19.78,
+   "peak_at": [
+    154.2,
+    -13.95,
+    29.23
+   ],
+   "outside_vonMises_MPa": 6.0,
+   "outside_principal_MPa": -0.23,
+   "outside_at": [
+    153.06,
+    -9.41,
+    29.07
+   ],
+   "max_displacement_mm": 0.0249,
+   "allowable_MPa": 0.0,
+   "margin_outside": null,
+   "load_case": "pure bending 100 N mm on NA_R-HD",
+   "support": "the other bores",
+   "nominal_sleeve_MPa": 4.6,
+   "kt_outside": 1.3
+  }
+ ]
+}

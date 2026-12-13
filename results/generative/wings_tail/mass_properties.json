@@ -1,0 +1,95 @@
+{
+ "_doc": "CAD mass properties (tools/freecad/build_wings_tail.py mass_properties): mass [kg], com [m] and inertia about the com [kg m^2] in the link frame at joint angle 0; parts and densities as in tools/freecad/check_kit.py",
+ "link_4": {
+  "group": "WT_WingL",
+  "mass": 0.024125,
+  "com": [
+   0.055484,
+   0.021561,
+   -0.197333
+  ],
+  "inertia": {
+   "ixx": 0.000532406,
+   "iyy": 0.000596674,
+   "izz": 7.55914e-05,
+   "ixy": -6.37281e-06,
+   "ixz": 7.50416e-05,
+   "iyz": 5.34479e-05
+  },
+  "mass_g": 24.12,
+  "com_layout_mm_at_q0": [
+   55.48,
+   219.33,
+   59.06
+  ]
+ },
+ "link_6": {
+  "group": "WT_WingR",
+  "mass": 0.024125,
+  "com": [
+   -0.053518,
+   0.02156,
+   0.197333
+  ],
+  "inertia": {
+   "ixx": 0.000532407,
+   "iyy": 0.000596674,
+   "izz": 7.55904e-05,
+   "ixy": -6.37289e-06,
+   "ixz": -7.50381e-05,
+   "iyz": -5.34485e-05
+  },
+  "mass_g": 24.12,
+  "com_layout_mm_at_q0": [
+   55.48,
+   -219.33,
+   59.06
+  ]
+ },
+ "link_8": {
+  "group": "WT_ElevonL",
+  "mass": 0.004977,
+  "com": [
+   -0.116286,
+   0.000306,
+   -0.032394
+  ],
+  "inertia": {
+   "ixx": 4.81014e-06,
+   "iyy": 3.28582e-05,
+   "izz": 2.80755e-05,
+   "ixy": 1.87695e-07,
+   "ixz": -3.66555e-06,
+   "iyz": 7.68218e-08
+  },
+  "mass_g": 4.98,
+  "com_layout_mm_at_q0": [
+   -266.0,
+   32.39,
+   26.81
+  ]
+ },
+ "link_10": {
+  "group": "WT_ElevonR",
+  "mass": 0.004977,
+  "com": [
+   -0.116286,
+   0.000306,
+   0.032394
+  ],
+  "inertia": {
+   "ixx": 4.81014e-06,
+   "iyy": 3.28582e-05,
+   "izz": 2.80755e-05,
+   "ixy": 1.87722e-07,
+   "ixz": 3.66555e-06,
+   "iyz": -7.68569e-08
+  },
+  "mass_g": 4.98,
+  "com_layout_mm_at_q0": [
+   -266.0,
+   -32.39,
+   26.81
+  ]
+ }
+}

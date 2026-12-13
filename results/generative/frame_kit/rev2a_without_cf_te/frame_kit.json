@@ -1,0 +1,2383 @@
+{
+ "_doc": "bird3 frame kit, revision 2 'hinge-line frame' (tools/hinge_frame.py).  Layout frame, mm.  Members: kind rod (pultruded carbon rod, glued in printed sockets), tube (6 x 4 pultruded carbon longeron on a hinge line, the titanium torsion bar runs free inside), web (printed, part of a connector), block (the 7075 torsion-bar anchor).",
+ "layout": "hinge_line",
+ "tube": {
+  "od": 6.0,
+  "id": 4.0
+ },
+ "nodes": [
+  {
+   "name": "RB_T",
+   "xyz": [
+    38.0,
+    0.0,
+    52.0
+   ],
+   "kind": "support",
+   "mount": {
+    "type": "yoke_rear",
+    "face_x": 41.3,
+    "bolt_z": 42.5
+   }
+  },
+  {
+   "name": "LR_L",
+   "xyz": [
+    36.8,
+    22.0,
+    37.5
+   ],
+   "kind": "support",
+   "mount": {
+    "type": "yoke_rear_cup"
+   }
+  },
+  {
+   "name": "ST_L",
+   "xyz": [
+    2.0,
+    16.0,
+    1.5
+   ],
+   "kind": "support",
+   "mount": {
+    "type": "servo_tray"
+   }
+  },
+  {
+   "name": "LR_R",
+   "xyz": [
+    36.8,
+    -22.0,
+    37.5
+   ],
+   "kind": "support",
+   "mount": {
+    "type": "yoke_rear_cup"
+   }
+  },
+  {
+   "name": "ST_R",
+   "xyz": [
+    2.0,
+    -16.0,
+    1.5
+   ],
+   "kind": "support",
+   "mount": {
+    "type": "servo_tray"
+   }
+  },
+  {
+   "name": "CF_T",
+   "xyz": [
+    88.5,
+    0.0,
+    52.0
+   ],
+   "kind": "support",
+   "mount": {
+    "type": "yoke_front",
+    "face_x": 82.0,
+    "bolt_z": 42.5
+   }
+  },
+  {
+   "name": "FY_L",
+   "xyz": [
+    89.0,
+    14.0,
+    47.0
+   ],
+   "kind": "support",
+   "mount": {
+    "type": "yoke_front_lobe"
+   }
+  },
+  {
+   "name": "TE_L",
+   "xyz": [
+    151.0,
+    20.0,
+    -14.0
+   ],
+   "kind": "support",
+   "mount": {
+    "type": "tray_edge"
+   }
+  },
+  {
+   "name": "FY_R",
+   "xyz": [
+    89.0,
+    -14.0,
+    47.0
+   ],
+   "kind": "support",
+   "mount": {
+    "type": "yoke_front_lobe"
+   }
+  },
+  {
+   "name": "TE_R",
+   "xyz": [
+    151.0,
+    -20.0,
+    -14.0
+   ],
+   "kind": "support",
+   "mount": {
+    "type": "tray_edge"
+   }
+  },
+  {
+   "name": "S1_L",
+   "xyz": [
+    20.0,
+    22.0,
+    37.5
+   ],
+   "kind": "collar",
+   "mount": {
+    "type": "collar"
+   }
+  },
+  {
+   "name": "S2_L",
+   "xyz": [
+    -24.0,
+    22.0,
+    37.5
+   ],
+   "kind": "collar",
+   "mount": {
+    "type": "collar"
+   }
+  },
+  {
+   "name": "K_L",
+   "xyz": [
+    -44.0,
+    22.0,
+    37.5
+   ],
+   "kind": "knuckle",
+   "mount": {
+    "type": "wing_knuckle"
+   }
+  },
+  {
+   "name": "LE_L",
+   "xyz": [
+    -66.0,
+    22.0,
+    37.5
+   ],
+   "kind": "cup",
+   "mount": {
+    "type": "anchor_cup"
+   }
+  },
+  {
+   "name": "AN_L",
+   "xyz": [
+    -71.0,
+    13.0,
+    29.0
+   ],
+   "kind": "anchor",
+   "mount": {
+    "type": "anchor",
+    "face_z": 33.5
+   }
+  },
+  {
+   "name": "S1_R",
+   "xyz": [
+    20.0,
+    -22.0,
+    37.5
+   ],
+   "kind": "collar",
+   "mount": {
+    "type": "collar"
+   }
+  },
+  {
+   "name": "S2_R",
+   "xyz": [
+    -24.0,
+    -22.0,
+    37.5
+   ],
+   "kind": "collar",
+   "mount": {
+    "type": "collar"
+   }
+  },
+  {
+   "name": "K_R",
+   "xyz": [
+    -44.0,
+    -22.0,
+    37.5
+   ],
+   "kind": "knuckle",
+   "mount": {
+    "type": "wing_knuckle"
+   }
+  },
+  {
+   "name": "LE_R",
+   "xyz": [
+    -66.0,
+    -22.0,
+    37.5
+   ],
+   "kind": "cup",
+   "mount": {
+    "type": "anchor_cup"
+   }
+  },
+  {
+   "name": "AN_R",
+   "xyz": [
+    -71.0,
+    -13.0,
+    29.0
+   ],
+   "kind": "anchor",
+   "mount": {
+    "type": "anchor",
+    "face_z": 33.5
+   }
+  },
+  {
+   "name": "H1",
+   "xyz": [
+    -2.0,
+    0.0,
+    37.5
+   ],
+   "kind": "free",
+   "mount": {
+    "type": "hub"
+   }
+  },
+  {
+   "name": "H2",
+   "xyz": [
+    -45.0,
+    0.0,
+    37.5
+   ],
+   "kind": "free",
+   "mount": {
+    "type": "hub"
+   }
+  },
+  {
+   "name": "C20_B",
+   "xyz": [
+    -20.0,
+    0.0,
+    -12.0
+   ],
+   "kind": "free",
+   "mount": {}
+  },
+  {
+   "name": "C71_B",
+   "xyz": [
+    -71.0,
+    0.0,
+    -7.0
+   ],
+   "kind": "free",
+   "mount": {}
+  },
+  {
+   "name": "TAIL",
+   "xyz": [
+    -144.0,
+    0.0,
+    22.0
+   ],
+   "kind": "tail",
+   "mount": {
+    "type": "tail_hub",
+    "axle": [
+     -149.7,
+     0.0,
+     26.5
+    ]
+   }
+  },
+  {
+   "name": "CR_L",
+   "xyz": [
+    20.0,
+    33.0,
+    -3.0
+   ],
+   "kind": "free",
+   "mount": {}
+  },
+  {
+   "name": "CF_L",
+   "xyz": [
+    88.5,
+    33.0,
+    -3.0
+   ],
+   "kind": "free",
+   "mount": {}
+  },
+  {
+   "name": "NA_L",
+   "xyz": [
+    150.0,
+    14.0,
+    30.0
+   ],
+   "kind": "free",
+   "mount": {
+    "type": "arch_knee"
+   }
+  },
+  {
+   "name": "CR_R",
+   "xyz": [
+    20.0,
+    -33.0,
+    -3.0
+   ],
+   "kind": "free",
+   "mount": {}
+  },
+  {
+   "name": "CF_R",
+   "xyz": [
+    88.5,
+    -33.0,
+    -3.0
+   ],
+   "kind": "free",
+   "mount": {}
+  },
+  {
+   "name": "NA_R",
+   "xyz": [
+    150.0,
+    -14.0,
+    30.0
+   ],
+   "kind": "free",
+   "mount": {
+    "type": "arch_knee"
+   }
+  },
+  {
+   "name": "HG",
+   "xyz": [
+    119.5,
+    0.0,
+    38.5
+   ],
+   "kind": "free",
+   "mount": {
+    "type": "gps_hub"
+   }
+  }
+ ],
+ "members": [
+  {
+   "index": 0,
+   "a": 1,
+   "b": 10,
+   "kind": "tube",
+   "d": 6.0,
+   "d_in": 4.0,
+   "material": "cfrp",
+   "node_distance": 16.8
+  },
+  {
+   "index": 1,
+   "a": 10,
+   "b": 11,
+   "kind": "tube",
+   "d": 6.0,
+   "d_in": 4.0,
+   "material": "cfrp",
+   "node_distance": 44.0
+  },
+  {
+   "index": 2,
+   "a": 11,
+   "b": 12,
+   "kind": "tube",
+   "d": 6.0,
+   "d_in": 4.0,
+   "material": "cfrp",
+   "node_distance": 20.0
+  },
+  {
+   "index": 3,
+   "a": 12,
+   "b": 13,
+   "kind": "tube",
+   "d": 6.0,
+   "d_in": 4.0,
+   "material": "cfrp",
+   "node_distance": 22.0
+  },
+  {
+   "index": 4,
+   "a": 13,
+   "b": 14,
+   "kind": "web",
+   "d": 6.0,
+   "d_in": 0.0,
+   "material": "pa12",
+   "node_distance": 13.35
+  },
+  {
+   "index": 5,
+   "a": 10,
+   "b": 20,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 31.11,
+   "cut_length": 22.4
+  },
+  {
+   "index": 6,
+   "a": 11,
+   "b": 20,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 31.11,
+   "cut_length": 22.4
+  },
+  {
+   "index": 7,
+   "a": 11,
+   "b": 21,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 30.41,
+   "cut_length": 21.7
+  },
+  {
+   "index": 8,
+   "a": 13,
+   "b": 21,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 30.41,
+   "cut_length": 21.7
+  },
+  {
+   "index": 9,
+   "a": 2,
+   "b": 14,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 78.07,
+   "cut_length": 68.9
+  },
+  {
+   "index": 10,
+   "a": 2,
+   "b": 23,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 75.21,
+   "cut_length": 62.1
+  },
+  {
+   "index": 11,
+   "a": 14,
+   "b": 23,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 38.28,
+   "cut_length": 30.8
+  },
+  {
+   "index": 12,
+   "a": 14,
+   "b": 24,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 74.48,
+   "cut_length": 62.8
+  },
+  {
+   "index": 13,
+   "a": 0,
+   "b": 25,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 66.62,
+   "cut_length": 60.4
+  },
+  {
+   "index": 14,
+   "a": 5,
+   "b": 26,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 64.14,
+   "cut_length": 57.9
+  },
+  {
+   "index": 15,
+   "a": 25,
+   "b": 26,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 68.5,
+   "cut_length": 62.3
+  },
+  {
+   "index": 16,
+   "a": 25,
+   "b": 2,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 25.16,
+   "cut_length": 19.0
+  },
+  {
+   "index": 17,
+   "a": 6,
+   "b": 27,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 63.32,
+   "cut_length": 48.8
+  },
+  {
+   "index": 18,
+   "a": 6,
+   "b": 31,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 34.62,
+   "cut_length": 23.6
+  },
+  {
+   "index": 19,
+   "a": 27,
+   "b": 31,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 34.62,
+   "cut_length": 23.6
+  },
+  {
+   "index": 20,
+   "a": 27,
+   "b": 7,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 44.42,
+   "cut_length": 38.2
+  },
+  {
+   "index": 21,
+   "a": 3,
+   "b": 15,
+   "kind": "tube",
+   "d": 6.0,
+   "d_in": 4.0,
+   "material": "cfrp",
+   "node_distance": 16.8
+  },
+  {
+   "index": 22,
+   "a": 15,
+   "b": 16,
+   "kind": "tube",
+   "d": 6.0,
+   "d_in": 4.0,
+   "material": "cfrp",
+   "node_distance": 44.0
+  },
+  {
+   "index": 23,
+   "a": 16,
+   "b": 17,
+   "kind": "tube",
+   "d": 6.0,
+   "d_in": 4.0,
+   "material": "cfrp",
+   "node_distance": 20.0
+  },
+  {
+   "index": 24,
+   "a": 17,
+   "b": 18,
+   "kind": "tube",
+   "d": 6.0,
+   "d_in": 4.0,
+   "material": "cfrp",
+   "node_distance": 22.0
+  },
+  {
+   "index": 25,
+   "a": 18,
+   "b": 19,
+   "kind": "web",
+   "d": 6.0,
+   "d_in": 0.0,
+   "material": "pa12",
+   "node_distance": 13.35
+  },
+  {
+   "index": 26,
+   "a": 15,
+   "b": 20,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 31.11,
+   "cut_length": 22.4
+  },
+  {
+   "index": 27,
+   "a": 16,
+   "b": 20,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 31.11,
+   "cut_length": 22.4
+  },
+  {
+   "index": 28,
+   "a": 16,
+   "b": 21,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 30.41,
+   "cut_length": 21.7
+  },
+  {
+   "index": 29,
+   "a": 18,
+   "b": 21,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 30.41,
+   "cut_length": 21.7
+  },
+  {
+   "index": 30,
+   "a": 4,
+   "b": 19,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 78.07,
+   "cut_length": 68.9
+  },
+  {
+   "index": 31,
+   "a": 4,
+   "b": 23,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 75.21,
+   "cut_length": 62.1
+  },
+  {
+   "index": 32,
+   "a": 19,
+   "b": 23,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 38.28,
+   "cut_length": 30.8
+  },
+  {
+   "index": 33,
+   "a": 19,
+   "b": 24,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 74.48,
+   "cut_length": 62.8
+  },
+  {
+   "index": 34,
+   "a": 0,
+   "b": 28,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 66.62,
+   "cut_length": 60.4
+  },
+  {
+   "index": 35,
+   "a": 5,
+   "b": 29,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 64.14,
+   "cut_length": 57.9
+  },
+  {
+   "index": 36,
+   "a": 28,
+   "b": 29,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 68.5,
+   "cut_length": 62.3
+  },
+  {
+   "index": 37,
+   "a": 28,
+   "b": 4,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 25.16,
+   "cut_length": 19.0
+  },
+  {
+   "index": 38,
+   "a": 8,
+   "b": 30,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 63.32,
+   "cut_length": 48.8
+  },
+  {
+   "index": 39,
+   "a": 8,
+   "b": 31,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 34.62,
+   "cut_length": 23.6
+  },
+  {
+   "index": 40,
+   "a": 30,
+   "b": 31,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 34.62,
+   "cut_length": 23.6
+  },
+  {
+   "index": 41,
+   "a": 30,
+   "b": 9,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 44.42,
+   "cut_length": 38.2
+  },
+  {
+   "index": 42,
+   "a": 23,
+   "b": 24,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 78.55,
+   "cut_length": 69.4
+  },
+  {
+   "index": 43,
+   "a": 0,
+   "b": 5,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 50.5,
+   "cut_length": 44.3
+  },
+  {
+   "index": 44,
+   "a": 27,
+   "b": 30,
+   "kind": "rod",
+   "d": 2.0,
+   "d_in": 0.0,
+   "material": "cfrp",
+   "node_distance": 28.0,
+   "cut_length": 21.8
+  },
+  {
+   "index": 45,
+   "a": 14,
+   "b": 19,
+   "kind": "block",
+   "d": 6.0,
+   "d_in": 0.0,
+   "material": "al7075",
+   "node_distance": 26.0
+  }
+ ],
+ "connectors": [
+  {
+   "node": 0,
+   "name": "RB_T",
+   "kind": "support",
+   "mount": {
+    "type": "yoke_rear",
+    "face_x": 41.3,
+    "bolt_z": 42.5
+   },
+   "xyz": [
+    38.0,
+    0.0,
+    52.0
+   ],
+   "rods": [
+    13,
+    34,
+    43
+   ],
+   "directions": [
+    [
+     -0.2702,
+     0.49536,
+     -0.8256
+    ],
+    [
+     -0.2702,
+     -0.49536,
+     -0.8256
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    3.1,
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 1,
+   "name": "LR_L",
+   "kind": "support",
+   "mount": {
+    "type": "yoke_rear_cup"
+   },
+   "xyz": [
+    36.8,
+    22.0,
+    37.5
+   ],
+   "rods": [],
+   "directions": [],
+   "socket_start": [],
+   "socket_depth": [],
+   "rod_diameter": [],
+   "tube": {
+    "od": 6.0,
+    "id": 4.0,
+    "directions": [
+     [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "node": 2,
+   "name": "ST_L",
+   "kind": "support",
+   "mount": {
+    "type": "servo_tray"
+   },
+   "xyz": [
+    2.0,
+    16.0,
+    1.5
+   ],
+   "rods": [
+    9,
+    10,
+    16
+   ],
+   "directions": [
+    [
+     -0.93511,
+     -0.03843,
+     0.35227
+    ],
+    [
+     -0.97056,
+     -0.21272,
+     -0.11301
+    ],
+    [
+     0.71529,
+     0.67556,
+     -0.17882
+    ]
+   ],
+   "socket_start": [
+    6.02,
+    6.02,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 3,
+   "name": "LR_R",
+   "kind": "support",
+   "mount": {
+    "type": "yoke_rear_cup"
+   },
+   "xyz": [
+    36.8,
+    -22.0,
+    37.5
+   ],
+   "rods": [],
+   "directions": [],
+   "socket_start": [],
+   "socket_depth": [],
+   "rod_diameter": [],
+   "tube": {
+    "od": 6.0,
+    "id": 4.0,
+    "directions": [
+     [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "node": 4,
+   "name": "ST_R",
+   "kind": "support",
+   "mount": {
+    "type": "servo_tray"
+   },
+   "xyz": [
+    2.0,
+    -16.0,
+    1.5
+   ],
+   "rods": [
+    30,
+    31,
+    37
+   ],
+   "directions": [
+    [
+     -0.93511,
+     0.03843,
+     0.35227
+    ],
+    [
+     -0.97056,
+     0.21272,
+     -0.11301
+    ],
+    [
+     0.71529,
+     -0.67556,
+     -0.17882
+    ]
+   ],
+   "socket_start": [
+    6.02,
+    6.02,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 5,
+   "name": "CF_T",
+   "kind": "support",
+   "mount": {
+    "type": "yoke_front",
+    "face_x": 82.0,
+    "bolt_z": 42.5
+   },
+   "xyz": [
+    88.5,
+    0.0,
+    52.0
+   ],
+   "rods": [
+    14,
+    35,
+    43
+   ],
+   "directions": [
+    [
+     0.0,
+     0.5145,
+     -0.85749
+    ],
+    [
+     0.0,
+     -0.5145,
+     -0.85749
+    ],
+    [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    3.1,
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 6,
+   "name": "FY_L",
+   "kind": "support",
+   "mount": {
+    "type": "yoke_front_lobe"
+   },
+   "xyz": [
+    89.0,
+    14.0,
+    47.0
+   ],
+   "rods": [
+    17,
+    18
+   ],
+   "directions": [
+    [
+     0.96329,
+     0.0,
+     -0.26846
+    ],
+    [
+     0.88101,
+     -0.4044,
+     -0.24553
+    ]
+   ],
+   "socket_start": [
+    7.26,
+    7.26
+   ],
+   "socket_depth": [
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 7,
+   "name": "TE_L",
+   "kind": "support",
+   "mount": {
+    "type": "tray_edge"
+   },
+   "xyz": [
+    151.0,
+    20.0,
+    -14.0
+   ],
+   "rods": [
+    20
+   ],
+   "directions": [
+    [
+     -0.02251,
+     -0.13508,
+     0.99058
+    ]
+   ],
+   "socket_start": [
+    3.1
+   ],
+   "socket_depth": [
+    6.0
+   ],
+   "rod_diameter": [
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 8,
+   "name": "FY_R",
+   "kind": "support",
+   "mount": {
+    "type": "yoke_front_lobe"
+   },
+   "xyz": [
+    89.0,
+    -14.0,
+    47.0
+   ],
+   "rods": [
+    38,
+    39
+   ],
+   "directions": [
+    [
+     0.96329,
+     0.0,
+     -0.26846
+    ],
+    [
+     0.88101,
+     0.4044,
+     -0.24553
+    ]
+   ],
+   "socket_start": [
+    7.26,
+    7.26
+   ],
+   "socket_depth": [
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 9,
+   "name": "TE_R",
+   "kind": "support",
+   "mount": {
+    "type": "tray_edge"
+   },
+   "xyz": [
+    151.0,
+    -20.0,
+    -14.0
+   ],
+   "rods": [
+    41
+   ],
+   "directions": [
+    [
+     -0.02251,
+     0.13508,
+     0.99058
+    ]
+   ],
+   "socket_start": [
+    3.1
+   ],
+   "socket_depth": [
+    6.0
+   ],
+   "rod_diameter": [
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 10,
+   "name": "S1_L",
+   "kind": "collar",
+   "mount": {
+    "type": "collar"
+   },
+   "xyz": [
+    20.0,
+    22.0,
+    37.5
+   ],
+   "rods": [
+    5
+   ],
+   "directions": [
+    [
+     -0.70711,
+     -0.70711,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    5.6
+   ],
+   "socket_depth": [
+    6.0
+   ],
+   "rod_diameter": [
+    2.0
+   ],
+   "tube": {
+    "od": 6.0,
+    "id": 4.0,
+    "directions": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "node": 11,
+   "name": "S2_L",
+   "kind": "collar",
+   "mount": {
+    "type": "collar"
+   },
+   "xyz": [
+    -24.0,
+    22.0,
+    37.5
+   ],
+   "rods": [
+    6,
+    7
+   ],
+   "directions": [
+    [
+     0.70711,
+     -0.70711,
+     0.0
+    ],
+    [
+     -0.69048,
+     -0.72336,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    5.6,
+    5.6
+   ],
+   "socket_depth": [
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0
+   ],
+   "tube": {
+    "od": 6.0,
+    "id": 4.0,
+    "directions": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "node": 12,
+   "name": "K_L",
+   "kind": "knuckle",
+   "mount": {
+    "type": "wing_knuckle"
+   },
+   "xyz": [
+    -44.0,
+    22.0,
+    37.5
+   ],
+   "rods": [],
+   "directions": [],
+   "socket_start": [],
+   "socket_depth": [],
+   "rod_diameter": [],
+   "tube": {
+    "od": 6.0,
+    "id": 4.0,
+    "directions": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "node": 13,
+   "name": "LE_L",
+   "kind": "cup",
+   "mount": {
+    "type": "anchor_cup"
+   },
+   "xyz": [
+    -66.0,
+    22.0,
+    37.5
+   ],
+   "rods": [
+    8
+   ],
+   "directions": [
+    [
+     0.69048,
+     -0.72336,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    5.6
+   ],
+   "socket_depth": [
+    6.0
+   ],
+   "rod_diameter": [
+    2.0
+   ],
+   "tube": {
+    "od": 6.0,
+    "id": 4.0,
+    "directions": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "node": 14,
+   "name": "AN_L",
+   "kind": "anchor",
+   "mount": {
+    "type": "anchor",
+    "face_z": 33.5
+   },
+   "xyz": [
+    -71.0,
+    13.0,
+    29.0
+   ],
+   "rods": [
+    9,
+    11,
+    12
+   ],
+   "directions": [
+    [
+     0.93511,
+     0.03843,
+     -0.35227
+    ],
+    [
+     0.0,
+     -0.33964,
+     -0.94055
+    ],
+    [
+     -0.98015,
+     -0.17455,
+     -0.09399
+    ]
+   ],
+   "socket_start": [
+    3.1,
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 15,
+   "name": "S1_R",
+   "kind": "collar",
+   "mount": {
+    "type": "collar"
+   },
+   "xyz": [
+    20.0,
+    -22.0,
+    37.5
+   ],
+   "rods": [
+    26
+   ],
+   "directions": [
+    [
+     -0.70711,
+     0.70711,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    5.6
+   ],
+   "socket_depth": [
+    6.0
+   ],
+   "rod_diameter": [
+    2.0
+   ],
+   "tube": {
+    "od": 6.0,
+    "id": 4.0,
+    "directions": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "node": 16,
+   "name": "S2_R",
+   "kind": "collar",
+   "mount": {
+    "type": "collar"
+   },
+   "xyz": [
+    -24.0,
+    -22.0,
+    37.5
+   ],
+   "rods": [
+    27,
+    28
+   ],
+   "directions": [
+    [
+     0.70711,
+     0.70711,
+     0.0
+    ],
+    [
+     -0.69048,
+     0.72336,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    5.6,
+    5.6
+   ],
+   "socket_depth": [
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0
+   ],
+   "tube": {
+    "od": 6.0,
+    "id": 4.0,
+    "directions": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "node": 17,
+   "name": "K_R",
+   "kind": "knuckle",
+   "mount": {
+    "type": "wing_knuckle"
+   },
+   "xyz": [
+    -44.0,
+    -22.0,
+    37.5
+   ],
+   "rods": [],
+   "directions": [],
+   "socket_start": [],
+   "socket_depth": [],
+   "rod_diameter": [],
+   "tube": {
+    "od": 6.0,
+    "id": 4.0,
+    "directions": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ],
+     [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "node": 18,
+   "name": "LE_R",
+   "kind": "cup",
+   "mount": {
+    "type": "anchor_cup"
+   },
+   "xyz": [
+    -66.0,
+    -22.0,
+    37.5
+   ],
+   "rods": [
+    29
+   ],
+   "directions": [
+    [
+     0.69048,
+     0.72336,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    5.6
+   ],
+   "socket_depth": [
+    6.0
+   ],
+   "rod_diameter": [
+    2.0
+   ],
+   "tube": {
+    "od": 6.0,
+    "id": 4.0,
+    "directions": [
+     [
+      1.0,
+      0.0,
+      0.0
+     ]
+    ]
+   }
+  },
+  {
+   "node": 19,
+   "name": "AN_R",
+   "kind": "anchor",
+   "mount": {
+    "type": "anchor",
+    "face_z": 33.5
+   },
+   "xyz": [
+    -71.0,
+    -13.0,
+    29.0
+   ],
+   "rods": [
+    30,
+    32,
+    33
+   ],
+   "directions": [
+    [
+     0.93511,
+     -0.03843,
+     -0.35227
+    ],
+    [
+     0.0,
+     0.33964,
+     -0.94055
+    ],
+    [
+     -0.98015,
+     0.17455,
+     -0.09399
+    ]
+   ],
+   "socket_start": [
+    3.1,
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 20,
+   "name": "H1",
+   "kind": "free",
+   "mount": {
+    "type": "hub"
+   },
+   "xyz": [
+    -2.0,
+    0.0,
+    37.5
+   ],
+   "rods": [
+    5,
+    6,
+    26,
+    27
+   ],
+   "directions": [
+    [
+     0.70711,
+     0.70711,
+     0.0
+    ],
+    [
+     -0.70711,
+     0.70711,
+     0.0
+    ],
+    [
+     0.70711,
+     -0.70711,
+     0.0
+    ],
+    [
+     -0.70711,
+     -0.70711,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    3.1,
+    3.1,
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 21,
+   "name": "H2",
+   "kind": "free",
+   "mount": {
+    "type": "hub"
+   },
+   "xyz": [
+    -45.0,
+    0.0,
+    37.5
+   ],
+   "rods": [
+    7,
+    8,
+    28,
+    29
+   ],
+   "directions": [
+    [
+     0.69048,
+     0.72336,
+     0.0
+    ],
+    [
+     -0.69048,
+     0.72336,
+     0.0
+    ],
+    [
+     0.69048,
+     -0.72336,
+     0.0
+    ],
+    [
+     -0.69048,
+     -0.72336,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    3.1,
+    3.1,
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 23,
+   "name": "C71_B",
+   "kind": "free",
+   "mount": {},
+   "xyz": [
+    -71.0,
+    0.0,
+    -7.0
+   ],
+   "rods": [
+    10,
+    11,
+    31,
+    32,
+    42
+   ],
+   "directions": [
+    [
+     0.97056,
+     0.21272,
+     0.11301
+    ],
+    [
+     0.0,
+     0.33964,
+     0.94055
+    ],
+    [
+     0.97056,
+     -0.21272,
+     0.11301
+    ],
+    [
+     0.0,
+     -0.33964,
+     0.94055
+    ],
+    [
+     -0.92935,
+     0.0,
+     0.36919
+    ]
+   ],
+   "socket_start": [
+    7.05,
+    4.42,
+    7.05,
+    4.42,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 24,
+   "name": "TAIL",
+   "kind": "tail",
+   "mount": {
+    "type": "tail_hub",
+    "axle": [
+     -149.7,
+     0.0,
+     26.5
+    ]
+   },
+   "xyz": [
+    -144.0,
+    0.0,
+    22.0
+   ],
+   "rods": [
+    12,
+    33,
+    42
+   ],
+   "directions": [
+    [
+     0.98015,
+     0.17455,
+     0.09399
+    ],
+    [
+     0.98015,
+     -0.17455,
+     0.09399
+    ],
+    [
+     0.92935,
+     0.0,
+     -0.36919
+    ]
+   ],
+   "socket_start": [
+    8.59,
+    8.59,
+    6.03
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 25,
+   "name": "CR_L",
+   "kind": "free",
+   "mount": {},
+   "xyz": [
+    20.0,
+    33.0,
+    -3.0
+   ],
+   "rods": [
+    13,
+    15,
+    16
+   ],
+   "directions": [
+    [
+     0.2702,
+     -0.49536,
+     0.8256
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     -0.71529,
+     -0.67556,
+     0.17882
+    ]
+   ],
+   "socket_start": [
+    3.1,
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 26,
+   "name": "CF_L",
+   "kind": "free",
+   "mount": {},
+   "xyz": [
+    88.5,
+    33.0,
+    -3.0
+   ],
+   "rods": [
+    14,
+    15
+   ],
+   "directions": [
+    [
+     0.0,
+     -0.5145,
+     0.85749
+    ],
+    [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 27,
+   "name": "NA_L",
+   "kind": "free",
+   "mount": {
+    "type": "arch_knee"
+   },
+   "xyz": [
+    150.0,
+    14.0,
+    30.0
+   ],
+   "rods": [
+    17,
+    19,
+    20,
+    44
+   ],
+   "directions": [
+    [
+     -0.96329,
+     0.0,
+     0.26846
+    ],
+    [
+     -0.88101,
+     -0.4044,
+     0.24553
+    ],
+    [
+     0.02251,
+     0.13508,
+     -0.99058
+    ],
+    [
+     0.0,
+     -1.0,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    7.26,
+    7.26,
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 28,
+   "name": "CR_R",
+   "kind": "free",
+   "mount": {},
+   "xyz": [
+    20.0,
+    -33.0,
+    -3.0
+   ],
+   "rods": [
+    34,
+    36,
+    37
+   ],
+   "directions": [
+    [
+     0.2702,
+     0.49536,
+     0.8256
+    ],
+    [
+     1.0,
+     0.0,
+     0.0
+    ],
+    [
+     -0.71529,
+     0.67556,
+     0.17882
+    ]
+   ],
+   "socket_start": [
+    3.1,
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 29,
+   "name": "CF_R",
+   "kind": "free",
+   "mount": {},
+   "xyz": [
+    88.5,
+    -33.0,
+    -3.0
+   ],
+   "rods": [
+    35,
+    36
+   ],
+   "directions": [
+    [
+     0.0,
+     0.5145,
+     0.85749
+    ],
+    [
+     -1.0,
+     0.0,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 30,
+   "name": "NA_R",
+   "kind": "free",
+   "mount": {
+    "type": "arch_knee"
+   },
+   "xyz": [
+    150.0,
+    -14.0,
+    30.0
+   ],
+   "rods": [
+    38,
+    40,
+    41,
+    44
+   ],
+   "directions": [
+    [
+     -0.96329,
+     0.0,
+     0.26846
+    ],
+    [
+     -0.88101,
+     0.4044,
+     0.24553
+    ],
+    [
+     0.02251,
+     -0.13508,
+     -0.99058
+    ],
+    [
+     0.0,
+     1.0,
+     0.0
+    ]
+   ],
+   "socket_start": [
+    7.26,
+    7.26,
+    3.1,
+    3.1
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  },
+  {
+   "node": 31,
+   "name": "HG",
+   "kind": "free",
+   "mount": {
+    "type": "gps_hub"
+   },
+   "xyz": [
+    119.5,
+    0.0,
+    38.5
+   ],
+   "rods": [
+    18,
+    19,
+    39,
+    40
+   ],
+   "directions": [
+    [
+     -0.88101,
+     0.4044,
+     0.24553
+    ],
+    [
+     0.88101,
+     0.4044,
+     -0.24553
+    ],
+    [
+     -0.88101,
+     -0.4044,
+     0.24553
+    ],
+    [
+     0.88101,
+     -0.4044,
+     -0.24553
+    ]
+   ],
+   "socket_start": [
+    3.71,
+    3.71,
+    3.71,
+    3.71
+   ],
+   "socket_depth": [
+    6.0,
+    6.0,
+    6.0,
+    6.0
+   ],
+   "rod_diameter": [
+    2.0,
+    2.0,
+    2.0,
+    2.0
+   ],
+   "tube": null
+  }
+ ],
+ "rod_crossings": [],
+ "socket": {
+  "glue_gap": 0.1,
+  "wall": 1.5,
+  "depth_rule": "max(6, 3 d) mm"
+ }
+}

@@ -1,0 +1,9 @@
+{
+ "board": "bird3_fc-0.1-B",
+ "compared": "2026-12-13T18:03:43+00:00",
+ "sha256": {
+  "bird3_fc.kicad_sch": "a6cd4d0628a66406cbcc5b73ad2eced6fdb9f140486214ee0217fe609a5436e0",
+  "bird3_fc.net": "dea7f9b225e55b0cff57e31e276c8d5fc522c0c93e9d6d88297db65673152929",
+  "bird3_fc.kicad_pcb": "5022c713f459a3db5f23b3a606806a128c04df59734e955dd19ad58ed6de26d0"
+ }
+}

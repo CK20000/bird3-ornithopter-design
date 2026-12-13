@@ -1,0 +1,133 @@
+{
+ "_doc": "Bought components as placed in cad/bird3_airframe.FCStd (layout frame, mm): centre of volume and bounding box.  Written by tools/freecad/check_kit.py (export_kit), read by tools/make_bird3_airframes.py.",
+ "components": {
+  "Battery": {
+   "centre": [
+    92.33,
+    0.0,
+    -34.0
+   ],
+   "box": [
+    56.2,
+    -17.5,
+    -46.0,
+    129.2,
+    17.5,
+    -22.0
+   ],
+   "label": "Battery Gens ace 3S 1300 mAh 25C (72 x 35 x 24, 108 g)"
+  },
+  "ESC": {
+   "centre": [
+    97.75,
+    -0.0,
+    -14.05
+   ],
+   "box": [
+    85.75,
+    -6.95,
+    -16.8,
+    109.75,
+    6.95,
+    -11.3
+   ],
+   "label": "ESC Hobbywing XRotor Micro 20A BLHeli (24 x 13.9 x 5.5, 7 g)"
+  },
+  "BEC": {
+   "centre": [
+    60.01,
+    13.0,
+    -16.18
+   ],
+   "box": [
+    53.5,
+    8.0,
+    -17.0,
+    67.5,
+    18.0,
+    -14.0
+   ],
+   "label": "BEC Matek Micro BEC 6-30 V to 5 V (14 x 10 x 3, 1 g)"
+  },
+  "Receiver": {
+   "centre": [
+    152.6,
+    0.05,
+    -15.86
+   ],
+   "box": [
+    146.0,
+    -5.5,
+    -16.8,
+    159.0,
+    5.5,
+    -14.4
+   ],
+   "label": "Receiver RadioMaster RP1 V2 ExpressLRS (13 x 11 x 3, 2.2 g)"
+  },
+  "GPS": {
+   "centre": [
+    119.67,
+    0.0,
+    50.48
+   ],
+   "box": [
+    108.5,
+    -11.0,
+    46.5,
+    130.5,
+    11.0,
+    54.7
+   ],
+   "label": "GPS + compass, generic M10 module (22 x 22 x 8.2, 7.8 g)"
+  },
+  "ServoL": {
+   "centre": [
+    20.52,
+    7.2,
+    -2.84
+   ],
+   "box": [
+    3.9,
+    1.4,
+    -14.2,
+    36.5,
+    13.0,
+    12.5
+   ],
+   "label": "Servo L Hitec HS-55 (22.8 x 11.6 x 24, 8 g)"
+  },
+  "ServoR": {
+   "centre": [
+    20.52,
+    -7.2,
+    -2.84
+   ],
+   "box": [
+    3.9,
+    -13.0,
+    -14.2,
+    36.5,
+    -1.4,
+    12.5
+   ],
+   "label": "Servo R Hitec HS-55 (22.8 x 11.6 x 24, 8 g)"
+  },
+  "FlightController": {
+   "centre": [
+    128.93,
+    -1.12,
+    -7.69
+   ],
+   "label": "Flight controller, generic 30.5 mm board (36 x 36, 9 g)",
+   "box": [
+    110.0,
+    -18.0,
+    -9.0,
+    146.0,
+    18.0,
+    -4.2
+   ]
+  }
+ }
+}

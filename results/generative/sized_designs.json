@@ -1,0 +1,581 @@
+{
+ "A": {
+  "concept": "A",
+  "total_mass_g": 60.3,
+  "gear_train": {
+   "m1": 0.3,
+   "z1": 12,
+   "z2": 71,
+   "m2": 0.5,
+   "z3": 10,
+   "z4": 34,
+   "ratio": 20.117,
+   "ratio_aimed_for": 25.84,
+   "pinion_wall_mm": 0.425,
+   "idler_gear_tip_mm": 21.9,
+   "output_radius_mm": 8.5,
+   "gear_mass_g": 9.73,
+   "gears": [
+    {
+     "name": "motor pinion",
+     "module": 0.3,
+     "teeth": 12,
+     "face": 2.5,
+     "material": "steel",
+     "mass": 0.21023930736904592,
+     "stress": 128.15943278719942
+    },
+    {
+     "name": "idler gear",
+     "module": 0.3,
+     "teeth": 71,
+     "face": 4.5,
+     "material": "PA66-GF30",
+     "mass": 1.7067501940116154,
+     "stress": 40.517008662206905
+    },
+    {
+     "name": "idler pinion",
+     "module": 0.5,
+     "teeth": 10,
+     "face": 10.0,
+     "material": "steel",
+     "mass": 1.97292018645439,
+     "stress": 78.89961954931226
+    },
+    {
+     "name": "output gear R",
+     "module": 0.5,
+     "teeth": 34,
+     "face": 10.0,
+     "material": "PA66-GF30",
+     "mass": 2.9212334908853714,
+     "stress": 42.746155065799904
+    },
+    {
+     "name": "output gear L",
+     "module": 0.5,
+     "teeth": 34,
+     "face": 10.0,
+     "material": "PA66-GF30",
+     "mass": 2.9212334908853714,
+     "stress": 21.373077532899952
+    }
+   ]
+  },
+  "gear_train_alternatives": [],
+  "pushrod": {
+   "material": "CFRP plate (quasi-isotropic)",
+   "width": 2.0,
+   "thickness": 3.0,
+   "eye_d": 4.0,
+   "mass": 0.30179785591906033,
+   "buckling_N": 1267.9185006730847
+  },
+  "spring": {
+   "material": "Ti-6Al-4V (solid bar)",
+   "diameter_mm": 2.8,
+   "active_length_mm": 132.8,
+   "mass_g": 4.03,
+   "fits": true,
+   "shear_MPa": 323.9
+  },
+  "spring_options": [
+   {
+    "material": "music wire (solid bar)",
+    "diameter_mm": 2.6,
+    "active_length_mm": 177.9,
+    "mass_g": 8.04,
+    "fits": false,
+    "shear_MPa": 404.6
+   },
+   {
+    "material": "Ti-6Al-4V (solid bar)",
+    "diameter_mm": 2.8,
+    "active_length_mm": 132.8,
+    "mass_g": 4.03,
+    "fits": true,
+    "shear_MPa": 323.9
+   },
+   {
+    "material": "CFRP tube +-45 deg (d_i/d_o = 0.7)",
+    "diameter_mm": 3.5,
+    "active_length_mm": 179.1,
+    "mass_g": 1.48,
+    "fits": false,
+    "shear_MPa": 218.3
+   }
+  ],
+  "plates": {
+   "material": "CFRP 1.0 mm",
+   "mass_g": 6.49,
+   "areas_mm2": {
+    "front": 2909.0,
+    "middle": 2036.3,
+    "rear": 2036.3
+   }
+  },
+  "plate_options": [
+   {
+    "material": "CFRP 1.0 mm",
+    "mass_g": 6.49,
+    "areas_mm2": {
+     "front": 2909.0,
+     "middle": 2036.3,
+     "rear": 2036.3
+    }
+   },
+   {
+    "material": "CFRP 1.5 mm",
+    "mass_g": 9.74,
+    "areas_mm2": {
+     "front": 2909.0,
+     "middle": 2036.3,
+     "rear": 2036.3
+    }
+   },
+   {
+    "material": "aluminium 1.0 mm",
+    "mass_g": 11.31,
+    "areas_mm2": {
+     "front": 2909.0,
+     "middle": 2036.3,
+     "rear": 2036.3
+    }
+   },
+   {
+    "material": "G10/FR4 1.6 mm",
+    "mass_g": 12.4,
+    "areas_mm2": {
+     "front": 2909.0,
+     "middle": 2036.3,
+     "rear": 2036.3
+    }
+   }
+  ],
+  "fixed_parts_g": {
+   "motor": 18.0,
+   "wing root fittings": 6.9,
+   "shafts": 1.8,
+   "bearings and bushings": 3.0,
+   "spacers and screws": 3.0,
+   "crank arms": 1.2,
+   "spring anchor": 1.5
+  }
+ },
+ "B": {
+  "concept": "B",
+  "total_mass_g": 53.2,
+  "gear_train": {
+   "m1": 0.4,
+   "z1": 10,
+   "z2": 43,
+   "m2": 0.5,
+   "z3": 10,
+   "z4": 60,
+   "ratio": 25.8,
+   "ratio_aimed_for": 25.84,
+   "pinion_wall_mm": 0.5,
+   "idler_gear_tip_mm": 18.0,
+   "output_radius_mm": 15.0,
+   "gear_mass_g": 5.6,
+   "gears": [
+    {
+     "name": "motor pinion",
+     "module": 0.4,
+     "teeth": 10,
+     "face": 2.0,
+     "material": "steel",
+     "mass": 0.23477750218807247,
+     "stress": 105.88530217131398
+    },
+    {
+     "name": "idler gear",
+     "module": 0.4,
+     "teeth": 43,
+     "face": 2.5,
+     "material": "PA66-GF30",
+     "mass": 0.7040174048210623,
+     "stress": 42.995849972594165
+    },
+    {
+     "name": "idler pinion",
+     "module": 0.5,
+     "teeth": 10,
+     "face": 5.0,
+     "material": "steel",
+     "mass": 0.986460093227195,
+     "stress": 91.27694859038142
+    },
+    {
+     "name": "output gear",
+     "module": 0.5,
+     "teeth": 60,
+     "face": 5.0,
+     "material": "PA66-GF30",
+     "mass": 3.6754081502969544,
+     "stress": 43.57878068091845
+    }
+   ]
+  },
+  "gear_train_alternatives": [
+   {
+    "m1": 0.4,
+    "z1": 10,
+    "z2": 43,
+    "m2": 0.6,
+    "z3": 10,
+    "z4": 60,
+    "ratio": 25.8,
+    "ratio_aimed_for": 25.84,
+    "pinion_wall_mm": 0.5,
+    "idler_gear_tip_mm": 18.0,
+    "output_radius_mm": 18.0,
+    "gear_mass_g": 5.6,
+    "gears": [
+     {
+      "name": "motor pinion",
+      "module": 0.4,
+      "teeth": 10,
+      "face": 2.0,
+      "material": "steel",
+      "mass": 0.23477750218807247,
+      "stress": 105.88530217131398
+     },
+     {
+      "name": "idler gear",
+      "module": 0.4,
+      "teeth": 43,
+      "face": 2.5,
+      "material": "PA66-GF30",
+      "mass": 0.7040174048210623,
+      "stress": 42.995849972594165
+     },
+     {
+      "name": "idler pinion",
+      "module": 0.6,
+      "teeth": 10,
+      "face": 3.5,
+      "material": "steel",
+      "mass": 1.0323304875622594,
+      "stress": 90.55252836347363
+     },
+     {
+      "name": "output gear",
+      "module": 0.6,
+      "teeth": 60,
+      "face": 3.5,
+      "material": "PA66-GF30",
+      "mass": 3.6307892093954455,
+      "stress": 43.232917342181
+     }
+    ]
+   },
+   {
+    "m1": 0.3,
+    "z1": 12,
+    "z2": 52,
+    "m2": 0.5,
+    "z3": 10,
+    "z4": 60,
+    "ratio": 26.0,
+    "ratio_aimed_for": 25.84,
+    "pinion_wall_mm": 0.425,
+    "idler_gear_tip_mm": 16.2,
+    "output_radius_mm": 15.0,
+    "gear_mass_g": 5.63,
+    "gears": [
+     {
+      "name": "motor pinion",
+      "module": 0.3,
+      "teeth": 12,
+      "face": 2.0,
+      "material": "steel",
+      "mass": 0.16819144589523674,
+      "stress": 127.7050991336706
+     },
+     {
+      "name": "idler gear",
+      "module": 0.3,
+      "teeth": 52,
+      "face": 3.5,
+      "material": "PA66-GF30",
+      "mass": 0.8023016440417575,
+      "stress": 43.542897902371855
+     },
+     {
+      "name": "idler pinion",
+      "module": 0.5,
+      "teeth": 10,
+      "face": 5.0,
+      "material": "steel",
+      "mass": 0.986460093227195,
+      "stress": 91.27694859038142
+     },
+     {
+      "name": "output gear",
+      "module": 0.5,
+      "teeth": 60,
+      "face": 5.0,
+      "material": "PA66-GF30",
+      "mass": 3.6754081502969544,
+      "stress": 43.57878068091845
+     }
+    ]
+   },
+   {
+    "m1": 0.3,
+    "z1": 12,
+    "z2": 52,
+    "m2": 0.6,
+    "z3": 10,
+    "z4": 60,
+    "ratio": 26.0,
+    "ratio_aimed_for": 25.84,
+    "pinion_wall_mm": 0.425,
+    "idler_gear_tip_mm": 16.2,
+    "output_radius_mm": 18.0,
+    "gear_mass_g": 5.63,
+    "gears": [
+     {
+      "name": "motor pinion",
+      "module": 0.3,
+      "teeth": 12,
+      "face": 2.0,
+      "material": "steel",
+      "mass": 0.16819144589523674,
+      "stress": 127.7050991336706
+     },
+     {
+      "name": "idler gear",
+      "module": 0.3,
+      "teeth": 52,
+      "face": 3.5,
+      "material": "PA66-GF30",
+      "mass": 0.8023016440417575,
+      "stress": 43.542897902371855
+     },
+     {
+      "name": "idler pinion",
+      "module": 0.6,
+      "teeth": 10,
+      "face": 3.5,
+      "material": "steel",
+      "mass": 1.0323304875622594,
+      "stress": 90.55252836347363
+     },
+     {
+      "name": "output gear",
+      "module": 0.6,
+      "teeth": 60,
+      "face": 3.5,
+      "material": "PA66-GF30",
+      "mass": 3.6307892093954455,
+      "stress": 43.232917342181
+     }
+    ]
+   },
+   {
+    "m1": 0.4,
+    "z1": 10,
+    "z2": 50,
+    "m2": 0.7,
+    "z3": 10,
+    "z4": 52,
+    "ratio": 26.0,
+    "ratio_aimed_for": 25.84,
+    "pinion_wall_mm": 0.5,
+    "idler_gear_tip_mm": 20.8,
+    "output_radius_mm": 18.2,
+    "gear_mass_g": 5.63,
+    "gears": [
+     {
+      "name": "motor pinion",
+      "module": 0.4,
+      "teeth": 10,
+      "face": 2.0,
+      "material": "steel",
+      "mass": 0.23477750218807247,
+      "stress": 105.07079984691924
+     },
+     {
+      "name": "idler gear",
+      "module": 0.4,
+      "teeth": 50,
+      "face": 2.5,
+      "material": "PA66-GF30",
+      "mass": 0.8958769814499139,
+      "stress": 41.410256410256416
+     },
+     {
+      "name": "idler pinion",
+      "module": 0.7,
+      "teeth": 10,
+      "face": 3.0,
+      "material": "steel",
+      "mass": 1.2311021963475388,
+      "stress": 89.55744563420468
+     },
+     {
+      "name": "output gear",
+      "module": 0.7,
+      "teeth": 52,
+      "face": 3.0,
+      "material": "PA66-GF30",
+      "mass": 3.265230063887745,
+      "stress": 43.84083432166377
+     }
+    ]
+   },
+   {
+    "m1": 0.5,
+    "z1": 9,
+    "z2": 34,
+    "m2": 0.6,
+    "z3": 10,
+    "z4": 68,
+    "ratio": 25.689,
+    "ratio_aimed_for": 25.84,
+    "pinion_wall_mm": 0.625,
+    "idler_gear_tip_mm": 18.0,
+    "output_radius_mm": 20.4,
+    "gear_mass_g": 5.66,
+    "gears": [
+     {
+      "name": "motor pinion",
+      "module": 0.5,
+      "teeth": 9,
+      "face": 2.0,
+      "material": "steel",
+      "mass": 0.3236822180901734,
+      "stress": 75.6218905472637
+     },
+     {
+      "name": "idler gear",
+      "module": 0.5,
+      "teeth": 34,
+      "face": 2.0,
+      "material": "PA66-GF30",
+      "mass": 0.5805082029193024,
+      "stress": 40.97035040431268
+     },
+     {
+      "name": "idler pinion",
+      "module": 0.6,
+      "teeth": 10,
+      "face": 3.0,
+      "material": "steel",
+      "mass": 0.8848547036247937,
+      "stress": 93.21583802122286
+     },
+     {
+      "name": "output gear",
+      "module": 0.6,
+      "teeth": 68,
+      "face": 3.0,
+      "material": "PA66-GF30",
+      "mass": 3.867939053859951,
+      "stress": 43.78341667455787
+     }
+    ]
+   }
+  ],
+  "pushrod": {
+   "material": "carbon rod (pultruded)",
+   "diameter": 1.5,
+   "mass": 0.9643682882289422,
+   "buckling_N": 253.00046915570218
+  },
+  "spring": {
+   "material": "Ti-6Al-4V (solid bar)",
+   "diameter_mm": 2.8,
+   "active_length_mm": 132.8,
+   "mass_g": 4.03,
+   "fits": true,
+   "shear_MPa": 323.9
+  },
+  "spring_options": [
+   {
+    "material": "music wire (solid bar)",
+    "diameter_mm": 2.6,
+    "active_length_mm": 177.9,
+    "mass_g": 8.04,
+    "fits": false,
+    "shear_MPa": 404.6
+   },
+   {
+    "material": "Ti-6Al-4V (solid bar)",
+    "diameter_mm": 2.8,
+    "active_length_mm": 132.8,
+    "mass_g": 4.03,
+    "fits": true,
+    "shear_MPa": 323.9
+   },
+   {
+    "material": "CFRP tube +-45 deg (d_i/d_o = 0.7)",
+    "diameter_mm": 3.5,
+    "active_length_mm": 179.1,
+    "mass_g": 1.48,
+    "fits": false,
+    "shear_MPa": 218.3
+   }
+  ],
+  "plates": {
+   "material": "CFRP 1.0 mm",
+   "mass_g": 3.85,
+   "areas_mm2": {
+    "keel doublers": 1800.0,
+    "outrigger": 1500.0,
+    "hinge blocks (2)": 840.0
+   }
+  },
+  "plate_options": [
+   {
+    "material": "CFRP 1.0 mm",
+    "mass_g": 3.85,
+    "areas_mm2": {
+     "keel doublers": 1800.0,
+     "outrigger": 1500.0,
+     "hinge blocks (2)": 840.0
+    }
+   },
+   {
+    "material": "CFRP 1.5 mm",
+    "mass_g": 5.78,
+    "areas_mm2": {
+     "keel doublers": 1800.0,
+     "outrigger": 1500.0,
+     "hinge blocks (2)": 840.0
+    }
+   },
+   {
+    "material": "aluminium 1.0 mm",
+    "mass_g": 6.71,
+    "areas_mm2": {
+     "keel doublers": 1800.0,
+     "outrigger": 1500.0,
+     "hinge blocks (2)": 840.0
+    }
+   },
+   {
+    "material": "G10/FR4 1.6 mm",
+    "mass_g": 7.35,
+    "areas_mm2": {
+     "keel doublers": 1800.0,
+     "outrigger": 1500.0,
+     "hinge blocks (2)": 840.0
+    }
+   }
+  ],
+  "fixed_parts_g": {
+   "motor": 18.0,
+   "wing root fittings": 6.9,
+   "shafts": 1.2,
+   "bearings and bushings": 2.0,
+   "standoffs and screws": 2.0,
+   "crank arms": 1.2,
+   "ball studs": 1.0,
+   "spring anchor": 1.5
+  }
+ }
+}

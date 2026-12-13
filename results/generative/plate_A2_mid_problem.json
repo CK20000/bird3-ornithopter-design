@@ -1,0 +1,206 @@
+{
+ "title": "A2 middle bulkhead (crank shafts with overhung output gears, intermediate), CFRP 1.5 mm",
+ "outline": [
+  [
+   -24,
+   -24
+  ],
+  [
+   24,
+   -24
+  ],
+  [
+   24,
+   14
+  ],
+  [
+   -24,
+   14
+  ]
+ ],
+ "holes": [
+  {
+   "name": "CrankL",
+   "y": 8.5,
+   "z": 0,
+   "d": 8,
+   "ring": 2.0
+  },
+  {
+   "name": "CrankR",
+   "y": -8.5,
+   "z": 0,
+   "d": 8,
+   "ring": 2.0
+  },
+  {
+   "name": "Idler",
+   "y": -3.0,
+   "z": -9.526,
+   "d": 6,
+   "ring": 1.8
+  },
+  {
+   "name": "Mount",
+   "y": 0,
+   "z": -20,
+   "d": 2.2,
+   "ring": 2.0
+  },
+  {
+   "name": "TieL",
+   "y": 15.0,
+   "z": -16.0,
+   "d": 2.2,
+   "ring": 1.8
+  },
+  {
+   "name": "TieR",
+   "y": -15.0,
+   "z": -16.0,
+   "d": 2.2,
+   "ring": 1.8
+  }
+ ],
+ "supports": [
+  "TieL",
+  "TieR",
+  "Mount"
+ ],
+ "load_cases": [
+  {
+   "name": "rod 45 deg, +90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "CrankL",
+     "fy": -34.56,
+     "fz": -34.56
+    },
+    {
+     "hole": "CrankR",
+     "fy": 34.56,
+     "fz": -34.56
+    },
+    {
+     "hole": "CrankR",
+     "fy": -60.0,
+     "fz": 105.0
+    },
+    {
+     "hole": "CrankL",
+     "fy": 0.0,
+     "fz": 35.0
+    },
+    {
+     "hole": "Idler",
+     "fy": 30.0,
+     "fz": -45.0
+    }
+   ]
+  },
+  {
+   "name": "rod 45 deg, -90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "CrankL",
+     "fy": 34.56,
+     "fz": 34.56
+    },
+    {
+     "hole": "CrankR",
+     "fy": -34.56,
+     "fz": 34.56
+    },
+    {
+     "hole": "CrankR",
+     "fy": -60.0,
+     "fz": 105.0
+    },
+    {
+     "hole": "CrankL",
+     "fy": 0.0,
+     "fz": 35.0
+    },
+    {
+     "hole": "Idler",
+     "fy": 30.0,
+     "fz": -45.0
+    }
+   ]
+  },
+  {
+   "name": "rod 75 deg, +90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "CrankL",
+     "fy": -12.65,
+     "fz": -47.2
+    },
+    {
+     "hole": "CrankR",
+     "fy": 12.65,
+     "fz": -47.2
+    },
+    {
+     "hole": "CrankR",
+     "fy": -60.0,
+     "fz": 105.0
+    },
+    {
+     "hole": "CrankL",
+     "fy": 0.0,
+     "fz": 35.0
+    },
+    {
+     "hole": "Idler",
+     "fy": 30.0,
+     "fz": -45.0
+    }
+   ]
+  },
+  {
+   "name": "rod 75 deg, -90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "CrankL",
+     "fy": 12.65,
+     "fz": 47.2
+    },
+    {
+     "hole": "CrankR",
+     "fy": -12.65,
+     "fz": 47.2
+    },
+    {
+     "hole": "CrankR",
+     "fy": -60.0,
+     "fz": 105.0
+    },
+    {
+     "hole": "CrankL",
+     "fy": 0.0,
+     "fz": 35.0
+    },
+    {
+     "hole": "Idler",
+     "fy": 30.0,
+     "fz": -45.0
+    }
+   ]
+  }
+ ],
+ "element": 0.5,
+ "volume_fraction": 0.3,
+ "filter_radius": 1.5,
+ "penalty": 3,
+ "iterations": 70,
+ "rim": 0,
+ "material_outline": true,
+ "close_radius": 1.2,
+ "open_radius": 0.6,
+ "min_pocket_area": 10
+}

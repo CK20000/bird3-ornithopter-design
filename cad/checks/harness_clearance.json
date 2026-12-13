@@ -1,0 +1,744 @@
+{
+ "required_mm": 3.0,
+ "harness_parts": 43,
+ "bought_parts": [
+  "BEC",
+  "Battery",
+  "ESC",
+  "FlightController",
+  "GPS",
+  "Receiver",
+  "ServoL",
+  "ServoR"
+ ],
+ "moving_parts": 52,
+ "to_harness": {
+  "Stage1Gear": {
+   "min_mm": 3.126,
+   "crank_deg": 125,
+   "nearest": "Wire_LeadEscSignal",
+   "point": [
+    79.05,
+    -2.48,
+    -8.96
+   ]
+  },
+  "MotorRotor": {
+   "min_mm": 8.699,
+   "crank_deg": 0,
+   "nearest": "Wire_PlugServoR",
+   "point": [
+    101.6,
+    -2.08,
+    3.77
+   ]
+  },
+  "PinionShaft": {
+   "min_mm": 9.112,
+   "crank_deg": 155,
+   "nearest": "Wire_LeadMotorA",
+   "point": [
+    82.0,
+    -2.78,
+    0.49
+   ]
+  },
+  "CrankR": {
+   "min_mm": 11.526,
+   "crank_deg": 270,
+   "nearest": "Wire_LeadServoR",
+   "point": [
+    43.8,
+    -8.67,
+    1.16
+   ]
+  },
+  "PushrodR": {
+   "min_mm": 11.646,
+   "crank_deg": 275,
+   "nearest": "Wire_LeadServoR",
+   "point": [
+    46.1,
+    -9.34,
+    0.19
+   ]
+  },
+  "HwCrankPinR": {
+   "min_mm": 13.414,
+   "crank_deg": 270,
+   "nearest": "Wire_LeadServoR",
+   "point": [
+    43.8,
+    -8.61,
+    3.16
+   ]
+  },
+  "HwPushrodBushCrankR": {
+   "min_mm": 13.604,
+   "crank_deg": 275,
+   "nearest": "Wire_LeadServoR",
+   "point": [
+    46.1,
+    -9.22,
+    2.44
+   ]
+  },
+  "PushrodL": {
+   "min_mm": 13.891,
+   "crank_deg": 335,
+   "nearest": "Wire_TieServoRailL2",
+   "point": [
+    54.7,
+    18.73,
+    6.61
+   ]
+  },
+  "CrankL": {
+   "min_mm": 14.815,
+   "crank_deg": 335,
+   "nearest": "Wire_TieServoRailL2",
+   "point": [
+    52.4,
+    17.79,
+    6.97
+   ]
+  },
+  "HwCrankPinL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwLeverPinL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwLeverPinR": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwPushrodBushCrankL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwPushrodBushLeverL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwPushrodBushLeverR": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwShaftJournalL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwShaftJournalR": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwShaftOutputL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwShaftOutputR": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "MotorPinion": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "OutputGearL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "OutputGearR": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "RockerL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "RockerR": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "SparSocketL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "SparSocketR": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_Diagonal": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_EyeletClew": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_EyeletTack": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_Knuckle": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_KnuckleBush": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_Membrane": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_PatchClew": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_PatchTack": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_Rib0": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_RootFitting": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_RootRib": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_SparTube": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_Tape0": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_Diagonal": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_EyeletClew": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_EyeletTack": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_Knuckle": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_KnuckleBush": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_Membrane": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_PatchClew": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_PatchTack": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_Rib0": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_RootFitting": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_RootRib": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_SparTube": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_Tape0": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  }
+ },
+ "to_bought": {
+  "HwShaftJournalL": {
+   "min_mm": 6.325,
+   "crank_deg": 0,
+   "nearest": "ServoL",
+   "point": [
+    38.5,
+    8.5,
+    9.5
+   ]
+  },
+  "HwShaftJournalR": {
+   "min_mm": 6.325,
+   "crank_deg": 0,
+   "nearest": "ServoR",
+   "point": [
+    38.5,
+    -8.5,
+    9.5
+   ]
+  },
+  "CrankR": {
+   "min_mm": 7.3,
+   "crank_deg": 225,
+   "nearest": "ServoR",
+   "point": [
+    43.8,
+    -5.07,
+    3.46
+   ]
+  },
+  "HwCrankPinR": {
+   "min_mm": 7.3,
+   "crank_deg": 255,
+   "nearest": "ServoR",
+   "point": [
+    43.8,
+    -7.05,
+    3.43
+   ]
+  },
+  "Stage1Gear": {
+   "min_mm": 7.571,
+   "crank_deg": 160,
+   "nearest": "ESC",
+   "point": [
+    79.5,
+    -3.0,
+    -8.98
+   ]
+  },
+  "HwPushrodBushCrankR": {
+   "min_mm": 9.6,
+   "crank_deg": 240,
+   "nearest": "ServoR",
+   "point": [
+    46.1,
+    -4.22,
+    3.5
+   ]
+  },
+  "PushrodR": {
+   "min_mm": 9.6,
+   "crank_deg": 215,
+   "nearest": "ServoR",
+   "point": [
+    46.1,
+    -4.64,
+    3.43
+   ]
+  },
+  "SparSocketL": {
+   "min_mm": 12.109,
+   "crank_deg": 350,
+   "nearest": "GPS",
+   "point": [
+    105.0,
+    18.82,
+    40.69
+   ]
+  },
+  "SparSocketR": {
+   "min_mm": 12.109,
+   "crank_deg": 350,
+   "nearest": "GPS",
+   "point": [
+    105.0,
+    -18.82,
+    40.69
+   ]
+  },
+  "MotorRotor": {
+   "min_mm": 12.343,
+   "crank_deg": 0,
+   "nearest": "FlightController",
+   "point": [
+    101.6,
+    -2.08,
+    3.77
+   ]
+  },
+  "PinionShaft": {
+   "min_mm": 12.891,
+   "crank_deg": 150,
+   "nearest": "ESC",
+   "point": [
+    82.0,
+    -3.0,
+    0.47
+   ]
+  },
+  "RockerL": {
+   "min_mm": 13.521,
+   "crank_deg": 140,
+   "nearest": "GPS",
+   "point": [
+    105.0,
+    19.88,
+    39.63
+   ]
+  },
+  "RockerR": {
+   "min_mm": 13.521,
+   "crank_deg": 140,
+   "nearest": "GPS",
+   "point": [
+    105.0,
+    -19.88,
+    39.63
+   ]
+  },
+  "HwShaftOutputR": {
+   "min_mm": 14.227,
+   "crank_deg": 0,
+   "nearest": "ServoR",
+   "point": [
+    49.4,
+    -8.5,
+    9.5
+   ]
+  },
+  "PushrodL": {
+   "min_mm": 14.273,
+   "crank_deg": 275,
+   "nearest": "BEC",
+   "point": [
+    57.7,
+    9.56,
+    0.21
+   ]
+  },
+  "CrankL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwCrankPinL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwLeverPinL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwLeverPinR": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwPushrodBushCrankL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwPushrodBushLeverL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwPushrodBushLeverR": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "HwShaftOutputL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "MotorPinion": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "OutputGearL": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "OutputGearR": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_Diagonal": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_EyeletClew": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_EyeletTack": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_Knuckle": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_KnuckleBush": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_Membrane": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_PatchClew": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_PatchTack": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_Rib0": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_RootFitting": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_RootRib": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_SparTube": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingL_Tape0": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_Diagonal": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_EyeletClew": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_EyeletTack": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_Knuckle": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_KnuckleBush": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_Membrane": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_PatchClew": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_PatchTack": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_Rib0": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_RootFitting": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_RootRib": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_SparTube": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  },
+  "WingR_Tape0": {
+   "min_mm": 15.0,
+   "crank_deg": 0,
+   "nearest": null,
+   "point": null
+  }
+ },
+ "least_to_harness": {
+  "min_mm": 3.126,
+  "moving": "Stage1Gear",
+  "cable": "Wire_LeadEscSignal"
+ }
+}

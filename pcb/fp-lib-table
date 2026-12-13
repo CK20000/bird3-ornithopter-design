@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "bird3_fc")(type "KiCad")(uri "${KIPRJMOD}/bird3_fc.pretty")(options "")(descr "bird3 flight controller: footprints drawn for this project"))
+)

@@ -1,0 +1,303 @@
+{
+ "design": "bird3b concept B iteration 4 (bought motor Hacker A10-9L, stock brass pinion m0.3 z12, wire-EDM 7075 gears z80 and z36, steel pinion shaft m0.6 z10; Ti-6Al-4V rockers, 5 mm spar, 695ZZ crank bearings)",
+ "source": "tools/freecad/mechanism_b.py on cad/bird3b_inplane_mechanism.FCStd at crank angle 0.0 deg",
+ "gear_ratio": 24.0,
+ "parts": [
+  {
+   "part": "OutputGear",
+   "material": "7075",
+   "volume_mm3": 1473.2,
+   "mass_g": 4.14,
+   "com_mm": [
+    -0.0,
+    -18.25,
+    0.0
+   ]
+  },
+  {
+   "part": "Intermediate",
+   "material": "steel",
+   "volume_mm3": 377.6,
+   "mass_g": 2.964,
+   "com_mm": [
+    12.31,
+    -7.83,
+    -6.23
+   ]
+  },
+  {
+   "part": "Stage1Gear",
+   "material": "7075",
+   "volume_mm3": 1781.2,
+   "mass_g": 5.005,
+   "com_mm": [
+    12.31,
+    17.5,
+    -6.23
+   ]
+  },
+  {
+   "part": "MotorPinion",
+   "material": "brass",
+   "volume_mm3": 33.3,
+   "mass_g": 0.283,
+   "com_mm": [
+    26.0,
+    17.75,
+    -8.0
+   ]
+  },
+  {
+   "part": "Crankshaft",
+   "material": "7075 + steel crank pin",
+   "volume_mm3": 1104.3,
+   "mass_g": 4.216,
+   "com_mm": [
+    2.19,
+    -1.95,
+    0.0
+   ]
+  },
+  {
+   "part": "PushrodL",
+   "material": "CFRP",
+   "volume_mm3": 238.8,
+   "mass_g": 0.37,
+   "com_mm": [
+    3.44,
+    4.27,
+    13.55
+   ]
+  },
+  {
+   "part": "PushrodR",
+   "material": "CFRP",
+   "volume_mm3": 238.8,
+   "mass_g": 0.37,
+   "com_mm": [
+    3.44,
+    -4.27,
+    13.55
+   ]
+  },
+  {
+   "part": "RockerL",
+   "material": "Ti-6Al-4V",
+   "volume_mm3": 1662.5,
+   "mass_g": 7.365,
+   "com_mm": [
+    8.36,
+    21.38,
+    26.2
+   ]
+  },
+  {
+   "part": "RockerR",
+   "material": "Ti-6Al-4V",
+   "volume_mm3": 1662.5,
+   "mass_g": 7.365,
+   "com_mm": [
+    8.36,
+    -21.38,
+    26.2
+   ]
+  },
+  {
+   "part": "SparSocketL",
+   "material": "7075",
+   "volume_mm3": 865.6,
+   "mass_g": 2.432,
+   "com_mm": [
+    40.0,
+    35.91,
+    27.24
+   ]
+  },
+  {
+   "part": "SparSocketR",
+   "material": "7075",
+   "volume_mm3": 865.6,
+   "mass_g": 2.432,
+   "com_mm": [
+    40.0,
+    -35.91,
+    27.24
+   ]
+  },
+  {
+   "part": "SidePlateL",
+   "material": "CFRP",
+   "volume_mm3": 1542.6,
+   "mass_g": 2.391,
+   "com_mm": [
+    13.62,
+    14.0,
+    -2.92
+   ]
+  },
+  {
+   "part": "SidePlateR",
+   "material": "CFRP",
+   "volume_mm3": 1542.6,
+   "mass_g": 2.391,
+   "com_mm": [
+    13.62,
+    -14.0,
+    -2.92
+   ]
+  },
+  {
+   "part": "ShoulderFrameRear",
+   "material": "CFRP",
+   "volume_mm3": 1514.8,
+   "mass_g": 2.348,
+   "com_mm": [
+    -12.75,
+    0.02,
+    23.44
+   ]
+  },
+  {
+   "part": "ShoulderFrameFront",
+   "material": "CFRP",
+   "volume_mm3": 1514.8,
+   "mass_g": 2.348,
+   "com_mm": [
+    11.25,
+    0.02,
+    23.44
+   ]
+  },
+  {
+   "part": "Enclosure",
+   "material": "PETG",
+   "volume_mm3": 7299.9,
+   "mass_g": 9.271,
+   "com_mm": [
+    9.02,
+    -0.0,
+    9.62
+   ]
+  },
+  {
+   "part": "TorsionBarL",
+   "material": "Ti-6Al-4V",
+   "volume_mm3": 1258.2,
+   "mass_g": 5.574,
+   "com_mm": [
+    -44.0,
+    25.0,
+    26.0
+   ]
+  },
+  {
+   "part": "TorsionBarR",
+   "material": "Ti-6Al-4V",
+   "volume_mm3": 1258.2,
+   "mass_g": 5.574,
+   "com_mm": [
+    -44.0,
+    -25.0,
+    26.0
+   ]
+  },
+  {
+   "part": "BarAnchor",
+   "material": "7075",
+   "volume_mm3": 1739.4,
+   "mass_g": 4.888,
+   "com_mm": [
+    -131.0,
+    0.0,
+    26.0
+   ]
+  },
+  {
+   "part": "motor Hacker A10-9L (kv 1700, 21 x 25 mm, catalogue mass)",
+   "material": "bought",
+   "volume_mm3": 0.0,
+   "mass_g": 20.0,
+   "com_mm": [
+    26.0,
+    0.75,
+    -8.0
+   ]
+  },
+  {
+   "part": "M3 rod ends, steel, PTFE liner x4",
+   "material": "bought",
+   "volume_mm3": 0.0,
+   "mass_g": 4.8,
+   "com_mm": [
+    0.0,
+    0.0,
+    13.0
+   ]
+  },
+  {
+   "part": "695ZZ crank bearings x2 (5x13x4)",
+   "material": "bought",
+   "volume_mm3": 0.0,
+   "mass_g": 4.4,
+   "com_mm": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "part": "MR63ZZ intermediate bearings x2",
+   "material": "bought",
+   "volume_mm3": 0.0,
+   "mass_g": 0.6,
+   "com_mm": [
+    12.31,
+    0.0,
+    -6.23
+   ]
+  },
+  {
+   "part": "MR106ZZ rocker bearings x4",
+   "material": "bought",
+   "volume_mm3": 0.0,
+   "mass_g": 3.4,
+   "com_mm": [
+    0.0,
+    0.0,
+    26.0
+   ]
+  },
+  {
+   "part": "pins, screws, adhesive",
+   "material": "bought",
+   "volume_mm3": 0.0,
+   "mass_g": 2.0,
+   "com_mm": [
+    0.0,
+    0.0,
+    10.0
+   ]
+  }
+ ],
+ "total_g": 106.93,
+ "total_without_enclosure_g": 97.66,
+ "mass_centre_mm_mechanism_frame": [
+  -0.22,
+  0.01,
+  10.15
+ ],
+ "motor_centre_mm_mechanism_frame": [
+  26.0,
+  0.75,
+  -8.0
+ ],
+ "density_g_cm3": {
+  "CFRP": 1.55,
+  "7075": 2.81,
+  "steel": 7.85,
+  "Ti-6Al-4V": 4.43,
+  "brass": 8.5,
+  "PETG": 1.27
+ },
+ "previous_iteration_total_without_enclosure_g": 88.21
+}

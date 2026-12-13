@@ -1,0 +1,1026 @@
+{
+ "design": "bird3 concept A iteration 5: bought motor (Hacker A10-9L) and stock brass pinion (m0.3 z12), wire-EDM 7075 gears (z71, 2 x z34), flanged bearings, built-up D-flat cranks, E-clips, DU-bushed rod eyes on dowel pins, dog-bone Ti torsion bars; no gearbox enclosure (open frame kit)",
+ "source": "tools/freecad/mechanism_masses.py on cad/bird3_flapping_mechanism.FCStd at crank angle 0.0 deg",
+ "groups_g": {
+  "gear train": 16.87,
+  "crank-rocker": 42.78,
+  "frame": 10.24,
+  "springs": 15.99,
+  "bought (motor, adhesive)": 20.5
+ },
+ "total_g": 106.41,
+ "total_without_enclosure_g": 106.41,
+ "mass_centre_mm_mechanism_frame": [
+  -0.53,
+  -0.12,
+  10.72
+ ],
+ "density_g_cm3": {
+  "CFRP": 1.55,
+  "PA66-GF30": 1.36,
+  "7075": 2.81,
+  "steel": 7.85,
+  "silver steel": 7.85,
+  "Ti-6Al-4V": 4.43,
+  "Al standoff": 2.7,
+  "bearing steel": 7.8,
+  "POM": 1.41,
+  "PTFE": 2.2,
+  "PTFE-lined bronze": 7.0,
+  "bronze": 6.6,
+  "brass": 8.5
+ },
+ "bearing_fill_factor": 0.7,
+ "previous_iteration_total_without_enclosure_g": 98.7,
+ "parts": [
+  {
+   "part": "OutputGearL",
+   "material": "7075",
+   "volume_mm3": 1108.3,
+   "mass_g": 3.114,
+   "com_mm": [
+    6.8,
+    8.49,
+    0.0
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "OutputGearR",
+   "material": "7075",
+   "volume_mm3": 1108.3,
+   "mass_g": 3.114,
+   "com_mm": [
+    6.8,
+    -8.49,
+    -0.0
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "Stage1Gear",
+   "material": "7075",
+   "volume_mm3": 1284.9,
+   "mass_g": 3.611,
+   "com_mm": [
+    17.25,
+    -3.0,
+    -9.53
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "PinionShaft",
+   "material": "steel",
+   "volume_mm3": 223.5,
+   "mass_g": 1.755,
+   "com_mm": [
+    9.83,
+    -2.99,
+    -9.53
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "MotorPinion",
+   "material": "brass",
+   "volume_mm3": 33.3,
+   "mass_g": 0.283,
+   "com_mm": [
+    17.5,
+    -0.0,
+    2.56
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "CrankL",
+   "material": "7075",
+   "volume_mm3": 396.3,
+   "mass_g": 1.114,
+   "com_mm": [
+    -3.8,
+    10.72,
+    0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "CrankR",
+   "material": "7075",
+   "volume_mm3": 396.3,
+   "mass_g": 1.114,
+   "com_mm": [
+    -12.4,
+    -10.72,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "PushrodL",
+   "material": "7075",
+   "volume_mm3": 597.6,
+   "mass_g": 1.679,
+   "com_mm": [
+    -3.8,
+    10.0,
+    8.39
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "PushrodR",
+   "material": "7075",
+   "volume_mm3": 597.6,
+   "mass_g": 1.679,
+   "com_mm": [
+    -12.4,
+    -10.0,
+    8.39
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "RockerL",
+   "material": "Ti-6Al-4V",
+   "volume_mm3": 1712.1,
+   "mass_g": 7.584,
+   "com_mm": [
+    5.96,
+    18.7,
+    24.76
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "RockerR",
+   "material": "Ti-6Al-4V",
+   "volume_mm3": 1712.1,
+   "mass_g": 7.584,
+   "com_mm": [
+    2.43,
+    -18.7,
+    24.76
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "SparSocketL",
+   "material": "7075",
+   "volume_mm3": 1013.0,
+   "mass_g": 2.847,
+   "com_mm": [
+    40.0,
+    31.08,
+    27.95
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "SparSocketR",
+   "material": "7075",
+   "volume_mm3": 1013.0,
+   "mass_g": 2.847,
+   "com_mm": [
+    40.0,
+    -31.08,
+    27.95
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "BulkheadRear",
+   "material": "CFRP",
+   "volume_mm3": 1780.3,
+   "mass_g": 2.759,
+   "com_mm": [
+    -17.95,
+    -0.01,
+    15.42
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "BulkheadMid",
+   "material": "CFRP",
+   "volume_mm3": 954.0,
+   "mass_g": 1.479,
+   "com_mm": [
+    1.75,
+    -1.2,
+    -5.47
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "BulkheadFront",
+   "material": "CFRP",
+   "volume_mm3": 1872.8,
+   "mass_g": 2.903,
+   "com_mm": [
+    21.25,
+    -0.05,
+    9.65
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "StandoffRearMidL",
+   "material": "Al standoff",
+   "volume_mm3": 228.7,
+   "mass_g": 0.618,
+   "com_mm": [
+    -8.1,
+    15.0,
+    -16.0
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "StandoffRearMidR",
+   "material": "Al standoff",
+   "volume_mm3": 228.7,
+   "mass_g": 0.618,
+   "com_mm": [
+    -8.1,
+    -15.0,
+    -16.0
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "StandoffMidFrontL",
+   "material": "Al standoff",
+   "volume_mm3": 226.2,
+   "mass_g": 0.611,
+   "com_mm": [
+    11.5,
+    15.0,
+    -16.0
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "StandoffMidFrontR",
+   "material": "Al standoff",
+   "volume_mm3": 226.2,
+   "mass_g": 0.611,
+   "com_mm": [
+    11.5,
+    -15.0,
+    -16.0
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "TorsionBarStepL",
+   "material": "Ti-6Al-4V",
+   "volume_mm3": 1323.1,
+   "mass_g": 5.861,
+   "com_mm": [
+    -42.62,
+    22.0,
+    26.0
+   ],
+   "group": "springs"
+  },
+  {
+   "part": "TorsionBarStepR",
+   "material": "Ti-6Al-4V",
+   "volume_mm3": 1323.1,
+   "mass_g": 5.861,
+   "com_mm": [
+    -42.62,
+    -22.0,
+    26.0
+   ],
+   "group": "springs"
+  },
+  {
+   "part": "BarAnchor",
+   "material": "7075",
+   "volume_mm3": 1470.2,
+   "mass_g": 4.131,
+   "com_mm": [
+    -131.0,
+    0.0,
+    26.02
+   ],
+   "group": "springs"
+  },
+  {
+   "part": "HwRockerBearingRearL",
+   "label": "Rocker bearing rear L MF106ZZ",
+   "material": "bearing steel",
+   "volume_mm3": 162.8,
+   "mass_g": 0.889,
+   "com_mm": [
+    -17.89,
+    22.0,
+    26.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwRockerBearingFrontL",
+   "label": "Rocker bearing front L MF106ZZ",
+   "material": "bearing steel",
+   "volume_mm3": 162.8,
+   "mass_g": 0.889,
+   "com_mm": [
+    21.19,
+    22.0,
+    26.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwRockerSpacerRearL",
+   "label": "Rocker spacer rear L POM 6 x 7.5 x 9.2",
+   "material": "POM",
+   "volume_mm3": 146.3,
+   "mass_g": 0.206,
+   "com_mm": [
+    -11.7,
+    22.0,
+    26.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwRockerSpacerFrontL",
+   "label": "Rocker spacer front L POM 6 x 7.5 x 20.1",
+   "material": "POM",
+   "volume_mm3": 319.7,
+   "mass_g": 0.451,
+   "com_mm": [
+    9.55,
+    22.0,
+    26.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankBearingRearL",
+   "label": "Crank bearing rear L MF104ZZ (locating)",
+   "material": "bearing steel",
+   "volume_mm3": 275.9,
+   "mass_g": 1.506,
+   "com_mm": [
+    -18.53,
+    8.5,
+    0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankBearingMidL",
+   "label": "Crank bearing mid L MR104 (floating)",
+   "material": "bearing steel",
+   "volume_mm3": 197.9,
+   "mass_g": 1.081,
+   "com_mm": [
+    1.75,
+    8.5,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankClipL",
+   "label": "E-clip DIN 6799-3.2 crankshaft L",
+   "material": "steel",
+   "volume_mm3": 20.3,
+   "mass_g": 0.159,
+   "com_mm": [
+    -20.9,
+    8.5,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankSpacerL",
+   "label": "Crank spacer L 4 x 6 x 9.0",
+   "material": "steel",
+   "volume_mm3": 141.4,
+   "mass_g": 1.11,
+   "com_mm": [
+    -12.1,
+    8.5,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwShaftJournalL",
+   "label": "Crank journal L 4 h6 x 15.9 (D-flat 0.4, E-clip groove)",
+   "material": "silver steel",
+   "volume_mm3": 195.4,
+   "mass_g": 1.534,
+   "com_mm": [
+    -13.49,
+    8.51,
+    0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwShaftOutputL",
+   "label": "Output shaft L 4 h6 x 12.8 (two D-flats 0.4, E-clip groove)",
+   "material": "silver steel",
+   "volume_mm3": 152.3,
+   "mass_g": 1.196,
+   "com_mm": [
+    4.28,
+    8.57,
+    0.0
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "HwGearShimL",
+   "label": "Output gear shim L 4 x 6 x 0.5",
+   "material": "steel",
+   "volume_mm3": 7.9,
+   "mass_g": 0.062,
+   "com_mm": [
+    3.5,
+    8.5,
+    -0.0
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "HwGearClipL",
+   "label": "E-clip DIN 6799-3.2 output gear L",
+   "material": "steel",
+   "volume_mm3": 20.3,
+   "mass_g": 0.159,
+   "com_mm": [
+    10.1,
+    8.5,
+    -0.0
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "HwCrankPinL",
+   "label": "Crank pin L dowel 3 h6 x 7.6",
+   "material": "steel",
+   "volume_mm3": 53.7,
+   "mass_g": 0.422,
+   "com_mm": [
+    -3.8,
+    15.34,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankWasherL1",
+   "label": "Thrust washer L1 PTFE 3 x 5.8 x 0.3 (crank pin)",
+   "material": "PTFE",
+   "volume_mm3": 5.8,
+   "mass_g": 0.013,
+   "com_mm": [
+    -5.45,
+    15.34,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankWasherL2",
+   "label": "Thrust washer L2 PTFE 3 x 5.8 x 0.3 (crank pin)",
+   "material": "PTFE",
+   "volume_mm3": 5.8,
+   "mass_g": 0.013,
+   "com_mm": [
+    -2.15,
+    15.34,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwPushrodBushCrankL",
+   "label": "Pushrod bush crank end L DU 0303",
+   "material": "PTFE-lined bronze",
+   "volume_mm3": 26.5,
+   "mass_g": 0.186,
+   "com_mm": [
+    -3.8,
+    15.34,
+    0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwPushrodBushLeverL",
+   "label": "Pushrod bush lever end L DU 0303",
+   "material": "PTFE-lined bronze",
+   "volume_mm3": 26.5,
+   "mass_g": 0.186,
+   "com_mm": [
+    -3.8,
+    3.28,
+    18.96
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwLeverPinL",
+   "label": "Lever pin L dowel 3 h6 x 6.6",
+   "material": "steel",
+   "volume_mm3": 46.7,
+   "mass_g": 0.366,
+   "com_mm": [
+    -3.8,
+    3.28,
+    18.96
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwLeverWasherL1",
+   "label": "Thrust washer L1 PTFE 3 x 5.8 x 0.3 (lever pin)",
+   "material": "PTFE",
+   "volume_mm3": 5.8,
+   "mass_g": 0.013,
+   "com_mm": [
+    -5.45,
+    3.28,
+    18.96
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwLeverWasherL2",
+   "label": "Thrust washer L2 PTFE 3 x 5.8 x 0.3 (lever pin)",
+   "material": "PTFE",
+   "volume_mm3": 5.8,
+   "mass_g": 0.013,
+   "com_mm": [
+    -2.15,
+    3.28,
+    18.96
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwBarPinFrontL",
+   "label": "Torsion bar pin front L 1.2 x 8",
+   "material": "steel",
+   "volume_mm3": 9.0,
+   "mass_g": 0.071,
+   "com_mm": [
+    40.0,
+    22.0,
+    26.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwBarPinRearL",
+   "label": "Torsion bar pin rear L 1.2 x 8",
+   "material": "steel",
+   "volume_mm3": 9.0,
+   "mass_g": 0.071,
+   "com_mm": [
+    -131.0,
+    22.0,
+    26.0
+   ],
+   "group": "springs"
+  },
+  {
+   "part": "HwStandoffStudL",
+   "label": "Standoff stud L M2 x 8 (thread)",
+   "material": "steel",
+   "volume_mm3": 25.1,
+   "mass_g": 0.197,
+   "com_mm": [
+    1.75,
+    15.0,
+    -16.0
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "HwRockerBearingRearR",
+   "label": "Rocker bearing rear R MF106ZZ",
+   "material": "bearing steel",
+   "volume_mm3": 162.8,
+   "mass_g": 0.889,
+   "com_mm": [
+    -17.89,
+    -22.0,
+    26.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwRockerBearingFrontR",
+   "label": "Rocker bearing front R MF106ZZ",
+   "material": "bearing steel",
+   "volume_mm3": 162.8,
+   "mass_g": 0.889,
+   "com_mm": [
+    21.19,
+    -22.0,
+    26.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwRockerSpacerRearR",
+   "label": "Rocker spacer rear R POM 6 x 7.5 x 0.6",
+   "material": "POM",
+   "volume_mm3": 9.5,
+   "mass_g": 0.013,
+   "com_mm": [
+    -16.0,
+    -22.0,
+    26.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwRockerSpacerFrontR",
+   "label": "Rocker spacer front R POM 6 x 7.5 x 28.7",
+   "material": "POM",
+   "volume_mm3": 456.5,
+   "mass_g": 0.644,
+   "com_mm": [
+    5.25,
+    -22.0,
+    26.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankBearingRearR",
+   "label": "Crank bearing rear R MF104ZZ (locating)",
+   "material": "bearing steel",
+   "volume_mm3": 275.9,
+   "mass_g": 1.506,
+   "com_mm": [
+    -18.53,
+    -8.5,
+    0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankBearingMidR",
+   "label": "Crank bearing mid R MR104 (floating)",
+   "material": "bearing steel",
+   "volume_mm3": 197.9,
+   "mass_g": 1.081,
+   "com_mm": [
+    1.75,
+    -8.5,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankClipR",
+   "label": "E-clip DIN 6799-3.2 crankshaft R",
+   "material": "steel",
+   "volume_mm3": 20.3,
+   "mass_g": 0.159,
+   "com_mm": [
+    -20.9,
+    -8.5,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankSpacerR",
+   "label": "Crank shim R 4 x 7 x 0.4",
+   "material": "steel",
+   "volume_mm3": 10.4,
+   "mass_g": 0.081,
+   "com_mm": [
+    -16.4,
+    -8.5,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwShaftJournalR",
+   "label": "Crank journal R 4 h6 x 7.3 (D-flat 0.4, E-clip groove)",
+   "material": "silver steel",
+   "volume_mm3": 87.3,
+   "mass_g": 0.686,
+   "com_mm": [
+    -17.79,
+    -8.53,
+    -0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwShaftOutputR",
+   "label": "Output shaft R 4 h6 x 21.4 (two D-flats 0.4, E-clip groove)",
+   "material": "silver steel",
+   "volume_mm3": 260.4,
+   "mass_g": 2.044,
+   "com_mm": [
+    -0.06,
+    -8.54,
+    -0.0
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "HwGearShimR",
+   "label": "Output gear shim R 4 x 6 x 0.5",
+   "material": "steel",
+   "volume_mm3": 7.9,
+   "mass_g": 0.062,
+   "com_mm": [
+    3.5,
+    -8.5,
+    -0.0
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "HwGearClipR",
+   "label": "E-clip DIN 6799-3.2 output gear R",
+   "material": "steel",
+   "volume_mm3": 20.3,
+   "mass_g": 0.159,
+   "com_mm": [
+    10.1,
+    -8.5,
+    -0.0
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "HwCrankPinR",
+   "label": "Crank pin R dowel 3 h6 x 7.6",
+   "material": "steel",
+   "volume_mm3": 53.7,
+   "mass_g": 0.422,
+   "com_mm": [
+    -12.4,
+    -15.34,
+    0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankWasherR1",
+   "label": "Thrust washer R1 PTFE 3 x 5.8 x 0.3 (crank pin)",
+   "material": "PTFE",
+   "volume_mm3": 5.8,
+   "mass_g": 0.013,
+   "com_mm": [
+    -14.05,
+    -15.34,
+    0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwCrankWasherR2",
+   "label": "Thrust washer R2 PTFE 3 x 5.8 x 0.3 (crank pin)",
+   "material": "PTFE",
+   "volume_mm3": 5.8,
+   "mass_g": 0.013,
+   "com_mm": [
+    -10.75,
+    -15.34,
+    0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwPushrodBushCrankR",
+   "label": "Pushrod bush crank end R DU 0303",
+   "material": "PTFE-lined bronze",
+   "volume_mm3": 26.5,
+   "mass_g": 0.186,
+   "com_mm": [
+    -12.4,
+    -15.34,
+    0.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwPushrodBushLeverR",
+   "label": "Pushrod bush lever end R DU 0303",
+   "material": "PTFE-lined bronze",
+   "volume_mm3": 26.5,
+   "mass_g": 0.186,
+   "com_mm": [
+    -12.4,
+    -3.28,
+    18.96
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwLeverPinR",
+   "label": "Lever pin R dowel 3 h6 x 6.6",
+   "material": "steel",
+   "volume_mm3": 46.7,
+   "mass_g": 0.366,
+   "com_mm": [
+    -12.4,
+    -3.28,
+    18.96
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwLeverWasherR1",
+   "label": "Thrust washer R1 PTFE 3 x 5.8 x 0.3 (lever pin)",
+   "material": "PTFE",
+   "volume_mm3": 5.8,
+   "mass_g": 0.013,
+   "com_mm": [
+    -14.05,
+    -3.28,
+    18.96
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwLeverWasherR2",
+   "label": "Thrust washer R2 PTFE 3 x 5.8 x 0.3 (lever pin)",
+   "material": "PTFE",
+   "volume_mm3": 5.8,
+   "mass_g": 0.013,
+   "com_mm": [
+    -10.75,
+    -3.28,
+    18.96
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwBarPinFrontR",
+   "label": "Torsion bar pin front R 1.2 x 8",
+   "material": "steel",
+   "volume_mm3": 9.0,
+   "mass_g": 0.071,
+   "com_mm": [
+    40.0,
+    -22.0,
+    26.0
+   ],
+   "group": "crank-rocker"
+  },
+  {
+   "part": "HwBarPinRearR",
+   "label": "Torsion bar pin rear R 1.2 x 8",
+   "material": "steel",
+   "volume_mm3": 9.0,
+   "mass_g": 0.071,
+   "com_mm": [
+    -131.0,
+    -22.0,
+    26.0
+   ],
+   "group": "springs"
+  },
+  {
+   "part": "HwStandoffStudR",
+   "label": "Standoff stud R M2 x 8 (thread)",
+   "material": "steel",
+   "volume_mm3": 25.1,
+   "mass_g": 0.197,
+   "com_mm": [
+    1.75,
+    -15.0,
+    -16.0
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "HwPinionBearingMid",
+   "label": "Pinion bearing mid MF63ZZ",
+   "material": "bearing steel",
+   "volume_mm3": 60.5,
+   "mass_g": 0.33,
+   "com_mm": [
+    1.53,
+    -3.0,
+    -9.53
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "HwPinionClip",
+   "label": "E-clip DIN 6799-2.3 pinion shaft",
+   "material": "steel",
+   "volume_mm3": 10.5,
+   "mass_g": 0.083,
+   "com_mm": [
+    3.2,
+    -3.0,
+    -9.53
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "HwPinionBushFront",
+   "label": "Pinion bush front, flanged sintered bronze 3 x 6 x 1.5",
+   "material": "bronze",
+   "volume_mm3": 57.7,
+   "mass_g": 0.381,
+   "com_mm": [
+    20.78,
+    -3.0,
+    -9.53
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "HwMotorScrew1",
+   "label": "Motor screw 1 countersunk M2 x 4 (thread)",
+   "material": "steel",
+   "volume_mm3": 15.5,
+   "mass_g": 0.122,
+   "com_mm": [
+    22.17,
+    -4.95,
+    7.51
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "HwMotorScrew2",
+   "label": "Motor screw 2 countersunk M2 x 4 (thread)",
+   "material": "steel",
+   "volume_mm3": 15.5,
+   "mass_g": 0.122,
+   "com_mm": [
+    22.17,
+    4.95,
+    -2.39
+   ],
+   "group": "frame"
+  },
+  {
+   "part": "HwStage1Spacer",
+   "label": "Idler gear spacer 3 x 5 x 4.9 (brass tube)",
+   "material": "brass",
+   "volume_mm3": 61.6,
+   "mass_g": 0.523,
+   "com_mm": [
+    12.55,
+    -3.0,
+    -9.53
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "HwStage1Shim",
+   "label": "Idler gear shim PTFE 3 x 6 x 0.3",
+   "material": "PTFE",
+   "volume_mm3": 6.4,
+   "mass_g": 0.014,
+   "com_mm": [
+    19.65,
+    -3.0,
+    -9.53
+   ],
+   "group": "gear train"
+  },
+  {
+   "part": "motor Hacker A10-9L (kv 1700, 21 x 25 mm, catalogue mass)",
+   "material": "bought",
+   "volume_mm3": 0.0,
+   "mass_g": 20.0,
+   "com_mm": [
+    34.5,
+    0.0,
+    2.56
+   ],
+   "group": "bought (motor, adhesive)"
+  },
+  {
+   "part": "retaining compound, epoxy, grease",
+   "material": "bought",
+   "volume_mm3": 0.0,
+   "mass_g": 0.5,
+   "com_mm": [
+    0.0,
+    0.0,
+    8.0
+   ],
+   "group": "bought (motor, adhesive)"
+  }
+ ]
+}

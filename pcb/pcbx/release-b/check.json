@@ -1,0 +1,5355 @@
+{
+ "schema": 1,
+ "board": "pcb\\bird3_fc.kicad_pcb",
+ "board_sha256": "8e5a54252326bc7688e2ecf43e2370909c293169c7077b9fc67924db1a01dedf",
+ "checker_version": "0.1.0",
+ "generated": "2026-12-13T21:16:44+05:30",
+ "complete": true,
+ "checks_missing": [
+  "E21"
+ ],
+ "limits_from": "bench/frozen/knowledge_snapshot",
+ "judge_inputs": {
+  "classes": null,
+  "classes_sha256": null,
+  "currents": null,
+  "currents_sha256": null,
+  "planes": null,
+  "planes_sha256": null,
+  "pins": null,
+  "pins_sha256": null,
+  "reference": null
+ },
+ "kicad": {
+  "errors": 0,
+  "errors_by_type": {},
+  "scored_errors": 0,
+  "unconnected": 0,
+  "unconnected_by_net": {},
+  "parity": 0,
+  "warnings": 0,
+  "zones": 13,
+  "zones_filled": 6,
+  "version": "9.0.6",
+  "capped": {
+   "unconnected": false,
+   "types": []
+  },
+  "unconnected_counted": 0,
+  "unconnected_by_net_from": "KiCad's list",
+  "judged_under": "pcb\\bird3_fc.kicad_pcb"
+ },
+ "planes": {
+  "plane_layers": [
+   "In1.Cu"
+  ],
+  "source": "measured on the judged board (no judge input planes.json)",
+  "measured_here": {
+   "F.Cu": {
+    "ground_share_of_outline": 0.3908,
+    "ground_share_of_fillable": 0.3908,
+    "signal_track_share": 0.5045,
+    "meets_definition": false
+   },
+   "In1.Cu": {
+    "ground_share_of_outline": 0.8329,
+    "ground_share_of_fillable": 0.8329,
+    "signal_track_share": 0.0,
+    "meets_definition": true
+   },
+   "In2.Cu": {
+    "ground_share_of_outline": 0.0,
+    "ground_share_of_fillable": 0.0,
+    "signal_track_share": 0.0182,
+    "meets_definition": false
+   },
+   "B.Cu": {
+    "ground_share_of_outline": 0.4642,
+    "ground_share_of_fillable": 0.4642,
+    "signal_track_share": 0.4773,
+    "meets_definition": false
+   }
+  },
+  "below_definition": [],
+  "findings": [],
+  "union": [
+   "In1.Cu"
+  ],
+  "union_adds": [],
+  "pieces_here": {
+   "F.Cu": {
+    "ground_pieces": 24,
+    "largest_piece_share": 0.1252,
+    "largest_piece_mm2": 161.306,
+    "plane_in_one_piece": false
+   },
+   "In1.Cu": {
+    "ground_pieces": 1,
+    "largest_piece_share": 0.8329,
+    "largest_piece_mm2": 1072.943,
+    "plane_in_one_piece": true
+   },
+   "In2.Cu": {
+    "ground_pieces": 0,
+    "largest_piece_share": 0.0,
+    "largest_piece_mm2": 0.0,
+    "plane_in_one_piece": false
+   },
+   "B.Cu": {
+    "ground_pieces": 26,
+    "largest_piece_share": 0.0982,
+    "largest_piece_mm2": 126.538,
+    "plane_in_one_piece": false
+   }
+  },
+  "union_is": "the board's set and every layer that is a ground plane on the judged board in one piece (pieces_here) - the set HR-PWR-01 and HR-SI-01 are judged with (ACCEPTANCE_NOTES N-001b); the E-checks keep plane_layers"
+ },
+ "checks": [
+  {
+   "id": "E1",
+   "name": "ground under fast nets",
+   "critical": true,
+   "applicable": true,
+   "items": [
+    {
+     "item": "/FLASH_MISO",
+     "value": 0.0,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 9.03 mm, 0 via ends",
+     "length_mm": 9.03,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       9.03,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "/FLASH_MOSI",
+     "value": 0.0,
+     "limit": 1.19,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 11.89 mm, 0 via ends",
+     "length_mm": 11.89,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       11.89,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "/FLASH_SCK",
+     "value": 0.0,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 9.13 mm, 0 via ends",
+     "length_mm": 9.13,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       9.13,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "/HSE_IN",
+     "value": 0.0,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 6.36 mm, 0 via ends",
+     "length_mm": 6.36,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       6.36,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "/HSE_OUT",
+     "value": 0.0,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 4.64 mm, 0 via ends",
+     "length_mm": 4.64,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       4.64,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "/IMU1_MISO",
+     "value": 0.0,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 7.25 mm, 0 via ends",
+     "length_mm": 7.25,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       7.25,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "/IMU1_MOSI",
+     "value": 0.0,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 5.65 mm, 0 via ends",
+     "length_mm": 5.65,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       5.65,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "/IMU1_SCK",
+     "value": 2.31,
+     "limit": 2.6,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 6.80 mm, 4 via ends",
+     "length_mm": 6.8,
+     "via_ends": 4,
+     "by_layer": {
+      "F.Cu": [
+       4.59,
+       1.15
+      ],
+      "In2.Cu": [
+       2.21,
+       1.16
+      ]
+     }
+    },
+    {
+     "item": "/IMU2_MISO",
+     "value": 0.0,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 3.01 mm, 0 via ends",
+     "length_mm": 3.01,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       3.01,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "/IMU2_MOSI",
+     "value": 0.0,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 2.63 mm, 0 via ends",
+     "length_mm": 2.63,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       2.63,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "/IMU2_SCK",
+     "value": 2.2,
+     "limit": 2.6,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 4.60 mm, 4 via ends",
+     "length_mm": 4.6,
+     "via_ends": 4,
+     "by_layer": {
+      "F.Cu": [
+       2.39,
+       1.12
+      ],
+      "In2.Cu": [
+       2.21,
+       1.08
+      ]
+     }
+    },
+    {
+     "item": "/USB_DM",
+     "value": 0.0,
+     "limit": 1.58,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 15.76 mm, 0 via ends",
+     "length_mm": 15.76,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       15.76,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "/USB_DP",
+     "value": 0.0,
+     "limit": 1.7,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 17.00 mm, 0 via ends",
+     "length_mm": 17.0,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       17.0,
+       0.0
+      ]
+     }
+    },
+    {
+     "item": "Net-(C25-Pad1)",
+     "value": 0.0,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "routed 2.91 mm, 0 via ends",
+     "length_mm": 2.91,
+     "via_ends": 0,
+     "by_layer": {
+      "F.Cu": [
+       2.91,
+       0.0
+      ]
+     }
+    }
+   ],
+   "sum_mm": 4.51
+  },
+  {
+   "id": "E2",
+   "name": "fast nets on layers without a reference",
+   "critical": true,
+   "applicable": true,
+   "items": [
+    {
+     "item": "/FLASH_MISO",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 9.03
+     }
+    },
+    {
+     "item": "/FLASH_MOSI",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 11.89
+     }
+    },
+    {
+     "item": "/FLASH_SCK",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 9.13
+     }
+    },
+    {
+     "item": "/HSE_IN",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 6.36
+     }
+    },
+    {
+     "item": "/HSE_OUT",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 4.64
+     }
+    },
+    {
+     "item": "/IMU1_MISO",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 7.25
+     }
+    },
+    {
+     "item": "/IMU1_MOSI",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 5.65
+     }
+    },
+    {
+     "item": "/IMU1_SCK",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 4.59,
+      "In2.Cu": 2.21
+     }
+    },
+    {
+     "item": "/IMU2_MISO",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 3.01
+     }
+    },
+    {
+     "item": "/IMU2_MOSI",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 2.63
+     }
+    },
+    {
+     "item": "/IMU2_SCK",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 2.39,
+      "In2.Cu": 2.21
+     }
+    },
+    {
+     "item": "/USB_DM",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 15.76
+     }
+    },
+    {
+     "item": "/USB_DP",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 17.0
+     }
+    },
+    {
+     "item": "Net-(C25-Pad1)",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "by_layer": {
+      "F.Cu": 2.91
+     }
+    }
+   ],
+   "plane_layers": [
+    "In1.Cu"
+   ],
+   "unreferenced_layers": [
+    "In1.Cu",
+    "B.Cu"
+   ],
+   "planes": {
+    "plane_layers": [
+     "In1.Cu"
+    ],
+    "source": "measured on the judged board (no judge input planes.json)",
+    "measured_here": {
+     "F.Cu": {
+      "ground_share_of_outline": 0.3908,
+      "ground_share_of_fillable": 0.3908,
+      "signal_track_share": 0.5045,
+      "meets_definition": false
+     },
+     "In1.Cu": {
+      "ground_share_of_outline": 0.8329,
+      "ground_share_of_fillable": 0.8329,
+      "signal_track_share": 0.0,
+      "meets_definition": true
+     },
+     "In2.Cu": {
+      "ground_share_of_outline": 0.0,
+      "ground_share_of_fillable": 0.0,
+      "signal_track_share": 0.0182,
+      "meets_definition": false
+     },
+     "B.Cu": {
+      "ground_share_of_outline": 0.4642,
+      "ground_share_of_fillable": 0.4642,
+      "signal_track_share": 0.4773,
+      "meets_definition": false
+     }
+    },
+    "below_definition": [],
+    "findings": []
+   }
+  },
+  {
+   "id": "E3",
+   "name": "parallel runs on adjacent signal layers",
+   "critical": true,
+   "applicable": true,
+   "items": [
+    {
+     "item": "/ADC_SPARE",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/BOOT0",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/BOOT1",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/BUZZER",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/CRSF_RX",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/CRSF_TX",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/CURR_SENSE",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/ESC_SIG",
+     "value": 0.65,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "beside /IMU2_CS (B.Cu / In2.Cu)",
+     "other_net": "/IMU2_CS",
+     "layers": [
+      "B.Cu",
+      "In2.Cu"
+     ]
+    },
+    {
+     "item": "/FLASH_CS",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/FLASH_MISO",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/FLASH_MOSI",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/FLASH_SCK",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/GPS_RX",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/GPS_TX",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/HSE_IN",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/HSE_OUT",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/I2C1_SCL",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/I2C1_SDA",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/IMU1_CS",
+     "value": 2.43,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "beside Net-(J1-Pin_1) (In2.Cu / B.Cu)",
+     "other_net": "Net-(J1-Pin_1)",
+     "layers": [
+      "In2.Cu",
+      "B.Cu"
+     ]
+    },
+    {
+     "item": "/IMU1_INT",
+     "value": 0.71,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "beside /IMU1_CS (B.Cu / In2.Cu)",
+     "other_net": "/IMU1_CS",
+     "layers": [
+      "B.Cu",
+      "In2.Cu"
+     ]
+    },
+    {
+     "item": "/IMU1_MISO",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/IMU1_MOSI",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/IMU1_SCK",
+     "value": 0.2,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "beside /IMU1_INT (In2.Cu / B.Cu)",
+     "other_net": "/IMU1_INT",
+     "layers": [
+      "In2.Cu",
+      "B.Cu"
+     ]
+    },
+    {
+     "item": "/IMU2_CS",
+     "value": 0.62,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "beside /ESC_SIG (In2.Cu / B.Cu)",
+     "other_net": "/ESC_SIG",
+     "layers": [
+      "In2.Cu",
+      "B.Cu"
+     ]
+    },
+    {
+     "item": "/IMU2_INT",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/IMU2_MISO",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/IMU2_MOSI",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/IMU2_SCK",
+     "value": 0.44,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "beside /SWDIO (In2.Cu / B.Cu)",
+     "other_net": "/SWDIO",
+     "layers": [
+      "In2.Cu",
+      "B.Cu"
+     ]
+    },
+    {
+     "item": "/LED1",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/LED2",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/LED_STRIP",
+     "value": 0.2,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "beside /IMU2_CS (B.Cu / In2.Cu)",
+     "other_net": "/IMU2_CS",
+     "layers": [
+      "B.Cu",
+      "In2.Cu"
+     ]
+    },
+    {
+     "item": "/MOTOR2",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/NRST",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/SERVO_L_PWM",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/SERVO_R_PWM",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/SERVO_SENSE",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/SWCLK",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/SWDIO",
+     "value": 0.4,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "beside /IMU2_SCK (B.Cu / In2.Cu)",
+     "other_net": "/IMU2_SCK",
+     "layers": [
+      "B.Cu",
+      "In2.Cu"
+     ]
+    },
+    {
+     "item": "/UART3_RX",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/UART3_TX",
+     "value": 0.55,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "beside /IMU1_CS (B.Cu / In2.Cu)",
+     "other_net": "/IMU1_CS",
+     "layers": [
+      "B.Cu",
+      "In2.Cu"
+     ]
+    },
+    {
+     "item": "/UART4_RX",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/UART4_TX",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/USB_DM",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/USB_DP",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/VBAT_SENSE",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "/VBUS_SENSE",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(C25-Pad1)",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(D4-A)",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(D5-A)",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(D6-A)",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(J1-Pin_1)",
+     "value": 2.5,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "beside /IMU1_CS (B.Cu / In2.Cu)",
+     "other_net": "/IMU1_CS",
+     "layers": [
+      "B.Cu",
+      "In2.Cu"
+     ]
+    },
+    {
+     "item": "Net-(J2-Pin_1)",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(J5-CC1)",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(J5-CC2)",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(U1-PB0)",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(U5-~{HOLD}{slash}~{RESET}{slash}IO_{3})",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(U5-~{WP}{slash}IO_{2})",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "Net-(U6-BST)",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    },
+    {
+     "item": "VDDA",
+     "value": 0.0,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": ""
+    }
+   ],
+   "layer_pairs": [
+    [
+     "In2.Cu",
+     "B.Cu"
+    ]
+   ],
+   "runs_over_limit": []
+  },
+  {
+   "id": "E4",
+   "name": "decoupling distance",
+   "critical": false,
+   "applicable": true,
+   "items": [
+    {
+     "item": "U1.1",
+     "value": 0.676,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "nearest capacitor C17 (100n) on +3V3, other side",
+     "kind": "small",
+     "capacitor": "C17",
+     "net": "+3V3",
+     "pin_name": "",
+     "fc_check_mm": 1.333
+    },
+    {
+     "item": "U1.13",
+     "value": 1.148,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "nearest capacitor C20 (100n) on VDDA, other side",
+     "kind": "small",
+     "capacitor": "C20",
+     "net": "VDDA",
+     "pin_name": "",
+     "fc_check_mm": 1.812
+    },
+    {
+     "item": "U1.19",
+     "value": 0.32,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "nearest capacitor C13 (100n) on +3V3, other side",
+     "kind": "small",
+     "capacitor": "C13",
+     "net": "+3V3",
+     "pin_name": "",
+     "fc_check_mm": 0.994
+    },
+    {
+     "item": "U1.32",
+     "value": 1.19,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "nearest capacitor C14 (100n) on +3V3, other side",
+     "kind": "small",
+     "capacitor": "C14",
+     "net": "+3V3",
+     "pin_name": "",
+     "fc_check_mm": 1.845
+    },
+    {
+     "item": "U1.48",
+     "value": 0.0,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "nearest capacitor C15 (100n) on +3V3, other side",
+     "kind": "small",
+     "capacitor": "C15",
+     "net": "+3V3",
+     "pin_name": "",
+     "fc_check_mm": 0.657
+    },
+    {
+     "item": "U1.64",
+     "value": 0.09,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "nearest capacitor C16 (100n) on +3V3, other side",
+     "kind": "small",
+     "capacitor": "C16",
+     "net": "+3V3",
+     "pin_name": "",
+     "fc_check_mm": 0.764
+    },
+    {
+     "item": "U2.5",
+     "value": 0.798,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "nearest capacitor C27 (100n) on 3V3_SENS",
+     "kind": "small",
+     "capacitor": "C27",
+     "net": "3V3_SENS",
+     "pin_name": "",
+     "fc_check_mm": 1.083
+    },
+    {
+     "item": "U3.5",
+     "value": 0.49,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "nearest capacitor C29 (100n) on 3V3_SENS",
+     "kind": "small",
+     "capacitor": "C29",
+     "net": "3V3_SENS",
+     "pin_name": "",
+     "fc_check_mm": 0.762
+    },
+    {
+     "item": "U3.8",
+     "value": 0.955,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "nearest capacitor C30 (100n) on 3V3_SENS",
+     "kind": "small",
+     "capacitor": "C30",
+     "net": "3V3_SENS",
+     "pin_name": "",
+     "fc_check_mm": 0.958
+    },
+    {
+     "item": "U4.6",
+     "value": 2.44,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "nearest capacitor C33 (100n) on 3V3_SENS",
+     "kind": "small",
+     "capacitor": "C33",
+     "net": "3V3_SENS",
+     "pin_name": "",
+     "fc_check_mm": 2.563
+    },
+    {
+     "item": "U4.8",
+     "value": 2.523,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "nearest capacitor C33 (100n) on 3V3_SENS",
+     "kind": "small",
+     "capacitor": "C33",
+     "net": "3V3_SENS",
+     "pin_name": "",
+     "fc_check_mm": 2.699
+    },
+    {
+     "item": "U5.8",
+     "value": 1.057,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "nearest capacitor C34 (100n) on +3V3, other side",
+     "kind": "small",
+     "capacitor": "C34",
+     "net": "+3V3",
+     "pin_name": "",
+     "fc_check_mm": 1.195
+    },
+    {
+     "item": "U6.3",
+     "value": 0.64,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "nearest capacitor C2 (100n) on /VIN_BUCK",
+     "kind": "small",
+     "capacitor": "C2",
+     "net": "/VIN_BUCK",
+     "pin_name": "",
+     "fc_check_mm": 0.832
+    },
+    {
+     "item": "U7.1",
+     "value": 2.248,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "nearest capacitor C34 (100n) on +3V3",
+     "kind": "small",
+     "capacitor": "C34",
+     "net": "+3V3",
+     "pin_name": "",
+     "fc_check_mm": 2.371
+    },
+    {
+     "item": "U7.6",
+     "value": 1.762,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "nearest capacitor C9 (1u) on +5V",
+     "kind": "small",
+     "capacitor": "C9",
+     "net": "+5V",
+     "pin_name": "",
+     "fc_check_mm": 1.876
+    },
+    {
+     "item": "U8.1",
+     "value": 1.79,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "nearest capacitor C11 (1u) on /5V_FILT",
+     "kind": "small",
+     "capacitor": "C11",
+     "net": "/5V_FILT",
+     "pin_name": "",
+     "fc_check_mm": 2.173
+    },
+    {
+     "item": "U8.5",
+     "value": 3.452,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "nearest capacitor C27 (100n) on 3V3_SENS, other side",
+     "kind": "small",
+     "capacitor": "C27",
+     "net": "3V3_SENS",
+     "pin_name": "",
+     "fc_check_mm": 3.635
+    },
+    {
+     "item": "C1",
+     "value": 1.7,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bulk 22u on /VIN_BUCK, nearest power pin U6.3",
+     "kind": "bulk",
+     "pin": "U6.3",
+     "net": "/VIN_BUCK",
+     "fc_check_mm": 2.51
+    },
+    {
+     "item": "C4",
+     "value": 2.955,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bulk 22u on +5V, nearest power pin L1.2",
+     "kind": "bulk",
+     "pin": "L1.2",
+     "net": "+5V",
+     "fc_check_mm": 4.39
+    },
+    {
+     "item": "C5",
+     "value": 0.985,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bulk 22u on +5V, nearest power pin L1.2",
+     "kind": "bulk",
+     "pin": "L1.2",
+     "net": "+5V",
+     "fc_check_mm": 2.42
+    },
+    {
+     "item": "C10",
+     "value": 0.698,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bulk 2u2 on +3V3, nearest power pin U5.8, other side",
+     "kind": "bulk",
+     "pin": "U5.8",
+     "net": "+3V3",
+     "fc_check_mm": 0.786
+    },
+    {
+     "item": "C12",
+     "value": 1.675,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bulk 2u2 on 3V3_SENS, nearest power pin U8.5",
+     "kind": "bulk",
+     "pin": "U8.5",
+     "net": "3V3_SENS",
+     "fc_check_mm": 2.034
+    },
+    {
+     "item": "C18",
+     "value": 3.622,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "bulk 4u7 on +3V3, nearest power pin U1.19, other side",
+     "kind": "bulk",
+     "pin": "U1.19",
+     "net": "+3V3",
+     "fc_check_mm": 4.273
+    },
+    {
+     "item": "C21",
+     "value": 1.055,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bulk 2u2 on Net-(U1-VCAP_1), nearest power pin U1.31, other side",
+     "kind": "bulk",
+     "pin": "U1.31",
+     "net": "Net-(U1-VCAP_1)",
+     "fc_check_mm": 1.736
+    },
+    {
+     "item": "C22",
+     "value": 0.616,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bulk 2u2 on Net-(U1-VCAP_2), nearest power pin U1.47, other side",
+     "kind": "bulk",
+     "pin": "U1.47",
+     "net": "Net-(U1-VCAP_2)",
+     "fc_check_mm": 1.297
+    },
+    {
+     "item": "C28",
+     "value": 1.601,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bulk 2u2 on 3V3_SENS, nearest power pin U2.5",
+     "kind": "bulk",
+     "pin": "U2.5",
+     "net": "3V3_SENS",
+     "fc_check_mm": 1.885
+    },
+    {
+     "item": "C31",
+     "value": 1.776,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bulk 2u2 on 3V3_SENS, nearest power pin U3.5",
+     "kind": "bulk",
+     "pin": "U3.5",
+     "net": "3V3_SENS",
+     "fc_check_mm": 2.084
+    }
+   ],
+   "pairs": [
+    {
+     "cap": "C1",
+     "pin": "U6.3",
+     "net": "/VIN_BUCK",
+     "gap_mm": 1.7,
+     "fc_check_mm": 2.51,
+     "value_f": 2.2e-05,
+     "opposite_side": false
+    },
+    {
+     "cap": "C10",
+     "pin": "U5.8",
+     "net": "+3V3",
+     "gap_mm": 0.698,
+     "fc_check_mm": 0.786,
+     "value_f": 2.2e-06,
+     "opposite_side": true
+    },
+    {
+     "cap": "C11",
+     "pin": "U8.3",
+     "net": "/5V_FILT",
+     "gap_mm": 0.99,
+     "fc_check_mm": 1.383,
+     "value_f": 1e-06,
+     "opposite_side": false
+    },
+    {
+     "cap": "C12",
+     "pin": "U8.5",
+     "net": "3V3_SENS",
+     "gap_mm": 1.675,
+     "fc_check_mm": 2.034,
+     "value_f": 2.2e-06,
+     "opposite_side": false
+    },
+    {
+     "cap": "C13",
+     "pin": "U1.19",
+     "net": "+3V3",
+     "gap_mm": 0.32,
+     "fc_check_mm": 0.994,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": true
+    },
+    {
+     "cap": "C14",
+     "pin": "U1.32",
+     "net": "+3V3",
+     "gap_mm": 1.19,
+     "fc_check_mm": 1.845,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": true
+    },
+    {
+     "cap": "C15",
+     "pin": "U1.48",
+     "net": "+3V3",
+     "gap_mm": 0.0,
+     "fc_check_mm": 0.657,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": true
+    },
+    {
+     "cap": "C16",
+     "pin": "U1.64",
+     "net": "+3V3",
+     "gap_mm": 0.09,
+     "fc_check_mm": 0.764,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": true
+    },
+    {
+     "cap": "C17",
+     "pin": "U1.1",
+     "net": "+3V3",
+     "gap_mm": 0.676,
+     "fc_check_mm": 1.333,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": true
+    },
+    {
+     "cap": "C18",
+     "pin": "U1.19",
+     "net": "+3V3",
+     "gap_mm": 3.622,
+     "fc_check_mm": 4.273,
+     "value_f": 4.7e-06,
+     "opposite_side": true
+    },
+    {
+     "cap": "C19",
+     "pin": "U1.13",
+     "net": "VDDA",
+     "gap_mm": 2.176,
+     "fc_check_mm": 2.857,
+     "value_f": 1e-06,
+     "opposite_side": true
+    },
+    {
+     "cap": "C2",
+     "pin": "U6.3",
+     "net": "/VIN_BUCK",
+     "gap_mm": 0.64,
+     "fc_check_mm": 0.832,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": false
+    },
+    {
+     "cap": "C20",
+     "pin": "U1.13",
+     "net": "VDDA",
+     "gap_mm": 1.148,
+     "fc_check_mm": 1.812,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": true
+    },
+    {
+     "cap": "C21",
+     "pin": "U1.31",
+     "net": "Net-(U1-VCAP_1)",
+     "gap_mm": 1.055,
+     "fc_check_mm": 1.736,
+     "value_f": 2.2e-06,
+     "opposite_side": true
+    },
+    {
+     "cap": "C22",
+     "pin": "U1.47",
+     "net": "Net-(U1-VCAP_2)",
+     "gap_mm": 0.616,
+     "fc_check_mm": 1.297,
+     "value_f": 2.2e-06,
+     "opposite_side": true
+    },
+    {
+     "cap": "C23",
+     "pin": "U1.7",
+     "net": "/NRST",
+     "gap_mm": 1.437,
+     "fc_check_mm": 2.095,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": true
+    },
+    {
+     "cap": "C24",
+     "pin": "Y1.1",
+     "net": "/HSE_IN",
+     "gap_mm": 0.84,
+     "fc_check_mm": 0.995,
+     "value_f": 1.2e-11,
+     "opposite_side": false
+    },
+    {
+     "cap": "C25",
+     "pin": "Y1.3",
+     "net": "Net-(C25-Pad1)",
+     "gap_mm": 0.682,
+     "fc_check_mm": 0.974,
+     "value_f": 1.2e-11,
+     "opposite_side": false
+    },
+    {
+     "cap": "C26",
+     "pin": "U2.5",
+     "net": "3V3_SENS",
+     "gap_mm": 0.813,
+     "fc_check_mm": 1.096,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": false
+    },
+    {
+     "cap": "C27",
+     "pin": "U2.5",
+     "net": "3V3_SENS",
+     "gap_mm": 0.798,
+     "fc_check_mm": 1.083,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": false
+    },
+    {
+     "cap": "C28",
+     "pin": "U2.5",
+     "net": "3V3_SENS",
+     "gap_mm": 1.601,
+     "fc_check_mm": 1.885,
+     "value_f": 2.2e-06,
+     "opposite_side": false
+    },
+    {
+     "cap": "C29",
+     "pin": "U3.5",
+     "net": "3V3_SENS",
+     "gap_mm": 0.49,
+     "fc_check_mm": 0.762,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": false
+    },
+    {
+     "cap": "C30",
+     "pin": "U3.8",
+     "net": "3V3_SENS",
+     "gap_mm": 0.955,
+     "fc_check_mm": 0.958,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": false
+    },
+    {
+     "cap": "C31",
+     "pin": "U3.5",
+     "net": "3V3_SENS",
+     "gap_mm": 1.776,
+     "fc_check_mm": 2.084,
+     "value_f": 2.2e-06,
+     "opposite_side": false
+    },
+    {
+     "cap": "C32",
+     "pin": "U4.8",
+     "net": "3V3_SENS",
+     "gap_mm": 2.536,
+     "fc_check_mm": 2.715,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": false
+    },
+    {
+     "cap": "C33",
+     "pin": "U4.6",
+     "net": "3V3_SENS",
+     "gap_mm": 2.44,
+     "fc_check_mm": 2.563,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": false
+    },
+    {
+     "cap": "C34",
+     "pin": "U5.8",
+     "net": "+3V3",
+     "gap_mm": 1.057,
+     "fc_check_mm": 1.195,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": true
+    },
+    {
+     "cap": "C4",
+     "pin": "L1.2",
+     "net": "+5V",
+     "gap_mm": 2.955,
+     "fc_check_mm": 4.39,
+     "value_f": 2.2e-05,
+     "opposite_side": false
+    },
+    {
+     "cap": "C5",
+     "pin": "L1.2",
+     "net": "+5V",
+     "gap_mm": 0.985,
+     "fc_check_mm": 2.42,
+     "value_f": 2.2e-05,
+     "opposite_side": false
+    },
+    {
+     "cap": "C6",
+     "pin": "U1.8",
+     "net": "/VBAT_SENSE",
+     "gap_mm": 1.47,
+     "fc_check_mm": 2.095,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": true
+    },
+    {
+     "cap": "C7",
+     "pin": "U1.11",
+     "net": "/SERVO_SENSE",
+     "gap_mm": 1.441,
+     "fc_check_mm": 2.083,
+     "value_f": 1.0000000000000001e-07,
+     "opposite_side": true
+    },
+    {
+     "cap": "C9",
+     "pin": "U7.4",
+     "net": "+5V",
+     "gap_mm": 1.555,
+     "fc_check_mm": 1.592,
+     "value_f": 1e-06,
+     "opposite_side": false
+    }
+   ],
+   "pin_types_from": "the board file, else the decoupling list"
+  },
+  {
+   "id": "E5",
+   "name": "crystal",
+   "critical": true,
+   "applicable": true,
+   "items": [
+    {
+     "item": "/HSE_IN",
+     "value": 4.48,
+     "limit": 5.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "leg of Y1",
+     "kind": "leg",
+     "crystal": "Y1",
+     "net_track_mm": 6.36
+    },
+    {
+     "item": "Net-(C25-Pad1)",
+     "value": 2.91,
+     "limit": 5.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "leg of Y1, path not traced: track length of the net",
+     "kind": "leg",
+     "crystal": "Y1",
+     "net_track_mm": 2.91
+    },
+    {
+     "item": "Y1 foreign track",
+     "value": 0,
+     "limit": 0.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "layers F.Cu",
+     "kind": "under",
+     "crystal": "Y1"
+    },
+    {
+     "item": "Y1 foreign vias",
+     "value": 0,
+     "limit": 0,
+     "unit": "vias",
+     "pass": true,
+     "note": "",
+     "kind": "under",
+     "crystal": "Y1"
+    },
+    {
+     "item": "C24 - Y1",
+     "value": 0.84,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "load capacitor",
+     "kind": "load_cap",
+     "crystal": "Y1"
+    },
+    {
+     "item": "C25 - Y1",
+     "value": 0.682,
+     "limit": 1.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "load capacitor",
+     "kind": "load_cap",
+     "crystal": "Y1"
+    }
+   ]
+  },
+  {
+   "id": "E6",
+   "name": "sensitive parts away from noisy copper",
+   "critical": false,
+   "applicable": true,
+   "items": [
+    {
+     "item": "U2 - switch node Net-(U6-SW)",
+     "value": 11.19,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "sensitive": "U2",
+     "noisy": "switch node Net-(U6-SW)"
+    },
+    {
+     "item": "U2 - inductor L1",
+     "value": 11.19,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "sensitive": "U2",
+     "noisy": "inductor L1"
+    },
+    {
+     "item": "U2 - USB copper",
+     "value": 8.21,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "sensitive": "U2",
+     "noisy": "USB copper"
+    },
+    {
+     "item": "U3 - switch node Net-(U6-SW)",
+     "value": 10.03,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "sensitive": "U3",
+     "noisy": "switch node Net-(U6-SW)"
+    },
+    {
+     "item": "U3 - inductor L1",
+     "value": 11.06,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "sensitive": "U3",
+     "noisy": "inductor L1"
+    },
+    {
+     "item": "U3 - USB copper",
+     "value": 0.3,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "",
+     "sensitive": "U3",
+     "noisy": "USB copper"
+    }
+   ],
+   "sensitive_parts": [
+    "U2",
+    "U3",
+    "U4",
+    "Y1"
+   ],
+   "noisy_items": [
+    "switch node Net-(U6-SW)",
+    "inductor L1",
+    "USB copper"
+   ]
+  },
+  {
+   "id": "E7",
+   "name": "converter switch node and hot loop",
+   "critical": false,
+   "applicable": true,
+   "items": [
+    {
+     "item": "U6 switch node",
+     "value": 2.43,
+     "limit": 3.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "U6 to L1 on Net-(U6-SW)",
+     "kind": "switch_node"
+    },
+    {
+     "item": "U6 hot loop",
+     "value": 2.022,
+     "limit": 2.022,
+     "unit": "mm2",
+     "pass": true,
+     "note": "C2 - U6.3 - U6.4; this is the reference",
+     "kind": "hot_loop",
+     "capacitor": "C2",
+     "capacitor_gap_mm": 0.64
+    }
+   ]
+  },
+  {
+   "id": "E8",
+   "name": "commutation loop",
+   "critical": true,
+   "applicable": false,
+   "items": [],
+   "definition": "nearest capacitor: smallest sum of the centre distances capacitor+ to high-side drain and low-side source to capacitor-; path: copper of the three nets from pad to pad, zone fills and via barrels included, the way through the parts not counted"
+  },
+  {
+   "id": "E9",
+   "name": "Kelvin sense",
+   "critical": true,
+   "applicable": false,
+   "items": [],
+   "definition": "sense track: tracks from the shunt's pad to the part that picks the voltage up and on to the amplifier pin; gap of the pair copper to copper, projected; distance to power copper on the track's own layers"
+  },
+  {
+   "id": "E10",
+   "name": "track width for the current",
+   "critical": true,
+   "applicable": true,
+   "items": [
+    {
+     "item": "+3V3",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 0.5,
+     "note": "track on B.Cu at (108.3, 96.9): 0.150 mm for 0 A (bridge), needs 0.150 mm",
+     "worst": {
+      "ratio": 1.0,
+      "layer": "B.Cu",
+      "width_mm": 0.15,
+      "required_mm": 0.15,
+      "amps": 0.0,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       108.3,
+       96.9
+      ],
+      "uuid": "08dce43e-4790-486e-8bc0-f81bbe4ba3a6"
+     },
+     "track_pieces": 90,
+     "bridges": 81,
+     "zone_necks": 15,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "+5V",
+     "value": 1.033,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 2.0,
+     "note": "track on B.Cu at (115.52, 100.54): 0.585 mm for 2 A (bridge), needs 0.566 mm",
+     "worst": {
+      "ratio": 1.0329,
+      "layer": "B.Cu",
+      "width_mm": 0.585,
+      "required_mm": 0.5664,
+      "amps": 2.0,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       115.52,
+       100.54
+      ],
+      "uuid": "3a86bd00-b1be-4d41-9b7b-16058acbaa63"
+     },
+     "track_pieces": 33,
+     "bridges": 23,
+     "zone_necks": 8,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 1
+    },
+    {
+     "item": "/5V_FILT",
+     "value": 1.4,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 0.005,
+     "note": "track on B.Cu at (95.32, 102.65): 0.210 mm for 0 A (bridge), needs 0.150 mm",
+     "worst": {
+      "ratio": 1.4,
+      "layer": "B.Cu",
+      "width_mm": 0.21,
+      "required_mm": 0.15,
+      "amps": 0.0,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       95.32,
+       102.65
+      ],
+      "uuid": "0e5be8e6-5c34-47d3-bda2-9efde2459c64"
+     },
+     "track_pieces": 10,
+     "bridges": 10,
+     "zone_necks": 0,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "/VIN_BUCK",
+     "value": 2.098,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 1.2,
+     "note": "track on F.Cu at (96.35, 108.2): 0.440 mm for 1.2 A (bridge), needs 0.210 mm",
+     "worst": {
+      "ratio": 2.0975,
+      "layer": "F.Cu",
+      "width_mm": 0.44,
+      "required_mm": 0.2098,
+      "amps": 1.2,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       96.35,
+       108.2
+      ],
+      "uuid": "a632d518-6f80-4f47-9859-289981a08bdf"
+     },
+     "track_pieces": 7,
+     "bridges": 7,
+     "zone_necks": 0,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "3V3_SENS",
+     "value": 99.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 0.005,
+     "note": "track on B.Cu at (99.2, 100.72): 0.260 mm for 0.005 A (bridge), needs 0.000 mm",
+     "worst": {
+      "ratio": 16860.8832,
+      "layer": "B.Cu",
+      "width_mm": 0.26,
+      "required_mm": 0.0,
+      "amps": 0.005,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       99.2,
+       100.72
+      ],
+      "uuid": "16cbe1d6-f96b-40e4-9da0-720a23a5423b"
+     },
+     "track_pieces": 60,
+     "bridges": 52,
+     "zone_necks": 9,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "5V_SERVO",
+     "value": 1.137,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 2.5,
+     "note": "track on F.Cu at (89.01, 97.26): 0.850 mm for 2.5 A (bridge), needs 0.748 mm",
+     "worst": {
+      "ratio": 1.1367,
+      "layer": "F.Cu",
+      "width_mm": 0.85,
+      "required_mm": 0.7477,
+      "amps": 2.5,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       89.01,
+       97.26
+      ],
+      "uuid": "08813434-bf58-421e-8507-ae8d8eb53ad9"
+     },
+     "track_pieces": 23,
+     "bridges": 20,
+     "zone_necks": 0,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "GND",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 2.5,
+     "note": "track on B.Cu at (101.15, 95.85): 0.150 mm for 0 A (bridge), needs 0.150 mm",
+     "worst": {
+      "ratio": 1.0,
+      "layer": "B.Cu",
+      "width_mm": 0.15,
+      "required_mm": 0.15,
+      "amps": 0.0,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       101.15,
+       95.85
+      ],
+      "uuid": "629f8088-a23a-42e7-826f-fee8c8573ee6"
+     },
+     "track_pieces": 187,
+     "bridges": 1,
+     "zone_necks": 4,
+     "track_pieces_in_fill": 178,
+     "necks_at_pads": 0,
+     "manual_spokes": 89
+    },
+    {
+     "item": "Net-(D3-A)",
+     "value": 6.329,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 0.5,
+     "note": "track on B.Cu at (107.41, 111.4): 0.320 mm for 0.5 A (bridge), needs 0.051 mm",
+     "worst": {
+      "ratio": 6.3286,
+      "layer": "B.Cu",
+      "width_mm": 0.32,
+      "required_mm": 0.0506,
+      "amps": 0.5,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       107.41,
+       111.4
+      ],
+      "uuid": "0cf49a70-2b0a-498f-a87c-f47135bb2f31"
+     },
+     "track_pieces": 4,
+     "bridges": 4,
+     "zone_necks": 0,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "Net-(FB1-Pad1)",
+     "value": 11.591,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 0.3,
+     "note": "track on B.Cu at (91.48, 102.96): 0.240 mm for 0.3 A (bridge), needs 0.021 mm",
+     "worst": {
+      "ratio": 11.5913,
+      "layer": "B.Cu",
+      "width_mm": 0.24,
+      "required_mm": 0.0207,
+      "amps": 0.3,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       91.48,
+       102.96
+      ],
+      "uuid": "0a4842e6-a3fe-4888-bd2b-d42119dcb196"
+     },
+     "track_pieces": 5,
+     "bridges": 5,
+     "zone_necks": 0,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "Net-(U1-VCAP_1)",
+     "value": 99.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 0.5,
+     "note": "track on F.Cu at (98.76, 95.8): 0.150 mm for 0.05 A (bridge), needs 0.001 mm",
+     "worst": {
+      "ratio": 181.3802,
+      "layer": "F.Cu",
+      "width_mm": 0.15,
+      "required_mm": 0.0008,
+      "amps": 0.05,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       98.76,
+       95.8
+      ],
+      "uuid": "a76cdc53-97fa-4bb8-9129-06915eae0052"
+     },
+     "track_pieces": 7,
+     "bridges": 7,
+     "zone_necks": 0,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "Net-(U1-VCAP_2)",
+     "value": 99.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 0.5,
+     "note": "track on B.Cu at (106.8, 96.65): 0.200 mm for 0.05 A (bridge), needs 0.001 mm",
+     "worst": {
+      "ratio": 223.6568,
+      "layer": "B.Cu",
+      "width_mm": 0.2,
+      "required_mm": 0.0009,
+      "amps": 0.05,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       106.8,
+       96.65
+      ],
+      "uuid": "06002cec-7f7e-44cb-a4d2-38edb7225fb7"
+     },
+     "track_pieces": 4,
+     "bridges": 4,
+     "zone_necks": 0,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "Net-(U6-SW)",
+     "value": 1.731,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 2.0,
+     "note": "track on F.Cu at (93.47, 110.4): 0.880 mm for 2 A (bridge), needs 0.508 mm",
+     "worst": {
+      "ratio": 1.7315,
+      "layer": "F.Cu",
+      "width_mm": 0.88,
+      "required_mm": 0.5082,
+      "amps": 2.0,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       93.47,
+       110.4
+      ],
+      "uuid": "8617361b-32b1-4a7c-9514-3b1d298427f3"
+     },
+     "track_pieces": 4,
+     "bridges": 4,
+     "zone_necks": 0,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "VBAT",
+     "value": 2.767,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 1.5,
+     "note": "track on B.Cu at (90.59, 113.71): 0.950 mm for 1.5 A (bridge), needs 0.343 mm",
+     "worst": {
+      "ratio": 2.7669,
+      "layer": "B.Cu",
+      "width_mm": 0.95,
+      "required_mm": 0.3433,
+      "amps": 1.5,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       90.59,
+       113.71
+      ],
+      "uuid": "2cfcf2cf-ff12-4b5c-acb1-d5e8b3f2ed9b"
+     },
+     "track_pieces": 17,
+     "bridges": 12,
+     "zone_necks": 0,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    },
+    {
+     "item": "VBUS",
+     "value": 7.245,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "amps": 0.3,
+     "note": "track on B.Cu at (103.8, 109.9): 0.150 mm for 0.3 A (bridge), needs 0.021 mm",
+     "worst": {
+      "ratio": 7.2446,
+      "layer": "B.Cu",
+      "width_mm": 0.15,
+      "required_mm": 0.0207,
+      "amps": 0.3,
+      "why": "bridge",
+      "kind": "track",
+      "where": [
+       103.8,
+       109.9
+      ],
+      "uuid": "49d40797-23cf-4c0a-9ba8-d34900a83171"
+     },
+     "track_pieces": 38,
+     "bridges": 29,
+     "zone_necks": 0,
+     "track_pieces_in_fill": 0,
+     "necks_at_pads": 0
+    }
+   ],
+   "neck_current": "sides",
+   "definition": "current of a track piece: the net's current, or for a bridge the smaller sum of the pad currents on its two sides (N-011; a joint is counted once, N-011b); width from bench/reference_calc.py with the plane of N-010; zone fills by their necks"
+  },
+  {
+   "id": "E11",
+   "name": "vias for the current",
+   "critical": false,
+   "applicable": true,
+   "items": [
+    {
+     "item": "+3V3 @ (98.0, 84.0)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.5,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.5 A (the only way): 1 needed",
+     "at": [
+      98.05,
+      84.0
+     ]
+    },
+    {
+     "item": "+3V3 @ (99.5, 96.7)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.05,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.05 A (the only way): 1 needed",
+     "at": [
+      99.5,
+      96.7
+     ]
+    },
+    {
+     "item": "+3V3 @ (99.7, 90.7)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.05,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.05 A (the only way): 1 needed",
+     "at": [
+      99.7,
+      90.65
+     ]
+    },
+    {
+     "item": "+3V3 @ (102.0, 92.5)",
+     "value": 2.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 2,
+     "needed": 1,
+     "amps": 0.5,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 0.5 A (the only way): 1 needed",
+     "at": [
+      102.025,
+      92.475
+     ]
+    },
+    {
+     "item": "+3V3 @ (106.9, 91.8)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.003,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.003 A (the only way): 1 needed",
+     "at": [
+      106.9,
+      91.85
+     ]
+    },
+    {
+     "item": "+3V3 @ (107.8, 95.1)",
+     "value": 2.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 2,
+     "needed": 1,
+     "amps": 0.0503,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 0.05033 A (the only way): 1 needed",
+     "at": [
+      107.825,
+      95.125
+     ]
+    },
+    {
+     "item": "+3V3 @ (108.4, 88.2)",
+     "value": 2.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 2,
+     "needed": 1,
+     "amps": 0.1,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 0.1 A (the only way): 1 needed",
+     "at": [
+      108.425,
+      88.175
+     ]
+    },
+    {
+     "item": "+3V3 @ (108.7, 104.8)",
+     "value": 2.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 2,
+     "needed": 1,
+     "amps": 0.0003,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 0.00033 A (the only way): 1 needed",
+     "at": [
+      108.65,
+      104.775
+     ]
+    },
+    {
+     "item": "+3V3 @ (108.8, 86.1)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.0033,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.0033 A (the only way): 1 needed",
+     "at": [
+      108.8,
+      86.1
+     ]
+    },
+    {
+     "item": "+3V3 @ (111.4, 98.9)",
+     "value": 3.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 3,
+     "needed": 1,
+     "amps": 0.5,
+     "drill_mm": 0.3,
+     "note": "3 via(s) of 0.3 mm drill for 0.5 A (the only way): 1 needed",
+     "at": [
+      111.437,
+      98.927
+     ]
+    },
+    {
+     "item": "+3V3 @ (112.2, 88.9)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+3V3",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.0033,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.0033 A (the only way): 1 needed",
+     "at": [
+      112.15,
+      88.9
+     ]
+    },
+    {
+     "item": "+5V @ (85.5, 101.8)",
+     "value": 0.5,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": false,
+     "net": "+5V",
+     "vias": 1,
+     "needed": 2,
+     "amps": 2.0,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 2 A (the only way): 2 needed",
+     "at": [
+      85.55,
+      101.79
+     ]
+    },
+    {
+     "item": "+5V @ (89.2, 105.9)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+5V",
+     "vias": 2,
+     "needed": 2,
+     "amps": 2.0,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 2 A (all vias between one piece of copper and the rest; the piece holds C4.1, C5.1, L1.2): 2 needed",
+     "at": [
+      89.25,
+      105.95
+     ]
+    },
+    {
+     "item": "+5V @ (92.2, 104.3)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+5V",
+     "vias": 1,
+     "needed": 1,
+     "amps": 1.06,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 1.06 A (the only way): 1 needed",
+     "at": [
+      92.25,
+      104.35
+     ]
+    },
+    {
+     "item": "+5V @ (106.0, 113.7)",
+     "value": 0.5,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": false,
+     "net": "+5V",
+     "vias": 1,
+     "needed": 2,
+     "amps": 2.0,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 2 A (the only way): 2 needed",
+     "at": [
+      106.02,
+      113.7
+     ]
+    },
+    {
+     "item": "+5V @ (114.7, 106.4)",
+     "value": 0.5,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": false,
+     "net": "+5V",
+     "vias": 1,
+     "needed": 2,
+     "amps": 2.0,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 2 A (the only way): 2 needed",
+     "at": [
+      114.72,
+      106.4
+     ]
+    },
+    {
+     "item": "+5V @ (115.6, 99.9)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+5V",
+     "vias": 2,
+     "needed": 2,
+     "amps": 2.0,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 2 A (the only way): 2 needed",
+     "at": [
+      115.56,
+      99.94
+     ]
+    },
+    {
+     "item": "+5V @ (116.1, 103.5)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+5V",
+     "vias": 2,
+     "needed": 2,
+     "amps": 2.0,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 2 A (the only way): 2 needed",
+     "at": [
+      116.07,
+      103.5
+     ]
+    },
+    {
+     "item": "+5V @ (116.1, 96.5)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "+5V",
+     "vias": 2,
+     "needed": 2,
+     "amps": 2.0,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 2 A (the only way): 2 needed",
+     "at": [
+      116.09,
+      96.5
+     ]
+    },
+    {
+     "item": "3V3_SENS @ (89.4, 94.3)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "3V3_SENS",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.001,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.001 A (the only way): 1 needed",
+     "at": [
+      89.4,
+      94.3
+     ]
+    },
+    {
+     "item": "3V3_SENS @ (92.0, 95.0)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "3V3_SENS",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.001,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.001 A (the only way): 1 needed",
+     "at": [
+      92.0,
+      94.95
+     ]
+    },
+    {
+     "item": "3V3_SENS @ (93.7, 98.8)",
+     "value": 2.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "3V3_SENS",
+     "vias": 2,
+     "needed": 1,
+     "amps": 0.005,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 0.005 A (the only way): 1 needed",
+     "at": [
+      93.65,
+      98.825
+     ]
+    },
+    {
+     "item": "3V3_SENS @ (96.5, 99.5)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "3V3_SENS",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.001,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.001 A (the only way): 1 needed",
+     "at": [
+      96.55,
+      99.45
+     ]
+    },
+    {
+     "item": "3V3_SENS @ (99.7, 100.9)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "3V3_SENS",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.005,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.005 A (the only way): 1 needed",
+     "at": [
+      99.69,
+      100.92
+     ]
+    },
+    {
+     "item": "3V3_SENS @ (101.3, 104.7)",
+     "value": 2.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "3V3_SENS",
+     "vias": 2,
+     "needed": 1,
+     "amps": 0.005,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 0.005 A (the only way): 1 needed",
+     "at": [
+      101.325,
+      104.65
+     ]
+    },
+    {
+     "item": "3V3_SENS @ (104.0, 103.1)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "3V3_SENS",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.001,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.001 A (the only way): 1 needed",
+     "at": [
+      103.95,
+      103.1
+     ]
+    },
+    {
+     "item": "5V_SERVO @ (89.2, 92.5)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "5V_SERVO",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.0005,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.0005 A (the only way): 1 needed",
+     "at": [
+      89.15,
+      92.5
+     ]
+    },
+    {
+     "item": "GND @ (91.5, 101.1)",
+     "value": 1.5,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 3,
+     "needed": 2,
+     "amps": 2.5,
+     "drill_mm": 0.3,
+     "note": "3 via(s) of 0.3 mm drill for 2.5 A (the only way): 2 needed",
+     "at": [
+      91.487,
+      101.133
+     ]
+    },
+    {
+     "item": "GND @ (94.8, 90.0)",
+     "value": 7.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 7,
+     "needed": 1,
+     "amps": 0.051,
+     "drill_mm": 0.3,
+     "note": "7 via(s) of 0.3 mm drill for 0.051 A (all vias between one piece of copper and the rest; the piece holds U1.12, U4.1, U4.7): 1 needed",
+     "at": [
+      94.836,
+      90.007
+     ]
+    },
+    {
+     "item": "GND @ (95.1, 90.2)",
+     "value": 9.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 9,
+     "needed": 1,
+     "amps": 0.0515,
+     "drill_mm": 0.3,
+     "note": "9 via(s) of 0.3 mm drill for 0.0515 A (all vias between one piece of copper and the rest; the piece holds C1.2, C12.2, C18.2 and 34 more): 1 needed",
+     "at": [
+      95.072,
+      90.163
+     ]
+    },
+    {
+     "item": "GND @ (95.3, 90.9)",
+     "value": 2.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 2,
+     "needed": 1,
+     "amps": 0.0005,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 0.0005 A (all vias between one piece of copper and the rest; the piece holds R4.2): 1 needed",
+     "at": [
+      95.3,
+      90.9
+     ]
+    },
+    {
+     "item": "GND @ (95.9, 90.7)",
+     "value": 2.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 2,
+     "needed": 1,
+     "amps": 0.05,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 0.05 A (all vias between one piece of copper and the rest; the piece holds U1.18): 1 needed",
+     "at": [
+      95.9,
+      90.71
+     ]
+    },
+    {
+     "item": "GND @ (101.3, 93.8)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 2,
+     "needed": 2,
+     "amps": 2.5,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 2.5 A (the only way): 2 needed",
+     "at": [
+      101.35,
+      93.85
+     ]
+    },
+    {
+     "item": "GND @ (103.1, 94.2)",
+     "value": 2.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 4,
+     "needed": 2,
+     "amps": 2.5,
+     "drill_mm": 0.3,
+     "note": "4 via(s) of 0.3 mm drill for 2.5 A (all vias between one piece of copper and the rest; the piece holds C1.2, C12.2, C18.2 and 34 more): 2 needed",
+     "at": [
+      103.112,
+      94.213
+     ]
+    },
+    {
+     "item": "GND @ (104.1, 106.0)",
+     "value": 3.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 6,
+     "needed": 2,
+     "amps": 2.5,
+     "drill_mm": 0.3,
+     "note": "6 via(s) of 0.3 mm drill for 2.5 A (the only way): 2 needed",
+     "at": [
+      104.113,
+      106.004
+     ]
+    },
+    {
+     "item": "GND @ (106.5, 89.1)",
+     "value": 4.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 4,
+     "needed": 1,
+     "amps": 0.05,
+     "drill_mm": 0.3,
+     "note": "4 via(s) of 0.3 mm drill for 0.05 A (all vias between one piece of copper and the rest; the piece holds U1.63): 1 needed",
+     "at": [
+      106.545,
+      89.112
+     ]
+    },
+    {
+     "item": "GND @ (110.5, 90.6)",
+     "value": 8.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 8,
+     "needed": 1,
+     "amps": 0.05,
+     "drill_mm": 0.3,
+     "note": "8 via(s) of 0.3 mm drill for 0.05 A (all vias between one piece of copper and the rest; the piece holds C1.2, C12.2, C18.2 and 34 more): 1 needed",
+     "at": [
+      110.485,
+      90.556
+     ]
+    },
+    {
+     "item": "GND @ (112.0, 104.8)",
+     "value": 2.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 2,
+     "needed": 1,
+     "amps": 0.0005,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 0.0005 A (the only way): 1 needed",
+     "at": [
+      112.0,
+      104.75
+     ]
+    },
+    {
+     "item": "GND @ (113.3, 98.6)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "GND",
+     "vias": 2,
+     "needed": 2,
+     "amps": 2.5,
+     "drill_mm": 0.3,
+     "note": "2 via(s) of 0.3 mm drill for 2.5 A (the only way): 2 needed",
+     "at": [
+      113.275,
+      98.55
+     ]
+    },
+    {
+     "item": "GND @ (115.5, 105.2)",
+     "value": 0.5,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": false,
+     "net": "GND",
+     "vias": 1,
+     "needed": 2,
+     "amps": 2.5,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 2.5 A (the only way): 2 needed",
+     "at": [
+      115.45,
+      105.15
+     ]
+    },
+    {
+     "item": "Net-(U1-VCAP_1) @ (99.5, 96.0)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "Net-(U1-VCAP_1)",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.05,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.05 A (the only way): 1 needed",
+     "at": [
+      99.55,
+      96.0
+     ]
+    },
+    {
+     "item": "Net-(U1-VCAP_2) @ (107.2, 97.2)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "Net-(U1-VCAP_2)",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.05,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.05 A (the only way): 1 needed",
+     "at": [
+      107.2,
+      97.15
+     ]
+    },
+    {
+     "item": "VBAT @ (97.9, 110.6)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "VBAT",
+     "vias": 2,
+     "needed": 2,
+     "amps": 1.5,
+     "drill_mm": 0.35,
+     "note": "2 via(s) of 0.35 mm drill for 1.5 A (the only way): 2 needed",
+     "at": [
+      97.9,
+      110.585
+     ]
+    },
+    {
+     "item": "VBUS @ (103.0, 109.1)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "VBUS",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.3,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.3 A (the only way): 1 needed",
+     "at": [
+      103.05,
+      109.1
+     ]
+    },
+    {
+     "item": "VBUS @ (105.9, 107.0)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "VBUS",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.3,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.3 A (the only way): 1 needed",
+     "at": [
+      105.9,
+      106.975
+     ]
+    },
+    {
+     "item": "VBUS @ (106.0, 112.4)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "VBUS",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.3,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.3 A (the only way): 1 needed",
+     "at": [
+      105.95,
+      112.4
+     ]
+    },
+    {
+     "item": "VBUS @ (109.0, 109.2)",
+     "value": 1.0,
+     "limit": 1.0,
+     "unit": "ratio",
+     "pass": true,
+     "net": "VBUS",
+     "vias": 1,
+     "needed": 1,
+     "amps": 0.3,
+     "drill_mm": 0.3,
+     "note": "1 via(s) of 0.3 mm drill for 0.3 A (the only way): 1 needed",
+     "at": [
+      109.0,
+      109.25
+     ]
+    }
+   ],
+   "groups_without_current": 22,
+   "definition": "group: vias of the net within 2 mm of each other, chained, when they are the only way between two parts of the net: the current is what falls apart when the group is taken out (N-011). Vias that are one of several ways share the current (N-019c): a piece of copper (what hangs together without a via) is taken out, all vias that join it to one part of what is left are one group, at any distance, with the smaller pad-current sum of the two sides. A group that carries nothing is no item"
+  },
+  {
+   "id": "E12",
+   "name": "power rail in one piece",
+   "critical": true,
+   "applicable": true,
+   "items": [
+    {
+     "item": "+3V3 @ In2.Cu",
+     "value": 1,
+     "limit": 1,
+     "unit": "pieces",
+     "pass": true,
+     "note": "",
+     "area_mm2": 313.8878,
+     "not_in_fill": 0,
+     "pads": 0,
+     "vias": 17
+    },
+    {
+     "item": "+5V @ In2.Cu",
+     "value": 1,
+     "limit": 1,
+     "unit": "pieces",
+     "pass": true,
+     "note": "",
+     "area_mm2": 542.4548,
+     "not_in_fill": 0,
+     "pads": 0,
+     "vias": 13
+    },
+    {
+     "item": "3V3_SENS @ In2.Cu",
+     "value": 1,
+     "limit": 1,
+     "unit": "pieces",
+     "pass": true,
+     "note": "",
+     "area_mm2": 147.5153,
+     "not_in_fill": 0,
+     "pads": 0,
+     "vias": 10
+    }
+   ],
+   "regions": [
+    {
+     "key": "+3V3 @ In2.Cu",
+     "net": "+3V3",
+     "layer": "In2.Cu",
+     "pieces": 1,
+     "zone_count": 1,
+     "pieces_of_the_worst_zone": 1,
+     "area_mm2": 313.8878,
+     "piece_areas_mm2": [
+      313.888
+     ],
+     "pads": [],
+     "vias": [
+      "101.650,91.800",
+      "102.400,93.150",
+      "106.900,91.850",
+      "107.650,95.450",
+      "107.700,88.000",
+      "107.750,104.750",
+      "108.000,94.800",
+      "108.800,86.100",
+      "109.150,88.350",
+      "109.550,104.800",
+      "110.100,99.500",
+      "111.360,99.280",
+      "112.150,88.900",
+      "112.850,98.000",
+      "98.050,84.000",
+      "99.500,96.700",
+      "99.700,90.650"
+     ],
+     "pads_not_in_fill": [],
+     "vias_not_in_fill": [],
+     "zones": [
+      "L3 / logic & memory"
+     ],
+     "zone_uuids": [
+      "0f23c26b-5272-472a-ba03-9f70db2b73c4"
+     ]
+    },
+    {
+     "key": "+5V @ In2.Cu",
+     "net": "+5V",
+     "layer": "In2.Cu",
+     "pieces": 1,
+     "zone_count": 1,
+     "pieces_of_the_worst_zone": 1,
+     "area_mm2": 542.4548,
+     "piece_areas_mm2": [
+      542.455
+     ],
+     "pads": [],
+     "vias": [
+      "106.020,113.700",
+      "114.720,106.400",
+      "115.560,100.500",
+      "115.560,99.380",
+      "115.600,103.500",
+      "115.620,96.500",
+      "116.540,103.500",
+      "116.560,96.500",
+      "117.250,108.050",
+      "85.550,101.790",
+      "89.150,103.800",
+      "89.350,108.100",
+      "92.250,104.350"
+     ],
+     "pads_not_in_fill": [],
+     "vias_not_in_fill": [],
+     "zones": [
+      "L3 / 5 V distribution"
+     ],
+     "zone_uuids": [
+      "84d95ee5-a098-4df6-bbd6-07a006a68a3b"
+     ]
+    },
+    {
+     "key": "3V3_SENS @ In2.Cu",
+     "net": "3V3_SENS",
+     "layer": "In2.Cu",
+     "pieces": 1,
+     "zone_count": 1,
+     "pieces_of_the_worst_zone": 1,
+     "area_mm2": 147.5153,
+     "piece_areas_mm2": [
+      147.515
+     ],
+     "pads": [],
+     "vias": [
+      "101.250,105.550",
+      "101.400,103.750",
+      "103.950,103.100",
+      "89.400,94.300",
+      "91.650,89.150",
+      "92.000,94.950",
+      "93.600,98.000",
+      "93.700,99.650",
+      "96.550,99.450",
+      "99.690,100.920"
+     ],
+     "pads_not_in_fill": [],
+     "vias_not_in_fill": [],
+     "zones": [
+      "L3 / quiet sensors"
+     ],
+     "zone_uuids": [
+      "ca506100-591e-450d-8ee2-adc95c68cbca"
+     ]
+    }
+   ],
+   "power_layers": [
+    "In2.Cu"
+   ],
+   "power_layers_from": "the board itself: inner layers with supply zones of two or more nets, supply nets from the judge input classes.json (N-021a) - never from a layer plan"
+  },
+  {
+   "id": "E13",
+   "name": "ground pours on signal layers",
+   "critical": false,
+   "applicable": true,
+   "items": [
+    {
+     "item": "Guard copper / B.Cu @ B.Cu clearance",
+     "value": 0.25,
+     "limit": 0.2,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "kind": "clearance"
+    },
+    {
+     "item": "Guard copper / B.Cu @ B.Cu islands",
+     "value": 0,
+     "limit": 0,
+     "unit": "islands",
+     "pass": true,
+     "kind": "islands",
+     "note": "26 pieces, 0 without a ground via or pad"
+    },
+    {
+     "item": "Guard copper / B.Cu @ B.Cu stitching",
+     "value": 10.79,
+     "limit": 10.0,
+     "unit": "mm",
+     "pass": false,
+     "kind": "stitching",
+     "note": "farthest point of the fill at (101.0, 87.0)"
+    },
+    {
+     "item": "Guard copper / F.Cu @ F.Cu clearance",
+     "value": 0.25,
+     "limit": 0.2,
+     "unit": "mm",
+     "pass": true,
+     "note": "",
+     "kind": "clearance"
+    },
+    {
+     "item": "Guard copper / F.Cu @ F.Cu islands",
+     "value": 0,
+     "limit": 0,
+     "unit": "islands",
+     "pass": true,
+     "kind": "islands",
+     "note": "24 pieces, 0 without a ground via or pad"
+    },
+    {
+     "item": "Guard copper / F.Cu @ F.Cu stitching",
+     "value": 33.59,
+     "limit": 10.0,
+     "unit": "mm",
+     "pass": false,
+     "kind": "stitching",
+     "note": "farthest point of the fill at (87.0, 83.0)"
+    }
+   ],
+   "signal_layers": [
+    "F.Cu",
+    "In2.Cu",
+    "B.Cu"
+   ]
+  },
+  {
+   "id": "E14",
+   "name": "return via at a layer change",
+   "critical": false,
+   "applicable": false,
+   "items": [],
+   "by_class": {
+    "analog": {
+     "vias": 6,
+     "change_the_reference": 6,
+     "without_ground_via": 2
+    },
+    "high_speed": {
+     "vias": 4,
+     "change_the_reference": 0,
+     "without_ground_via": 0
+    },
+    "slow_digital": {
+     "vias": 58,
+     "change_the_reference": 54,
+     "without_ground_via": 44
+    }
+   },
+   "plane_layers": [
+    "In1.Cu"
+   ]
+  },
+  {
+   "id": "E15",
+   "name": "manufacturing",
+   "critical": false,
+   "applicable": true,
+   "items": [
+    {
+     "item": "longest run of narrow track",
+     "value": 21.958,
+     "limit": 2.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "/SWDIO on B.Cu, 0.15 mm wide; 542.51 mm of narrow track in 130 runs",
+     "narrow_mm": 542.512,
+     "runs": 130,
+     "by_net": {
+      "/GPS_TX": 41.023,
+      "/I2C1_SDA": 38.149,
+      "/GPS_RX": 35.274,
+      "/NRST": 32.672,
+      "/I2C1_SCL": 30.53,
+      "+3V3": 28.281,
+      "/SWDIO": 22.524,
+      "Net-(J1-Pin_1)": 20.328,
+      "GND": 19.934,
+      "/LED_STRIP": 19.365,
+      "/SWCLK": 17.785,
+      "/VBAT_SENSE": 14.766
+     }
+    },
+    {
+     "item": "smallest via",
+     "value": 0.5,
+     "limit": 0.4,
+     "unit": "mm",
+     "drill_mm": 0.3,
+     "limit_drill_mm": 0.2,
+     "pass": true,
+     "note": "0.5 / 0.3 mm",
+     "vias": 175
+    },
+    {
+     "item": "vias in SMD pads",
+     "value": 0,
+     "limit": 0,
+     "unit": "vias",
+     "pass": true,
+     "note": "this is the reference",
+     "centres_inside": 0,
+     "holes_inside": 0,
+     "where": []
+    },
+    {
+     "item": "tracks below the minimum width",
+     "value": 0,
+     "limit": 0,
+     "unit": "tracks",
+     "pass": true,
+     "note": ""
+    }
+   ],
+   "narrow_runs": [
+    {
+     "net": "/SWDIO",
+     "layer": "B.Cu",
+     "length_mm": 21.958,
+     "pieces": 13,
+     "width_mm": 0.15,
+     "at": [
+      101.4,
+      100.25
+     ]
+    },
+    {
+     "net": "/LED_STRIP",
+     "layer": "B.Cu",
+     "length_mm": 19.365,
+     "pieces": 5,
+     "width_mm": 0.15,
+     "at": [
+      100.7,
+      113.9
+     ]
+    },
+    {
+     "net": "/GPS_RX",
+     "layer": "F.Cu",
+     "length_mm": 18.124,
+     "pieces": 5,
+     "width_mm": 0.15,
+     "at": [
+      111.6,
+      107.85
+     ]
+    },
+    {
+     "net": "/GPS_TX",
+     "layer": "F.Cu",
+     "length_mm": 16.6,
+     "pieces": 1,
+     "width_mm": 0.18,
+     "at": [
+      83.05,
+      108.3
+     ]
+    },
+    {
+     "net": "/SWCLK",
+     "layer": "B.Cu",
+     "length_mm": 15.25,
+     "pieces": 9,
+     "width_mm": 0.15,
+     "at": [
+      108.05,
+      100.05
+     ]
+    },
+    {
+     "net": "/I2C1_SDA",
+     "layer": "F.Cu",
+     "length_mm": 14.482,
+     "pieces": 4,
+     "width_mm": 0.15,
+     "at": [
+      99.3,
+      88.0
+     ]
+    },
+    {
+     "net": "/I2C1_SDA",
+     "layer": "B.Cu",
+     "length_mm": 14.377,
+     "pieces": 5,
+     "width_mm": 0.15,
+     "at": [
+      117.2,
+      98.8
+     ]
+    },
+    {
+     "net": "/I2C1_SCL",
+     "layer": "F.Cu",
+     "length_mm": 14.318,
+     "pieces": 7,
+     "width_mm": 0.15,
+     "at": [
+      104.65,
+      93.25
+     ]
+    },
+    {
+     "net": "/USB_DP",
+     "layer": "F.Cu",
+     "length_mm": 14.137,
+     "pieces": 10,
+     "width_mm": 0.15,
+     "at": [
+      106.2,
+      99.07
+     ]
+    },
+    {
+     "net": "/NRST",
+     "layer": "B.Cu",
+     "length_mm": 13.968,
+     "pieces": 6,
+     "width_mm": 0.15,
+     "at": [
+      116.55,
+      104.35
+     ]
+    },
+    {
+     "net": "/GPS_TX",
+     "layer": "F.Cu",
+     "length_mm": 12.951,
+     "pieces": 5,
+     "width_mm": 0.15,
+     "at": [
+      96.25,
+      113.15
+     ]
+    },
+    {
+     "net": "/USB_DM",
+     "layer": "F.Cu",
+     "length_mm": 12.821,
+     "pieces": 9,
+     "width_mm": 0.15,
+     "at": [
+      104.83,
+      104.46
+     ]
+    },
+    {
+     "net": "/VBAT_SENSE",
+     "layer": "B.Cu",
+     "length_mm": 12.8,
+     "pieces": 7,
+     "width_mm": 0.15,
+     "at": [
+      94.65,
+      86.8
+     ]
+    },
+    {
+     "net": "/FLASH_MOSI",
+     "layer": "F.Cu",
+     "length_mm": 11.893,
+     "pieces": 8,
+     "width_mm": 0.16,
+     "at": [
+      112.19,
+      102.26
+     ]
+    },
+    {
+     "net": "Net-(J1-Pin_1)",
+     "layer": "B.Cu",
+     "length_mm": 10.396,
+     "pieces": 6,
+     "width_mm": 0.15,
+     "at": [
+      99.7,
+      91.4
+     ]
+    },
+    {
+     "net": "/NRST",
+     "layer": "B.Cu",
+     "length_mm": 9.97,
+     "pieces": 1,
+     "width_mm": 0.15,
+     "at": [
+      108.45,
+      90.2
+     ]
+    },
+    {
+     "net": "/FLASH_SCK",
+     "layer": "F.Cu",
+     "length_mm": 9.126,
+     "pieces": 6,
+     "width_mm": 0.16,
+     "at": [
+      110.81,
+      102.09
+     ]
+    },
+    {
+     "net": "/FLASH_MISO",
+     "layer": "F.Cu",
+     "length_mm": 9.027,
+     "pieces": 8,
+     "width_mm": 0.16,
+     "at": [
+      106.79,
+      100.83
+     ]
+    },
+    {
+     "net": "/GPS_RX",
+     "layer": "B.Cu",
+     "length_mm": 8.9,
+     "pieces": 4,
+     "width_mm": 0.15,
+     "at": [
+      89.3,
+      98.95
+     ]
+    },
+    {
+     "net": "/IMU1_CS",
+     "layer": "In2.Cu",
+     "length_mm": 8.595,
+     "pieces": 8,
+     "width_mm": 0.15,
+     "at": [
+      96.25,
+      94.6
+     ]
+    },
+    {
+     "net": "/BOOT0",
+     "layer": "B.Cu",
+     "length_mm": 8.496,
+     "pieces": 6,
+     "width_mm": 0.15,
+     "at": [
+      104.1,
+      82.55
+     ]
+    },
+    {
+     "net": "/SERVO_SENSE",
+     "layer": "B.Cu",
+     "length_mm": 8.381,
+     "pieces": 3,
+     "width_mm": 0.15,
+     "at": [
+      102.9,
+      88.55
+     ]
+    },
+    {
+     "net": "/VBUS_SENSE",
+     "layer": "B.Cu",
+     "length_mm": 8.294,
+     "pieces": 8,
+     "width_mm": 0.15,
+     "at": [
+      104.45,
+      100.8
+     ]
+    },
+    {
+     "net": "Net-(J2-Pin_1)",
+     "layer": "F.Cu",
+     "length_mm": 8.046,
+     "pieces": 6,
+     "width_mm": 0.15,
+     "at": [
+      89.4,
+      101.35
+     ]
+    },
+    {
+     "net": "/I2C1_SCL",
+     "layer": "B.Cu",
+     "length_mm": 8.043,
+     "pieces": 4,
+     "width_mm": 0.15,
+     "at": [
+      104.8,
+      92.05
+     ]
+    },
+    {
+     "net": "/IMU1_MISO",
+     "layer": "F.Cu",
+     "length_mm": 7.245,
+     "pieces": 7,
+     "width_mm": 0.15,
+     "at": [
+      98.28,
+      91.3
+     ]
+    },
+    {
+     "net": "/GPS_TX",
+     "layer": "B.Cu",
+     "length_mm": 7.23,
+     "pieces": 2,
+     "width_mm": 0.15,
+     "at": [
+      111.6,
+      112.1
+     ]
+    },
+    {
+     "net": "Net-(J1-Pin_1)",
+     "layer": "F.Cu",
+     "length_mm": 6.473,
+     "pieces": 3,
+     "width_mm": 0.15,
+     "at": [
+      92.15,
+      97.8
+     ]
+    },
+    {
+     "net": "/IMU2_CS",
+     "layer": "In2.Cu",
+     "length_mm": 6.423,
+     "pieces": 8,
+     "width_mm": 0.15,
+     "at": [
+      104.12,
+      100.17
+     ]
+    },
+    {
+     "net": "/HSE_IN",
+     "layer": "F.Cu",
+     "length_mm": 6.359,
+     "pieces": 5,
+     "width_mm": 0.18,
+     "at": [
+      105.7,
+      86.88
+     ]
+    },
+    {
+     "net": "+3V3",
+     "layer": "B.Cu",
+     "length_mm": 5.852,
+     "pieces": 2,
+     "width_mm": 0.15,
+     "at": [
+      108.7,
+      110.3
+     ]
+    },
+    {
+     "net": "/IMU1_MOSI",
+     "layer": "F.Cu",
+     "length_mm": 5.648,
+     "pieces": 11,
+     "width_mm": 0.15,
+     "at": [
+      95.3,
+      94.05
+     ]
+    },
+    {
+     "net": "+3V3",
+     "layer": "B.Cu",
+     "length_mm": 5.42,
+     "pieces": 5,
+     "width_mm": 0.15,
+     "at": [
+      108.8,
+      114.4
+     ]
+    },
+    {
+     "net": "/ESC_SIG",
+     "layer": "B.Cu",
+     "length_mm": 5.287,
+     "pieces": 8,
+     "width_mm": 0.15,
+     "at": [
+      98.4,
+      99.25
+     ]
+    },
+    {
+     "net": "/I2C1_SDA",
+     "layer": "F.Cu",
+     "length_mm": 4.494,
+     "pieces": 3,
+     "width_mm": 0.15,
+     "at": [
+      107.45,
+      92.05
+     ]
+    },
+    {
+     "net": "/UART3_RX",
+     "layer": "B.Cu",
+     "length_mm": 4.483,
+     "pieces": 4,
+     "width_mm": 0.15,
+     "at": [
+      96.8,
+      98.9
+     ]
+    },
+    {
+     "net": "/I2C1_SDA",
+     "layer": "F.Cu",
+     "length_mm": 4.463,
+     "pieces": 3,
+     "width_mm": 0.15,
+     "at": [
+      115.3,
+      106.5
+     ]
+    },
+    {
+     "net": "+3V3",
+     "layer": "B.Cu",
+     "length_mm": 4.416,
+     "pieces": 3,
+     "width_mm": 0.15,
+     "at": [
+      107.5,
+      99.8
+     ]
+    },
+    {
+     "net": "/IMU2_INT",
+     "layer": "F.Cu",
+     "length_mm": 4.001,
+     "pieces": 3,
+     "width_mm": 0.15,
+     "at": [
+      99.2,
+      99.85
+     ]
+    },
+    {
+     "net": "/I2C1_SCL",
+     "layer": "B.Cu",
+     "length_mm": 3.818,
+     "pieces": 4,
+     "width_mm": 0.15,
+     "at": [
+      106.8,
+      90.75
+     ]
+    }
+   ],
+   "narrow_by_width": {
+    "0.15": {
+     "mm": 345.431,
+     "pieces": 285,
+     "longest_piece_mm": 9.97
+    },
+    "0.16": {
+     "mm": 30.048,
+     "pieces": 22,
+     "longest_piece_mm": 3.7
+    },
+    "0.18": {
+     "mm": 167.042,
+     "pieces": 97,
+     "longest_piece_mm": 16.6
+    }
+   }
+  },
+  {
+   "id": "E16",
+   "name": "route quality",
+   "critical": false,
+   "applicable": true,
+   "items": [
+    {
+     "item": "/ADC_SPARE vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of analog",
+     "kind": "vias",
+     "net": "/ADC_SPARE"
+    },
+    {
+     "item": "/ADC_SPARE detour",
+     "value": 1.021,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "7.84 mm routed, tree 7.68 mm",
+     "kind": "detour",
+     "net": "/ADC_SPARE",
+     "routed_mm": 7.836,
+     "tree_mm": 7.675
+    },
+    {
+     "item": "/BOOT0 vias",
+     "value": 3,
+     "limit": 2,
+     "unit": "vias",
+     "pass": false,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/BOOT0"
+    },
+    {
+     "item": "/BOOT0 detour",
+     "value": 1.121,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "21.35 mm routed, tree 19.04 mm",
+     "kind": "detour",
+     "net": "/BOOT0",
+     "routed_mm": 21.347,
+     "tree_mm": 19.035
+    },
+    {
+     "item": "/BOOT1 vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/BOOT1"
+    },
+    {
+     "item": "/BOOT1 detour",
+     "value": 0.848,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "2.35 mm routed, tree 2.76 mm",
+     "kind": "detour",
+     "net": "/BOOT1",
+     "routed_mm": 2.346,
+     "tree_mm": 2.765
+    },
+    {
+     "item": "/BUZZER vias",
+     "value": 3,
+     "limit": 2,
+     "unit": "vias",
+     "pass": false,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/BUZZER"
+    },
+    {
+     "item": "/BUZZER detour",
+     "value": 1.155,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "18.53 mm routed, tree 16.04 mm",
+     "kind": "detour",
+     "net": "/BUZZER",
+     "routed_mm": 18.527,
+     "tree_mm": 16.042
+    },
+    {
+     "item": "/CRSF_RX vias",
+     "value": 2,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/CRSF_RX"
+    },
+    {
+     "item": "/CRSF_RX detour",
+     "value": 0.828,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "5.80 mm routed, tree 7.00 mm",
+     "kind": "detour",
+     "net": "/CRSF_RX",
+     "routed_mm": 5.799,
+     "tree_mm": 7.0
+    },
+    {
+     "item": "/CRSF_TX vias",
+     "value": 2,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/CRSF_TX"
+    },
+    {
+     "item": "/CRSF_TX detour",
+     "value": 1.022,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "5.62 mm routed, tree 5.50 mm",
+     "kind": "detour",
+     "net": "/CRSF_TX",
+     "routed_mm": 5.623,
+     "tree_mm": 5.5
+    },
+    {
+     "item": "/CURR_SENSE vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of analog",
+     "kind": "vias",
+     "net": "/CURR_SENSE"
+    },
+    {
+     "item": "/CURR_SENSE detour",
+     "value": 1.227,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "6.59 mm routed, tree 5.38 mm",
+     "kind": "detour",
+     "net": "/CURR_SENSE",
+     "routed_mm": 6.595,
+     "tree_mm": 5.375
+    },
+    {
+     "item": "/ESC_SIG vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/ESC_SIG"
+    },
+    {
+     "item": "/ESC_SIG detour",
+     "value": 1.08,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "27.66 mm routed, tree 25.60 mm",
+     "kind": "detour",
+     "net": "/ESC_SIG",
+     "routed_mm": 27.655,
+     "tree_mm": 25.6
+    },
+    {
+     "item": "/FLASH_CS vias",
+     "value": 2,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/FLASH_CS"
+    },
+    {
+     "item": "/FLASH_CS detour",
+     "value": 0.997,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "7.95 mm routed, tree 7.97 mm",
+     "kind": "detour",
+     "net": "/FLASH_CS",
+     "routed_mm": 7.949,
+     "tree_mm": 7.97
+    },
+    {
+     "item": "/FLASH_MISO vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of high_speed",
+     "kind": "vias",
+     "net": "/FLASH_MISO"
+    },
+    {
+     "item": "/FLASH_MISO detour",
+     "value": 0.882,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "9.03 mm routed, tree 10.24 mm",
+     "kind": "detour",
+     "net": "/FLASH_MISO",
+     "routed_mm": 9.027,
+     "tree_mm": 10.24
+    },
+    {
+     "item": "/FLASH_MOSI vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of high_speed",
+     "kind": "vias",
+     "net": "/FLASH_MOSI"
+    },
+    {
+     "item": "/FLASH_MOSI detour",
+     "value": 1.023,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "11.89 mm routed, tree 11.63 mm",
+     "kind": "detour",
+     "net": "/FLASH_MOSI",
+     "routed_mm": 11.893,
+     "tree_mm": 11.63
+    },
+    {
+     "item": "/FLASH_SCK vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of high_speed",
+     "kind": "vias",
+     "net": "/FLASH_SCK"
+    },
+    {
+     "item": "/FLASH_SCK detour",
+     "value": 0.975,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "9.13 mm routed, tree 9.36 mm",
+     "kind": "detour",
+     "net": "/FLASH_SCK",
+     "routed_mm": 9.126,
+     "tree_mm": 9.36
+    },
+    {
+     "item": "/GPS_RX vias",
+     "value": 2,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/GPS_RX"
+    },
+    {
+     "item": "/GPS_RX detour",
+     "value": 1.702,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "55.91 mm routed, tree 32.85 mm",
+     "kind": "detour",
+     "net": "/GPS_RX",
+     "routed_mm": 55.908,
+     "tree_mm": 32.85
+    },
+    {
+     "item": "/GPS_TX vias",
+     "value": 4,
+     "limit": 2,
+     "unit": "vias",
+     "pass": false,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/GPS_TX"
+    },
+    {
+     "item": "/GPS_TX detour",
+     "value": 2.441,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "77.75 mm routed, tree 31.85 mm",
+     "kind": "detour",
+     "net": "/GPS_TX",
+     "routed_mm": 77.746,
+     "tree_mm": 31.85
+    },
+    {
+     "item": "/HSE_IN vias",
+     "value": 0,
+     "limit": 0,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of clock_crystal",
+     "kind": "vias",
+     "net": "/HSE_IN"
+    },
+    {
+     "item": "/HSE_IN detour",
+     "value": 0.903,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "6.36 mm routed, tree 7.04 mm",
+     "kind": "detour",
+     "net": "/HSE_IN",
+     "routed_mm": 6.359,
+     "tree_mm": 7.045
+    },
+    {
+     "item": "/HSE_OUT vias",
+     "value": 0,
+     "limit": 0,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of clock_crystal",
+     "kind": "vias",
+     "net": "/HSE_OUT"
+    },
+    {
+     "item": "/HSE_OUT detour",
+     "value": 0.874,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "4.64 mm routed, tree 5.31 mm",
+     "kind": "detour",
+     "net": "/HSE_OUT",
+     "routed_mm": 4.637,
+     "tree_mm": 5.305
+    },
+    {
+     "item": "/I2C1_SCL vias",
+     "value": 5,
+     "limit": 2,
+     "unit": "vias",
+     "pass": false,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/I2C1_SCL"
+    },
+    {
+     "item": "/I2C1_SCL detour",
+     "value": 1.091,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "45.09 mm routed, tree 41.35 mm",
+     "kind": "detour",
+     "net": "/I2C1_SCL",
+     "routed_mm": 45.095,
+     "tree_mm": 41.35
+    },
+    {
+     "item": "/I2C1_SDA vias",
+     "value": 3,
+     "limit": 2,
+     "unit": "vias",
+     "pass": false,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/I2C1_SDA"
+    },
+    {
+     "item": "/I2C1_SDA detour",
+     "value": 1.111,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "49.26 mm routed, tree 44.32 mm",
+     "kind": "detour",
+     "net": "/I2C1_SDA",
+     "routed_mm": 49.261,
+     "tree_mm": 44.32
+    },
+    {
+     "item": "/IMU1_CS vias",
+     "value": 2,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/IMU1_CS"
+    },
+    {
+     "item": "/IMU1_CS detour",
+     "value": 1.441,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "10.97 mm routed, tree 7.61 mm",
+     "kind": "detour",
+     "net": "/IMU1_CS",
+     "routed_mm": 10.967,
+     "tree_mm": 7.613
+    },
+    {
+     "item": "/IMU1_INT vias",
+     "value": 2,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/IMU1_INT"
+    },
+    {
+     "item": "/IMU1_INT detour",
+     "value": 1.409,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "12.88 mm routed, tree 9.14 mm",
+     "kind": "detour",
+     "net": "/IMU1_INT",
+     "routed_mm": 12.878,
+     "tree_mm": 9.138
+    },
+    {
+     "item": "/IMU1_MISO vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of high_speed",
+     "kind": "vias",
+     "net": "/IMU1_MISO"
+    },
+    {
+     "item": "/IMU1_MISO detour",
+     "value": 0.839,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "7.25 mm routed, tree 8.64 mm",
+     "kind": "detour",
+     "net": "/IMU1_MISO",
+     "routed_mm": 7.245,
+     "tree_mm": 8.638
+    },
+    {
+     "item": "/IMU1_MOSI vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of high_speed",
+     "kind": "vias",
+     "net": "/IMU1_MOSI"
+    },
+    {
+     "item": "/IMU1_MOSI detour",
+     "value": 0.794,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "5.65 mm routed, tree 7.11 mm",
+     "kind": "detour",
+     "net": "/IMU1_MOSI",
+     "routed_mm": 5.648,
+     "tree_mm": 7.113
+    },
+    {
+     "item": "/IMU1_SCK vias",
+     "value": 2,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of high_speed",
+     "kind": "vias",
+     "net": "/IMU1_SCK"
+    },
+    {
+     "item": "/IMU1_SCK detour",
+     "value": 0.893,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "6.80 mm routed, tree 7.61 mm",
+     "kind": "detour",
+     "net": "/IMU1_SCK",
+     "routed_mm": 6.8,
+     "tree_mm": 7.613
+    },
+    {
+     "item": "/IMU2_CS vias",
+     "value": 2,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/IMU2_CS"
+    },
+    {
+     "item": "/IMU2_CS detour",
+     "value": 1.534,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "8.46 mm routed, tree 5.51 mm",
+     "kind": "detour",
+     "net": "/IMU2_CS",
+     "routed_mm": 8.457,
+     "tree_mm": 5.512
+    },
+    {
+     "item": "/IMU2_INT vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/IMU2_INT"
+    },
+    {
+     "item": "/IMU2_INT detour",
+     "value": 1.032,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "13.27 mm routed, tree 12.86 mm",
+     "kind": "detour",
+     "net": "/IMU2_INT",
+     "routed_mm": 13.271,
+     "tree_mm": 12.862
+    },
+    {
+     "item": "/IMU2_MISO vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of high_speed",
+     "kind": "vias",
+     "net": "/IMU2_MISO"
+    },
+    {
+     "item": "/IMU2_MISO detour",
+     "value": 1.0,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "3.01 mm routed, tree 3.01 mm",
+     "kind": "detour",
+     "net": "/IMU2_MISO",
+     "routed_mm": 3.013,
+     "tree_mm": 3.012
+    },
+    {
+     "item": "/IMU2_MOSI vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of high_speed",
+     "kind": "vias",
+     "net": "/IMU2_MOSI"
+    },
+    {
+     "item": "/IMU2_MOSI detour",
+     "value": 0.874,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "2.63 mm routed, tree 3.01 mm",
+     "kind": "detour",
+     "net": "/IMU2_MOSI",
+     "routed_mm": 2.632,
+     "tree_mm": 3.012
+    },
+    {
+     "item": "/IMU2_SCK vias",
+     "value": 2,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of high_speed",
+     "kind": "vias",
+     "net": "/IMU2_SCK"
+    },
+    {
+     "item": "/IMU2_SCK detour",
+     "value": 1.019,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "4.60 mm routed, tree 4.51 mm",
+     "kind": "detour",
+     "net": "/IMU2_SCK",
+     "routed_mm": 4.597,
+     "tree_mm": 4.512
+    },
+    {
+     "item": "/LED1 vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/LED1"
+    },
+    {
+     "item": "/LED1 detour",
+     "value": 0.878,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "4.58 mm routed, tree 5.22 mm",
+     "kind": "detour",
+     "net": "/LED1",
+     "routed_mm": 4.582,
+     "tree_mm": 5.218
+    },
+    {
+     "item": "/LED2 vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/LED2"
+    },
+    {
+     "item": "/LED2 detour",
+     "value": 0.842,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "7.33 mm routed, tree 8.70 mm",
+     "kind": "detour",
+     "net": "/LED2",
+     "routed_mm": 7.325,
+     "tree_mm": 8.698
+    },
+    {
+     "item": "/LED_STRIP vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/LED_STRIP"
+    },
+    {
+     "item": "/LED_STRIP detour",
+     "value": 0.994,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "22.14 mm routed, tree 22.28 mm",
+     "kind": "detour",
+     "net": "/LED_STRIP",
+     "routed_mm": 22.14,
+     "tree_mm": 22.275
+    },
+    {
+     "item": "/MOTOR2 vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/MOTOR2"
+    },
+    {
+     "item": "/MOTOR2 detour",
+     "value": 0.989,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "10.40 mm routed, tree 10.52 mm",
+     "kind": "detour",
+     "net": "/MOTOR2",
+     "routed_mm": 10.4,
+     "tree_mm": 10.515
+    },
+    {
+     "item": "/NRST vias",
+     "value": 3,
+     "limit": 2,
+     "unit": "vias",
+     "pass": false,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/NRST"
+    },
+    {
+     "item": "/NRST detour",
+     "value": 1.156,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "39.92 mm routed, tree 34.53 mm",
+     "kind": "detour",
+     "net": "/NRST",
+     "routed_mm": 39.916,
+     "tree_mm": 34.525
+    },
+    {
+     "item": "/SERVO_L_PWM vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/SERVO_L_PWM"
+    },
+    {
+     "item": "/SERVO_L_PWM detour",
+     "value": 1.501,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "3.51 mm routed, tree 2.33 mm",
+     "kind": "detour",
+     "net": "/SERVO_L_PWM",
+     "routed_mm": 3.506,
+     "tree_mm": 2.335
+    },
+    {
+     "item": "/SERVO_R_PWM vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/SERVO_R_PWM"
+    },
+    {
+     "item": "/SERVO_R_PWM detour",
+     "value": 1.165,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "3.19 mm routed, tree 2.73 mm",
+     "kind": "detour",
+     "net": "/SERVO_R_PWM",
+     "routed_mm": 3.186,
+     "tree_mm": 2.735
+    },
+    {
+     "item": "/SERVO_SENSE vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of analog",
+     "kind": "vias",
+     "net": "/SERVO_SENSE"
+    },
+    {
+     "item": "/SERVO_SENSE detour",
+     "value": 1.042,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "18.87 mm routed, tree 18.11 mm",
+     "kind": "detour",
+     "net": "/SERVO_SENSE",
+     "routed_mm": 18.87,
+     "tree_mm": 18.115
+    },
+    {
+     "item": "/SWCLK vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/SWCLK"
+    },
+    {
+     "item": "/SWCLK detour",
+     "value": 0.963,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "23.61 mm routed, tree 24.53 mm",
+     "kind": "detour",
+     "net": "/SWCLK",
+     "routed_mm": 23.61,
+     "tree_mm": 24.525
+    },
+    {
+     "item": "/SWDIO vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/SWDIO"
+    },
+    {
+     "item": "/SWDIO detour",
+     "value": 1.202,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "25.45 mm routed, tree 21.18 mm",
+     "kind": "detour",
+     "net": "/SWDIO",
+     "routed_mm": 25.449,
+     "tree_mm": 21.175
+    },
+    {
+     "item": "/UART3_RX vias",
+     "value": 3,
+     "limit": 2,
+     "unit": "vias",
+     "pass": false,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/UART3_RX"
+    },
+    {
+     "item": "/UART3_RX detour",
+     "value": 1.212,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "13.54 mm routed, tree 11.18 mm",
+     "kind": "detour",
+     "net": "/UART3_RX",
+     "routed_mm": 13.545,
+     "tree_mm": 11.175
+    },
+    {
+     "item": "/UART3_TX vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/UART3_TX"
+    },
+    {
+     "item": "/UART3_TX detour",
+     "value": 0.897,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "8.63 mm routed, tree 9.63 mm",
+     "kind": "detour",
+     "net": "/UART3_TX",
+     "routed_mm": 8.629,
+     "tree_mm": 9.625
+    },
+    {
+     "item": "/UART4_RX vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/UART4_RX"
+    },
+    {
+     "item": "/UART4_RX detour",
+     "value": 0.874,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "3.65 mm routed, tree 4.18 mm",
+     "kind": "detour",
+     "net": "/UART4_RX",
+     "routed_mm": 3.648,
+     "tree_mm": 4.175
+    },
+    {
+     "item": "/UART4_TX vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "/UART4_TX"
+    },
+    {
+     "item": "/UART4_TX detour",
+     "value": 0.909,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "3.52 mm routed, tree 3.88 mm",
+     "kind": "detour",
+     "net": "/UART4_TX",
+     "routed_mm": 3.524,
+     "tree_mm": 3.875
+    },
+    {
+     "item": "/USB_DM vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of diff_pair",
+     "kind": "vias",
+     "net": "/USB_DM"
+    },
+    {
+     "item": "/USB_DM detour",
+     "value": 1.138,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "15.76 mm routed, tree 13.85 mm",
+     "kind": "detour",
+     "net": "/USB_DM",
+     "routed_mm": 15.757,
+     "tree_mm": 13.85
+    },
+    {
+     "item": "/USB_DP vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of diff_pair",
+     "kind": "vias",
+     "net": "/USB_DP"
+    },
+    {
+     "item": "/USB_DP detour",
+     "value": 1.203,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "17.00 mm routed, tree 14.13 mm",
+     "kind": "detour",
+     "net": "/USB_DP",
+     "routed_mm": 16.996,
+     "tree_mm": 14.13
+    },
+    {
+     "item": "/VBAT_SENSE vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of analog",
+     "kind": "vias",
+     "net": "/VBAT_SENSE"
+    },
+    {
+     "item": "/VBAT_SENSE detour",
+     "value": 1.057,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "16.42 mm routed, tree 15.54 mm",
+     "kind": "detour",
+     "net": "/VBAT_SENSE",
+     "routed_mm": 16.418,
+     "tree_mm": 15.54
+    },
+    {
+     "item": "/VBUS_SENSE vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of analog",
+     "kind": "vias",
+     "net": "/VBUS_SENSE"
+    },
+    {
+     "item": "/VBUS_SENSE detour",
+     "value": 1.036,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "12.85 mm routed, tree 12.41 mm",
+     "kind": "detour",
+     "net": "/VBUS_SENSE",
+     "routed_mm": 12.848,
+     "tree_mm": 12.405
+    },
+    {
+     "item": "Net-(C25-Pad1) vias",
+     "value": 0,
+     "limit": 0,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of clock_crystal",
+     "kind": "vias",
+     "net": "Net-(C25-Pad1)"
+    },
+    {
+     "item": "Net-(C25-Pad1) detour",
+     "value": 0.95,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "2.91 mm routed, tree 3.06 mm",
+     "kind": "detour",
+     "net": "Net-(C25-Pad1)",
+     "routed_mm": 2.908,
+     "tree_mm": 3.06
+    },
+    {
+     "item": "Net-(D4-A) vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "Net-(D4-A)"
+    },
+    {
+     "item": "Net-(D4-A) detour",
+     "value": 0.752,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "6.95 mm routed, tree 9.24 mm",
+     "kind": "detour",
+     "net": "Net-(D4-A)",
+     "routed_mm": 6.949,
+     "tree_mm": 9.238
+    },
+    {
+     "item": "Net-(D5-A) vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "Net-(D5-A)"
+    },
+    {
+     "item": "Net-(D5-A) detour",
+     "value": 0.798,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "2.09 mm routed, tree 2.62 mm",
+     "kind": "detour",
+     "net": "Net-(D5-A)",
+     "routed_mm": 2.089,
+     "tree_mm": 2.617
+    },
+    {
+     "item": "Net-(D6-A) vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "Net-(D6-A)"
+    },
+    {
+     "item": "Net-(D6-A) detour",
+     "value": 0.789,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "8.29 mm routed, tree 10.51 mm",
+     "kind": "detour",
+     "net": "Net-(D6-A)",
+     "routed_mm": 8.294,
+     "tree_mm": 10.507
+    },
+    {
+     "item": "Net-(J1-Pin_1) vias",
+     "value": 4,
+     "limit": 2,
+     "unit": "vias",
+     "pass": false,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "Net-(J1-Pin_1)"
+    },
+    {
+     "item": "Net-(J1-Pin_1) detour",
+     "value": 1.915,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "33.80 mm routed, tree 17.65 mm",
+     "kind": "detour",
+     "net": "Net-(J1-Pin_1)",
+     "routed_mm": 33.797,
+     "tree_mm": 17.65
+    },
+    {
+     "item": "Net-(J2-Pin_1) vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "Net-(J2-Pin_1)"
+    },
+    {
+     "item": "Net-(J2-Pin_1) detour",
+     "value": 0.88,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "21.76 mm routed, tree 24.73 mm",
+     "kind": "detour",
+     "net": "Net-(J2-Pin_1)",
+     "routed_mm": 21.764,
+     "tree_mm": 24.73
+    },
+    {
+     "item": "Net-(J5-CC1) vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "Net-(J5-CC1)"
+    },
+    {
+     "item": "Net-(J5-CC1) detour",
+     "value": 0.838,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "2.64 mm routed, tree 3.14 mm",
+     "kind": "detour",
+     "net": "Net-(J5-CC1)",
+     "routed_mm": 2.635,
+     "tree_mm": 3.145
+    },
+    {
+     "item": "Net-(J5-CC2) vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "Net-(J5-CC2)"
+    },
+    {
+     "item": "Net-(J5-CC2) detour",
+     "value": 0.917,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "4.03 mm routed, tree 4.39 mm",
+     "kind": "detour",
+     "net": "Net-(J5-CC2)",
+     "routed_mm": 4.032,
+     "tree_mm": 4.395
+    },
+    {
+     "item": "Net-(U1-PB0) vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "Net-(U1-PB0)"
+    },
+    {
+     "item": "Net-(U1-PB0) detour",
+     "value": 2.096,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "4.35 mm routed, tree 2.08 mm",
+     "kind": "detour",
+     "net": "Net-(U1-PB0)",
+     "routed_mm": 4.348,
+     "tree_mm": 2.075
+    },
+    {
+     "item": "Net-(U5-~{HOLD}{slash}~{RESET}{slash}IO_{3}) vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "Net-(U5-~{HOLD}{slash}~{RESET}{slash}IO_{3})"
+    },
+    {
+     "item": "Net-(U5-~{HOLD}{slash}~{RESET}{slash}IO_{3}) detour",
+     "value": 2.324,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "1.61 mm routed, tree 0.69 mm",
+     "kind": "detour",
+     "net": "Net-(U5-~{HOLD}{slash}~{RESET}{slash}IO_{3})",
+     "routed_mm": 1.615,
+     "tree_mm": 0.695
+    },
+    {
+     "item": "Net-(U5-~{WP}{slash}IO_{2}) vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of slow_digital",
+     "kind": "vias",
+     "net": "Net-(U5-~{WP}{slash}IO_{2})"
+    },
+    {
+     "item": "Net-(U5-~{WP}{slash}IO_{2}) detour",
+     "value": 2.731,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "1.60 mm routed, tree 0.59 mm",
+     "kind": "detour",
+     "net": "Net-(U5-~{WP}{slash}IO_{2})",
+     "routed_mm": 1.598,
+     "tree_mm": 0.585
+    },
+    {
+     "item": "Net-(U6-BST) vias",
+     "value": 0,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of gate_drive",
+     "kind": "vias",
+     "net": "Net-(U6-BST)"
+    },
+    {
+     "item": "Net-(U6-BST) detour",
+     "value": 0.913,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "1.34 mm routed, tree 1.47 mm",
+     "kind": "detour",
+     "net": "Net-(U6-BST)",
+     "routed_mm": 1.34,
+     "tree_mm": 1.468
+    },
+    {
+     "item": "VDDA vias",
+     "value": 1,
+     "limit": 2,
+     "unit": "vias",
+     "pass": true,
+     "note": "budget of analog",
+     "kind": "vias",
+     "net": "VDDA"
+    },
+    {
+     "item": "VDDA detour",
+     "value": 0.905,
+     "limit": 3.0,
+     "unit": "ratio",
+     "pass": true,
+     "note": "4.67 mm routed, tree 5.16 mm",
+     "kind": "detour",
+     "net": "VDDA",
+     "routed_mm": 4.668,
+     "tree_mm": 5.155
+    }
+   ]
+  },
+  {
+   "id": "E17",
+   "name": "gate-drive parts at the FET",
+   "critical": false,
+   "applicable": false,
+   "items": []
+  },
+  {
+   "id": "E18",
+   "name": "signals across a ground split",
+   "critical": false,
+   "applicable": false,
+   "items": [],
+   "definition": "reference layer: the neighbouring ground plane layer, else the neighbouring layer with the most ground fill; split: the gap between the fills of two ground nets, or a rule area that forbids the pour with ground on both sides; value: half the shortest way through the ground copper of the board from where the track leaves the ground to where it is over ground again"
+  },
+  {
+   "id": "E19",
+   "name": "switching parts under the controller",
+   "critical": false,
+   "applicable": true,
+   "items": [
+    {
+     "item": "C3",
+     "value": 0,
+     "limit": 0,
+     "unit": "under the controller",
+     "pass": true,
+     "note": "switch-node capacitor"
+    },
+    {
+     "item": "C4",
+     "value": 0,
+     "limit": 0,
+     "unit": "under the controller",
+     "pass": true,
+     "note": "output capacitor"
+    },
+    {
+     "item": "C5",
+     "value": 0,
+     "limit": 0,
+     "unit": "under the controller",
+     "pass": true,
+     "note": "output capacitor"
+    },
+    {
+     "item": "L1",
+     "value": 0,
+     "limit": 0,
+     "unit": "under the controller",
+     "pass": true,
+     "note": "converter inductor"
+    },
+    {
+     "item": "U6",
+     "value": 0,
+     "limit": 0,
+     "unit": "under the controller",
+     "pass": true,
+     "note": "converter IC"
+    }
+   ],
+   "controller": "U1"
+  },
+  {
+   "id": "E20",
+   "name": "bus length targets",
+   "critical": false,
+   "applicable": true,
+   "items": [
+    {
+     "item": "/UART3_RX",
+     "value": 11.18,
+     "limit": 15.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bus UART3 from U1.30",
+     "bus": "UART3"
+    },
+    {
+     "item": "/UART3_TX",
+     "value": 9.63,
+     "limit": 15.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bus UART3 from U1.29",
+     "bus": "UART3"
+    },
+    {
+     "item": "/UART4_RX",
+     "value": 4.18,
+     "limit": 15.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bus UART4 from U1.15",
+     "bus": "UART4"
+    },
+    {
+     "item": "/UART4_TX",
+     "value": 3.88,
+     "limit": 15.0,
+     "unit": "mm",
+     "pass": true,
+     "note": "bus UART4 from U1.14",
+     "bus": "UART4"
+    },
+    {
+     "item": "/USB_DM",
+     "value": 13.13,
+     "limit": 12.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "bus USB from U1.44",
+     "bus": "USB"
+    },
+    {
+     "item": "/USB_DP",
+     "value": 13.13,
+     "limit": 12.0,
+     "unit": "mm",
+     "pass": false,
+     "note": "bus USB from U1.45",
+     "bus": "USB"
+    }
+   ],
+   "board_mm": [
+    36.0,
+    36.0
+   ],
+   "controller": "U1"
+  }
+ ],
+ "hard_rules": [],
+ "gate": null,
+ "totals": {
+  "items": 331,
+  "passed": 303
+ },
+ "seconds": 11.5
+}

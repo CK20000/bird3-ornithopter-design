@@ -1,0 +1,51 @@
+{
+ "A": {
+  "pushrod_peak_N": 90.5,
+  "pushrod_cruise_N": 43.5,
+  "crank_torque_peak_Nm": 0.674,
+  "motor_torque_peak_Nm": 0.033,
+  "source": "airframes/bird3 (dual crank): cruise, full-power climb 11.4 Hz, pull-up; full physics",
+  "geometry": {
+   "ratio": 25.84,
+   "output_radius_fixed_mm": 8.5,
+   "pushrod_mm": 27.9,
+   "spring_Nm_per_rad": 2.0,
+   "spring_twist_rad": 0.6981317007977318,
+   "spring_length_limit_mm": 170.0,
+   "fixed_parts_g": {
+    "motor": 18.0,
+    "wing root fittings": 6.9,
+    "shafts": 1.8,
+    "bearings and bushings": 3.0,
+    "spacers and screws": 3.0,
+    "crank arms": 1.2,
+    "spring anchor": 1.5
+   }
+  }
+ },
+ "B": {
+  "pushrod_peak_N": 83.3,
+  "pushrod_cruise_N": 45.8,
+  "crank_torque_peak_Nm": 0.688,
+  "motor_torque_peak_Nm": 0.034,
+  "source": "bird3 with the plane crank (hinge 40 mm above the crank, pins 9 mm off the plane of symmetry); full physics",
+  "geometry": {
+   "ratio": 25.84,
+   "output_radius_fixed_mm": null,
+   "pushrod_mm": 35.5,
+   "spring_Nm_per_rad": 2.0,
+   "spring_twist_rad": 0.6981317007977318,
+   "spring_length_limit_mm": 170.0,
+   "fixed_parts_g": {
+    "motor": 18.0,
+    "wing root fittings": 6.9,
+    "shafts": 1.2,
+    "bearings and bushings": 2.0,
+    "standoffs and screws": 2.0,
+    "crank arms": 1.2,
+    "ball studs": 1.0,
+    "spring anchor": 1.5
+   }
+  }
+ }
+}

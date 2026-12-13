@@ -1,0 +1,177 @@
+{
+ "_doc": "bird3 flight controller board (tools/fc_board_drawing.py).  mm; origin = centre of the board, +x to the nose, +y to the left, top view.  x_from_rear_edge / y_from_right_edge: the same positions from the rear right corner of the 36 x 36 outline.",
+ "board": {
+  "size": [
+   36.0,
+   36.0
+  ],
+  "thickness": 1.6,
+  "corner_radius": 3.0,
+  "hole_pitch": 30.5,
+  "hole_diameter": 4.0,
+  "underside_keepout_from_rear_edge": 3.0
+ },
+ "features": [
+  {
+   "name": "mounting hole rear right",
+   "kind": "hole",
+   "x": -15.25,
+   "y": -15.25,
+   "d": 4.0,
+   "note": "4 mm for an M3 grommet; keep 8 mm clear of parts",
+   "x_from_rear_edge": 2.75,
+   "y_from_right_edge": 2.75
+  },
+  {
+   "name": "mounting hole rear left",
+   "kind": "hole",
+   "x": -15.25,
+   "y": 15.25,
+   "d": 4.0,
+   "note": "4 mm for an M3 grommet; keep 8 mm clear of parts",
+   "x_from_rear_edge": 2.75,
+   "y_from_right_edge": 33.25
+  },
+  {
+   "name": "mounting hole front right",
+   "kind": "hole",
+   "x": 15.25,
+   "y": -15.25,
+   "d": 4.0,
+   "note": "4 mm for an M3 grommet; keep 8 mm clear of parts",
+   "x_from_rear_edge": 33.25,
+   "y_from_right_edge": 2.75
+  },
+  {
+   "name": "mounting hole front left",
+   "kind": "hole",
+   "x": 15.25,
+   "y": 15.25,
+   "d": 4.0,
+   "note": "4 mm for an M3 grommet; keep 8 mm clear of parts",
+   "x_from_rear_edge": 33.25,
+   "y_from_right_edge": 33.25
+  },
+  {
+   "name": "J_SERVO_L (servo left)",
+   "kind": "header",
+   "x": -16.45,
+   "y": 7.4,
+   "w": 2.5,
+   "h": 7.62,
+   "note": "3-pin 2.54 mm right-angle header, top side, pins pointing aft; pin order from the middle of the board outwards: signal, +5 V servo rail, ground",
+   "x_from_rear_edge": 1.55,
+   "y_from_right_edge": 25.4
+  },
+  {
+   "name": "J_SERVO_R (servo right)",
+   "kind": "header",
+   "x": -16.45,
+   "y": -7.4,
+   "w": 2.5,
+   "h": 7.62,
+   "note": "3-pin 2.54 mm right-angle header, top side, pins pointing aft; pin order from the middle of the board outwards: signal, +5 V servo rail, ground",
+   "x_from_rear_edge": 1.55,
+   "y_from_right_edge": 10.6
+  },
+  {
+   "name": "pad VBAT_OUT (spare)",
+   "kind": "pad",
+   "x": -10.5,
+   "y": 16.6,
+   "w": 1.8,
+   "h": 2.2,
+   "note": "left edge, BEC; solder pad on the top side (a plated slot or a 1 mm hole in it is welcome)",
+   "x_from_rear_edge": 7.5,
+   "y_from_right_edge": 34.6
+  },
+  {
+   "name": "pad GND (BEC output -)",
+   "kind": "pad",
+   "x": -7.96,
+   "y": 16.6,
+   "w": 1.8,
+   "h": 2.2,
+   "note": "left edge, BEC; solder pad on the top side (a plated slot or a 1 mm hole in it is welcome)",
+   "x_from_rear_edge": 10.04,
+   "y_from_right_edge": 34.6
+  },
+  {
+   "name": "pad 5V_SERVO (BEC output +)",
+   "kind": "pad",
+   "x": -5.42,
+   "y": 16.6,
+   "w": 1.8,
+   "h": 2.2,
+   "note": "left edge, BEC; solder pad on the top side (a plated slot or a 1 mm hole in it is welcome)",
+   "x_from_rear_edge": 12.58,
+   "y_from_right_edge": 34.6
+  },
+  {
+   "name": "pad VBAT (from the ESC lead)",
+   "kind": "pad",
+   "x": -10.5,
+   "y": -16.6,
+   "w": 1.8,
+   "h": 2.2,
+   "note": "right edge, ESC; solder pad on the top side (a plated slot or a 1 mm hole in it is welcome)",
+   "x_from_rear_edge": 7.5,
+   "y_from_right_edge": 1.4
+  },
+  {
+   "name": "pad GND",
+   "kind": "pad",
+   "x": -7.96,
+   "y": -16.6,
+   "w": 1.8,
+   "h": 2.2,
+   "note": "right edge, ESC; solder pad on the top side (a plated slot or a 1 mm hole in it is welcome)",
+   "x_from_rear_edge": 10.04,
+   "y_from_right_edge": 1.4
+  },
+  {
+   "name": "pad ESC signal",
+   "kind": "pad",
+   "x": -5.42,
+   "y": -16.6,
+   "w": 1.8,
+   "h": 2.2,
+   "note": "right edge, ESC; solder pad on the top side (a plated slot or a 1 mm hole in it is welcome)",
+   "x_from_rear_edge": 12.58,
+   "y_from_right_edge": 1.4
+  },
+  {
+   "name": "J_USB (USB-C)",
+   "kind": "connector",
+   "x": 6.5,
+   "y": -14.35,
+   "w": 9.0,
+   "h": 7.3,
+   "note": "mouth flush with the right edge",
+   "x_from_rear_edge": 24.5,
+   "y_from_right_edge": 3.65
+  },
+  {
+   "name": "J_GPS (JST-SH 6)",
+   "kind": "connector",
+   "x": 15.85,
+   "y": -6.0,
+   "w": 4.300000000000001,
+   "h": 8.0,
+   "note": "side entry, mouth flush with the front edge",
+   "x_from_rear_edge": 33.85,
+   "y_from_right_edge": 12.0
+  },
+  {
+   "name": "J_RX (JST-SH 4)",
+   "kind": "connector",
+   "x": 15.85,
+   "y": 5.0,
+   "w": 4.300000000000001,
+   "h": 6.0,
+   "note": "side entry, mouth flush with the front edge",
+   "x_from_rear_edge": 33.85,
+   "y_from_right_edge": 23.0
+  }
+ ]
+}

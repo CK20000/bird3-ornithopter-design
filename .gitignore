@@ -1,0 +1,15 @@
+# FreeCAD backups and caches
+*.FCBak
+__pycache__/
+*.pyc
+
+# KiCad local files
+*.lck
+~*
+*-backups/
+fp-info-cache
+*.kicad_prl
+
+# Firmware build scratch and toolchain cache
+firmware/.tools/
+firmware/build/scratch/

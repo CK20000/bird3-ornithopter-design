@@ -1,0 +1,2040 @@
+{
+ "_doc": "Natural frequencies of the complete bird3 airframe, free-free, crank locked (tools/airframe_modes.py).",
+ "frame": "results/generative/frame_kit/frame_kit.json",
+ "design": {
+  "fin_keel": 2.0,
+  "elevon_tube": [
+   3.0,
+   2.0
+  ],
+  "elevon_spine": [
+   3.0,
+   2.0
+  ],
+  "elevon_le_root": 1.5
+ },
+ "spar_tube": [
+  5.0,
+  3.0
+ ],
+ "tip_tube": [
+  3.0,
+  2.0
+ ],
+ "servo_stiffness_N_mm_per_rad": 4000.0,
+ "mass_g": 419.5,
+ "wing_beat_range_hz": [
+  4.0,
+  10.5
+ ],
+ "cruise_range_hz": [
+  5.5,
+  7.5
+ ],
+ "orders": {
+  "1 x wing beat": 1.0,
+  "2 x": 2.0,
+  "3 x": 3.0,
+  "intermediate shaft 3.4 x": 3.4,
+  "motor 20.12 x": 20.117,
+  "gear mesh 34 x": 34.0
+ },
+ "modes_inside_the_wing_beat_range": [],
+ "first_body_modes_hz": [
+  351.51,
+  352.64,
+  359.11,
+  392.66,
+  400.12,
+  404.19
+ ],
+ "modes": [
+  {
+   "mode": 1,
+   "frequency_hz": 17.26,
+   "what": "elevon L 47 %, elevon R 47 %, fin 4 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_C (z)",
+   "kinetic_energy": {
+    "elevon L": 0.474,
+    "elevon R": 0.474,
+    "fin": 0.041
+   },
+   "crossings": [
+    {
+     "order": "2 x",
+     "wing_beat_hz": 8.63,
+     "in_cruise_range": false
+    },
+    {
+     "order": "3 x",
+     "wing_beat_hz": 5.75,
+     "in_cruise_range": true
+    },
+    {
+     "order": "intermediate shaft 3.4 x",
+     "wing_beat_hz": 5.08,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 2,
+   "frequency_hz": 20.46,
+   "what": "wing R 31 %, wing L 30 %, elevon L 15 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_C (z)",
+   "kinetic_energy": {
+    "wing R": 0.306,
+    "wing L": 0.304,
+    "elevon L": 0.155,
+    "elevon R": 0.155,
+    "battery": 0.024,
+    "frame": 0.022,
+    "tray": 0.012,
+    "gearbox": 0.009,
+    "tail hub": 0.007
+   },
+   "crossings": [
+    {
+     "order": "2 x",
+     "wing_beat_hz": 10.23,
+     "in_cruise_range": false
+    },
+    {
+     "order": "3 x",
+     "wing_beat_hz": 6.82,
+     "in_cruise_range": true
+    },
+    {
+     "order": "intermediate shaft 3.4 x",
+     "wing_beat_hz": 6.02,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 3,
+   "frequency_hz": 21.41,
+   "what": "elevon L 22 %, elevon R 22 %, wing L 20 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_C (z)",
+   "kinetic_energy": {
+    "elevon L": 0.222,
+    "elevon R": 0.222,
+    "wing L": 0.202,
+    "wing R": 0.2,
+    "frame": 0.057,
+    "gearbox": 0.03,
+    "tail hub": 0.023,
+    "battery": 0.019,
+    "fin": 0.015
+   },
+   "crossings": [
+    {
+     "order": "3 x",
+     "wing_beat_hz": 7.14,
+     "in_cruise_range": true
+    },
+    {
+     "order": "intermediate shaft 3.4 x",
+     "wing_beat_hz": 6.3,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 4,
+   "frequency_hz": 27.34,
+   "what": "fin 67 %, elevon R 10 %, elevon L 10 %",
+   "main_axis": "y",
+   "largest_motion_at": "FIN_0_5 (y)",
+   "kinetic_energy": {
+    "fin": 0.666,
+    "elevon R": 0.096,
+    "elevon L": 0.096,
+    "wing R": 0.052,
+    "wing L": 0.051,
+    "frame": 0.019,
+    "gearbox": 0.008,
+    "tail hub": 0.007
+   },
+   "crossings": [
+    {
+     "order": "3 x",
+     "wing_beat_hz": 9.11,
+     "in_cruise_range": false
+    },
+    {
+     "order": "intermediate shaft 3.4 x",
+     "wing_beat_hz": 8.04,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 5,
+   "frequency_hz": 29.64,
+   "what": "elevon R 38 %, elevon L 38 %, fin 16 %",
+   "main_axis": "y",
+   "largest_motion_at": "ER_SE (y)",
+   "kinetic_energy": {
+    "elevon R": 0.375,
+    "elevon L": 0.375,
+    "fin": 0.163,
+    "wing R": 0.03,
+    "wing L": 0.03,
+    "frame": 0.013,
+    "tail hub": 0.005
+   },
+   "crossings": [
+    {
+     "order": "3 x",
+     "wing_beat_hz": 9.88,
+     "in_cruise_range": false
+    },
+    {
+     "order": "intermediate shaft 3.4 x",
+     "wing_beat_hz": 8.72,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 6,
+   "frequency_hz": 31.47,
+   "what": "wing L 48 %, wing R 48 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB3_-29.9 (z)",
+   "kinetic_energy": {
+    "wing L": 0.48,
+    "wing R": 0.477,
+    "battery": 0.016,
+    "fin": 0.009,
+    "gearbox": 0.008,
+    "frame": 0.005
+   },
+   "crossings": [
+    {
+     "order": "3 x",
+     "wing_beat_hz": 10.49,
+     "in_cruise_range": false
+    },
+    {
+     "order": "intermediate shaft 3.4 x",
+     "wing_beat_hz": 9.26,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 7,
+   "frequency_hz": 34.51,
+   "what": "wing R 46 %, wing L 46 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB2_-50.7 (z)",
+   "kinetic_energy": {
+    "wing R": 0.458,
+    "wing L": 0.456,
+    "elevon L": 0.035,
+    "elevon R": 0.035,
+    "fin": 0.006
+   },
+   "crossings": [
+    {
+     "order": "intermediate shaft 3.4 x",
+     "wing_beat_hz": 10.15,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 8,
+   "frequency_hz": 36.67,
+   "what": "elevon L 46 %, elevon R 46 %, fin 7 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_SE (z)",
+   "kinetic_energy": {
+    "elevon L": 0.465,
+    "elevon R": 0.463,
+    "fin": 0.069
+   },
+   "crossings": []
+  },
+  {
+   "mode": 9,
+   "frequency_hz": 37.33,
+   "what": "elevon R 45 %, elevon L 44 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_SE (z)",
+   "kinetic_energy": {
+    "elevon R": 0.446,
+    "elevon L": 0.445,
+    "wing R": 0.032,
+    "wing L": 0.031,
+    "frame": 0.019,
+    "battery": 0.008,
+    "tail hub": 0.007,
+    "gearbox": 0.005
+   },
+   "crossings": []
+  },
+  {
+   "mode": 10,
+   "frequency_hz": 41.03,
+   "what": "elevon L 50 %, elevon R 50 %",
+   "main_axis": "y",
+   "largest_motion_at": "EL_SE (y)",
+   "kinetic_energy": {
+    "elevon L": 0.499,
+    "elevon R": 0.499
+   },
+   "crossings": []
+  },
+  {
+   "mode": 11,
+   "frequency_hz": 46.63,
+   "what": "wing R 40 %, wing L 40 %, battery 12 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB4_4.7 (z)",
+   "kinetic_energy": {
+    "wing R": 0.401,
+    "wing L": 0.4,
+    "battery": 0.116,
+    "gearbox": 0.039,
+    "frame": 0.021,
+    "GPS mast": 0.009,
+    "torsion bar": 0.005
+   },
+   "crossings": []
+  },
+  {
+   "mode": 12,
+   "frequency_hz": 54.22,
+   "what": "wing L 50 %, wing R 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB1_-62.8 (z)",
+   "kinetic_energy": {
+    "wing L": 0.496,
+    "wing R": 0.493
+   },
+   "crossings": []
+  },
+  {
+   "mode": 13,
+   "frequency_hz": 58.13,
+   "what": "wing R 45 %, wing L 45 %, battery 6 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB3_-29.9 (z)",
+   "kinetic_energy": {
+    "wing R": 0.449,
+    "wing L": 0.449,
+    "battery": 0.064,
+    "gearbox": 0.019,
+    "frame": 0.01
+   },
+   "crossings": []
+  },
+  {
+   "mode": 14,
+   "frequency_hz": 60.86,
+   "what": "wing R 50 %, wing L 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB4_4.7 (z)",
+   "kinetic_energy": {
+    "wing R": 0.5,
+    "wing L": 0.498
+   },
+   "crossings": []
+  },
+  {
+   "mode": 15,
+   "frequency_hz": 63.31,
+   "what": "wing L 42 %, wing R 42 %, battery 11 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB4_4.7 (z)",
+   "kinetic_energy": {
+    "wing L": 0.416,
+    "wing R": 0.416,
+    "battery": 0.111,
+    "gearbox": 0.028,
+    "frame": 0.014,
+    "GPS mast": 0.006
+   },
+   "crossings": []
+  },
+  {
+   "mode": 16,
+   "frequency_hz": 68.05,
+   "what": "wing L 51 %, wing R 48 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB2_-50.7 (z)",
+   "kinetic_energy": {
+    "wing L": 0.513,
+    "wing R": 0.48
+   },
+   "crossings": []
+  },
+  {
+   "mode": 17,
+   "frequency_hz": 68.2,
+   "what": "wing R 50 %, wing L 47 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB1_-62.8 (z)",
+   "kinetic_energy": {
+    "wing R": 0.504,
+    "wing L": 0.472,
+    "battery": 0.016
+   },
+   "crossings": []
+  },
+  {
+   "mode": 18,
+   "frequency_hz": 74.5,
+   "what": "elevon L 56 %, elevon R 44 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_C (z)",
+   "kinetic_energy": {
+    "elevon L": 0.559,
+    "elevon R": 0.441
+   },
+   "crossings": []
+  },
+  {
+   "mode": 19,
+   "frequency_hz": 74.53,
+   "what": "elevon R 56 %, elevon L 44 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_C (z)",
+   "kinetic_energy": {
+    "elevon R": 0.559,
+    "elevon L": 0.441
+   },
+   "crossings": []
+  },
+  {
+   "mode": 20,
+   "frequency_hz": 82.98,
+   "what": "elevon L 47 %, elevon R 47 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_B (z)",
+   "kinetic_energy": {
+    "elevon L": 0.474,
+    "elevon R": 0.474,
+    "fin": 0.037,
+    "tail hub": 0.011
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 4.12,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 21,
+   "frequency_hz": 96.19,
+   "what": "elevon L 42 %, elevon R 41 %, fin 10 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_B (z)",
+   "kinetic_energy": {
+    "elevon L": 0.416,
+    "elevon R": 0.414,
+    "fin": 0.095,
+    "frame": 0.022,
+    "wing R": 0.011,
+    "wing L": 0.011,
+    "gearbox": 0.01,
+    "battery": 0.008,
+    "tail hub": 0.007
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 4.78,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 22,
+   "frequency_hz": 96.49,
+   "what": "fin 97 %",
+   "main_axis": "y",
+   "largest_motion_at": "FIN_0_0 (y)",
+   "kinetic_energy": {
+    "fin": 0.965,
+    "elevon R": 0.014,
+    "elevon L": 0.012
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 4.8,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 23,
+   "frequency_hz": 102.65,
+   "what": "battery 38 %, wing L 27 %, wing R 27 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_S550 (z)",
+   "kinetic_energy": {
+    "battery": 0.375,
+    "wing L": 0.272,
+    "wing R": 0.271,
+    "tray": 0.037,
+    "gearbox": 0.031,
+    "frame": 0.01
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 5.1,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 24,
+   "frequency_hz": 106.89,
+   "what": "fin 71 %, elevon R 10 %, elevon L 10 %",
+   "main_axis": "z",
+   "largest_motion_at": "FIN_0_5 (z)",
+   "kinetic_energy": {
+    "fin": 0.708,
+    "elevon R": 0.099,
+    "elevon L": 0.099,
+    "frame": 0.022,
+    "wing R": 0.021,
+    "wing L": 0.02,
+    "gearbox": 0.011,
+    "tail hub": 0.009,
+    "battery": 0.007
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 5.31,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 25,
+   "frequency_hz": 109.77,
+   "what": "wing R 49 %, wing L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_S550 (z)",
+   "kinetic_energy": {
+    "wing R": 0.493,
+    "wing L": 0.493
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 5.46,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 26,
+   "frequency_hz": 120.8,
+   "what": "wing R 50 %, wing L 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB1_-62.8 (z)",
+   "kinetic_energy": {
+    "wing R": 0.501,
+    "wing L": 0.499
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 6.0,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 27,
+   "frequency_hz": 122.19,
+   "what": "wing L 48 %, wing R 48 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB1_-62.8 (z)",
+   "kinetic_energy": {
+    "wing L": 0.481,
+    "wing R": 0.479,
+    "fin": 0.015,
+    "frame": 0.01,
+    "gearbox": 0.005
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 6.07,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 28,
+   "frequency_hz": 141.16,
+   "what": "elevon R 53 %, elevon L 47 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_BM (z)",
+   "kinetic_energy": {
+    "elevon R": 0.532,
+    "elevon L": 0.466
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 7.02,
+     "in_cruise_range": true
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 4.15,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 29,
+   "frequency_hz": 141.26,
+   "what": "elevon L 53 %, elevon R 47 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_BM (z)",
+   "kinetic_energy": {
+    "elevon L": 0.533,
+    "elevon R": 0.467
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 7.02,
+     "in_cruise_range": true
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 4.15,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 30,
+   "frequency_hz": 144.77,
+   "what": "elevon R 48 %, elevon L 48 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_BM (z)",
+   "kinetic_energy": {
+    "elevon R": 0.48,
+    "elevon L": 0.479,
+    "fin": 0.02,
+    "wing R": 0.005,
+    "wing L": 0.005
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 7.2,
+     "in_cruise_range": true
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 4.26,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 31,
+   "frequency_hz": 146.35,
+   "what": "elevon R 50 %, elevon L 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_BM (z)",
+   "kinetic_energy": {
+    "elevon R": 0.5,
+    "elevon L": 0.499
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 7.27,
+     "in_cruise_range": true
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 4.3,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 32,
+   "frequency_hz": 147.45,
+   "what": "wing R 29 %, wing L 28 %, battery 17 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB2_-50.7 (z)",
+   "kinetic_energy": {
+    "wing R": 0.287,
+    "wing L": 0.284,
+    "battery": 0.168,
+    "tray": 0.09,
+    "gearbox": 0.079,
+    "frame": 0.043,
+    "GPS mast": 0.015,
+    "torsion bar": 0.014,
+    "elevon L": 0.01,
+    "elevon R": 0.009
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 7.33,
+     "in_cruise_range": true
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 4.34,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 33,
+   "frequency_hz": 160.29,
+   "what": "wing L 51 %, wing R 48 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB2_-50.7 (z)",
+   "kinetic_energy": {
+    "wing L": 0.51,
+    "wing R": 0.483
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 7.97,
+     "in_cruise_range": false
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 4.71,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 34,
+   "frequency_hz": 161.97,
+   "what": "wing R 47 %, wing L 45 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB2_-50.7 (z)",
+   "kinetic_energy": {
+    "wing R": 0.469,
+    "wing L": 0.446,
+    "battery": 0.025,
+    "tray": 0.017,
+    "gearbox": 0.017,
+    "frame": 0.009,
+    "fin": 0.007
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 8.05,
+     "in_cruise_range": false
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 4.76,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 35,
+   "frequency_hz": 168.3,
+   "what": "fin 84 %, elevon L 6 %, elevon R 6 %",
+   "main_axis": "y",
+   "largest_motion_at": "FIN_0_5 (y)",
+   "kinetic_energy": {
+    "fin": 0.838,
+    "elevon L": 0.059,
+    "elevon R": 0.058,
+    "tail hub": 0.019,
+    "wing L": 0.009,
+    "wing R": 0.009
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 8.37,
+     "in_cruise_range": false
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 4.95,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 36,
+   "frequency_hz": 194.72,
+   "what": "elevon L 50 %, elevon R 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_BT (z)",
+   "kinetic_energy": {
+    "elevon L": 0.495,
+    "elevon R": 0.495,
+    "fin": 0.009
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 9.68,
+     "in_cruise_range": false
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 5.73,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 37,
+   "frequency_hz": 196.02,
+   "what": "wing R 47 %, wing L 46 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB3_14.3 (z)",
+   "kinetic_energy": {
+    "wing R": 0.469,
+    "wing L": 0.464,
+    "elevon R": 0.031,
+    "elevon L": 0.031
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 9.74,
+     "in_cruise_range": false
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 5.77,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 38,
+   "frequency_hz": 196.94,
+   "what": "wing R 50 %, wing L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB3_14.3 (z)",
+   "kinetic_energy": {
+    "wing R": 0.496,
+    "wing L": 0.489
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 9.79,
+     "in_cruise_range": false
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 5.79,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 39,
+   "frequency_hz": 197.41,
+   "what": "elevon R 45 %, elevon L 45 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_BT (z)",
+   "kinetic_energy": {
+    "elevon R": 0.451,
+    "elevon L": 0.451,
+    "wing L": 0.038,
+    "fin": 0.027,
+    "wing R": 0.027
+   },
+   "crossings": [
+    {
+     "order": "motor 20.12 x",
+     "wing_beat_hz": 9.81,
+     "in_cruise_range": false
+    },
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 5.81,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 40,
+   "frequency_hz": 220.68,
+   "what": "wing L 50 %, wing R 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB2_0.5 (z)",
+   "kinetic_energy": {
+    "wing L": 0.504,
+    "wing R": 0.493
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 6.49,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 41,
+   "frequency_hz": 221.22,
+   "what": "wing R 50 %, wing L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB2_0.5 (z)",
+   "kinetic_energy": {
+    "wing R": 0.502,
+    "wing L": 0.491
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 6.51,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 42,
+   "frequency_hz": 239.12,
+   "what": "elevon L 49 %, elevon R 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_LM (z)",
+   "kinetic_energy": {
+    "elevon L": 0.488,
+    "elevon R": 0.488,
+    "fin": 0.019,
+    "tail hub": 0.005
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 7.03,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 43,
+   "frequency_hz": 241.89,
+   "what": "elevon R 49 %, elevon L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_LM (z)",
+   "kinetic_energy": {
+    "elevon R": 0.491,
+    "elevon L": 0.49,
+    "fin": 0.013
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 7.11,
+     "in_cruise_range": true
+    }
+   ]
+  },
+  {
+   "mode": 44,
+   "frequency_hz": 255.54,
+   "what": "elevon L 39 %, elevon R 39 %, fin 14 %",
+   "main_axis": "y",
+   "largest_motion_at": "FIN_0_5 (y)",
+   "kinetic_energy": {
+    "elevon L": 0.391,
+    "elevon R": 0.391,
+    "fin": 0.142,
+    "tail hub": 0.029,
+    "wing L": 0.019,
+    "wing R": 0.019
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 7.52,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 45,
+   "frequency_hz": 263.15,
+   "what": "elevon R 50 %, elevon L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_LM (z)",
+   "kinetic_energy": {
+    "elevon R": 0.497,
+    "elevon L": 0.493
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 7.74,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 46,
+   "frequency_hz": 263.57,
+   "what": "wing R 50 %, wing L 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_S550 (z)",
+   "kinetic_energy": {
+    "wing R": 0.497,
+    "wing L": 0.496
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 7.75,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 47,
+   "frequency_hz": 263.86,
+   "what": "elevon L 50 %, elevon R 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_LM (z)",
+   "kinetic_energy": {
+    "elevon L": 0.502,
+    "elevon R": 0.498
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 7.76,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 48,
+   "frequency_hz": 279.55,
+   "what": "wing L 43 %, wing R 43 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_S550 (z)",
+   "kinetic_energy": {
+    "wing L": 0.427,
+    "wing R": 0.426,
+    "tray": 0.031,
+    "frame": 0.026,
+    "gearbox": 0.024,
+    "GPS mast": 0.023,
+    "battery": 0.022,
+    "torsion bar": 0.02
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 8.22,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 49,
+   "frequency_hz": 294.24,
+   "what": "wing L 50 %, wing R 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB1_46.3 (z)",
+   "kinetic_energy": {
+    "wing L": 0.502,
+    "wing R": 0.498
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 8.65,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 50,
+   "frequency_hz": 295.12,
+   "what": "wing R 49 %, wing L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB1_46.3 (z)",
+   "kinetic_energy": {
+    "wing R": 0.493,
+    "wing L": 0.489
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 8.68,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 51,
+   "frequency_hz": 310.6,
+   "what": "wing R 50 %, wing L 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB4_4.7 (z)",
+   "kinetic_energy": {
+    "wing R": 0.501,
+    "wing L": 0.499
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 9.14,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 52,
+   "frequency_hz": 310.72,
+   "what": "wing L 50 %, wing R 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB4_4.7 (z)",
+   "kinetic_energy": {
+    "wing L": 0.5,
+    "wing R": 0.498
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 9.14,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 53,
+   "frequency_hz": 313.28,
+   "what": "wing L 46 %, wing R 46 %",
+   "main_axis": "x",
+   "largest_motion_at": "WL_S550 (x)",
+   "kinetic_energy": {
+    "wing L": 0.459,
+    "wing R": 0.457,
+    "frame": 0.027,
+    "gearbox": 0.022,
+    "battery": 0.017,
+    "tray": 0.01
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 9.21,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 54,
+   "frequency_hz": 325.49,
+   "what": "elevon R 48 %, elevon L 47 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_BM (z)",
+   "kinetic_energy": {
+    "elevon R": 0.48,
+    "elevon L": 0.475,
+    "fin": 0.023,
+    "tail hub": 0.023
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 9.57,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 55,
+   "frequency_hz": 326.46,
+   "what": "elevon L 50 %, elevon R 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_BM (z)",
+   "kinetic_energy": {
+    "elevon L": 0.503,
+    "elevon R": 0.497
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 9.6,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 56,
+   "frequency_hz": 336.46,
+   "what": "fin 26 %, elevon L 25 %, elevon R 25 %",
+   "main_axis": "y",
+   "largest_motion_at": "FIN_6_1 (y)",
+   "kinetic_energy": {
+    "fin": 0.261,
+    "elevon L": 0.249,
+    "elevon R": 0.249,
+    "tail hub": 0.24
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 9.9,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 57,
+   "frequency_hz": 348.11,
+   "what": "wing R 43 %, wing L 43 %, torsion bar 6 %",
+   "main_axis": "x",
+   "largest_motion_at": "WR_S550 (x)",
+   "kinetic_energy": {
+    "wing R": 0.427,
+    "wing L": 0.426,
+    "torsion bar": 0.06,
+    "frame": 0.032,
+    "tray": 0.013,
+    "battery": 0.01,
+    "tail hub": 0.009,
+    "gearbox": 0.009,
+    "elevon R": 0.006,
+    "elevon L": 0.006
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 10.24,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 58,
+   "frequency_hz": 351.51,
+   "what": "torsion bar 100 %",
+   "main_axis": "z",
+   "largest_motion_at": "BARR_mid (z)",
+   "kinetic_energy": {
+    "torsion bar": 0.999
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 10.34,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 59,
+   "frequency_hz": 352.64,
+   "what": "torsion bar 90 %",
+   "main_axis": "x",
+   "largest_motion_at": "WR_S550 (x)",
+   "kinetic_energy": {
+    "torsion bar": 0.904,
+    "wing L": 0.029,
+    "wing R": 0.029,
+    "GPS mast": 0.019,
+    "frame": 0.009
+   },
+   "crossings": [
+    {
+     "order": "gear mesh 34 x",
+     "wing_beat_hz": 10.37,
+     "in_cruise_range": false
+    }
+   ]
+  },
+  {
+   "mode": 60,
+   "frequency_hz": 359.11,
+   "what": "torsion bar 62 %, frame 10 %, battery 8 %",
+   "main_axis": "z",
+   "largest_motion_at": "BARL_mid (z)",
+   "kinetic_energy": {
+    "torsion bar": 0.623,
+    "frame": 0.101,
+    "battery": 0.078,
+    "gearbox": 0.076,
+    "tail hub": 0.046,
+    "tray": 0.017,
+    "wing R": 0.012,
+    "fin": 0.012,
+    "wing L": 0.012,
+    "elevon R": 0.01,
+    "elevon L": 0.009
+   },
+   "crossings": []
+  },
+  {
+   "mode": 61,
+   "frequency_hz": 391.72,
+   "what": "elevon R 50 %, elevon L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_BT (z)",
+   "kinetic_energy": {
+    "elevon R": 0.499,
+    "elevon L": 0.493,
+    "torsion bar": 0.006
+   },
+   "crossings": []
+  },
+  {
+   "mode": 62,
+   "frequency_hz": 392.26,
+   "what": "elevon L 49 %, elevon R 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_BT (z)",
+   "kinetic_energy": {
+    "elevon L": 0.494,
+    "elevon R": 0.491,
+    "fin": 0.005
+   },
+   "crossings": []
+  },
+  {
+   "mode": 63,
+   "frequency_hz": 392.66,
+   "what": "torsion bar 60 %, GPS mast 23 %, frame 9 %",
+   "main_axis": "z",
+   "largest_motion_at": "BARR_mid (z)",
+   "kinetic_energy": {
+    "torsion bar": 0.604,
+    "GPS mast": 0.234,
+    "frame": 0.093,
+    "tray": 0.02,
+    "battery": 0.02,
+    "wing R": 0.008,
+    "wing L": 0.008,
+    "elevon L": 0.005
+   },
+   "crossings": []
+  },
+  {
+   "mode": 64,
+   "frequency_hz": 400.12,
+   "what": "torsion bar 79 %, frame 9 %",
+   "main_axis": "y",
+   "largest_motion_at": "BARL_mid (y)",
+   "kinetic_energy": {
+    "torsion bar": 0.79,
+    "frame": 0.094,
+    "battery": 0.025,
+    "wing R": 0.023,
+    "wing L": 0.022,
+    "tray": 0.017,
+    "gearbox": 0.012,
+    "tail hub": 0.007
+   },
+   "crossings": []
+  },
+  {
+   "mode": 65,
+   "frequency_hz": 404.19,
+   "what": "torsion bar 81 %, GPS mast 12 %",
+   "main_axis": "y",
+   "largest_motion_at": "BARL_mid (y)",
+   "kinetic_energy": {
+    "torsion bar": 0.814,
+    "GPS mast": 0.118,
+    "wing L": 0.03,
+    "frame": 0.014,
+    "wing R": 0.012
+   },
+   "crossings": []
+  },
+  {
+   "mode": 66,
+   "frequency_hz": 404.63,
+   "what": "torsion bar 40 %, frame 27 %, wing R 9 %",
+   "main_axis": "y",
+   "largest_motion_at": "BARR_mid (y)",
+   "kinetic_energy": {
+    "torsion bar": 0.398,
+    "frame": 0.27,
+    "wing R": 0.092,
+    "wing L": 0.069,
+    "battery": 0.061,
+    "tray": 0.047,
+    "gearbox": 0.03,
+    "GPS mast": 0.015,
+    "tail hub": 0.008
+   },
+   "crossings": []
+  },
+  {
+   "mode": 67,
+   "frequency_hz": 407.71,
+   "what": "wing R 50 %, wing L 44 %, torsion bar 5 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB4_37.1 (z)",
+   "kinetic_energy": {
+    "wing R": 0.503,
+    "wing L": 0.439,
+    "torsion bar": 0.046,
+    "frame": 0.007
+   },
+   "crossings": []
+  },
+  {
+   "mode": 68,
+   "frequency_hz": 408.09,
+   "what": "wing L 53 %, wing R 46 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB4_37.1 (z)",
+   "kinetic_energy": {
+    "wing L": 0.527,
+    "wing R": 0.463,
+    "frame": 0.006
+   },
+   "crossings": []
+  },
+  {
+   "mode": 69,
+   "frequency_hz": 415.03,
+   "what": "torsion bar 31 %, wing L 21 %, wing R 20 %",
+   "main_axis": "y",
+   "largest_motion_at": "BARR_mid (y)",
+   "kinetic_energy": {
+    "torsion bar": 0.312,
+    "wing L": 0.212,
+    "wing R": 0.2,
+    "GPS mast": 0.115,
+    "frame": 0.097,
+    "battery": 0.023,
+    "gearbox": 0.02,
+    "tray": 0.017
+   },
+   "crossings": []
+  },
+  {
+   "mode": 70,
+   "frequency_hz": 422.95,
+   "what": "wing R 50 %, wing L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB4_37.1 (z)",
+   "kinetic_energy": {
+    "wing R": 0.504,
+    "wing L": 0.489
+   },
+   "crossings": []
+  },
+  {
+   "mode": 71,
+   "frequency_hz": 425.31,
+   "what": "wing R 37 %, wing L 37 %, GPS mast 14 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB4_37.1 (z)",
+   "kinetic_energy": {
+    "wing R": 0.37,
+    "wing L": 0.369,
+    "GPS mast": 0.143,
+    "torsion bar": 0.081,
+    "gearbox": 0.015,
+    "frame": 0.013
+   },
+   "crossings": []
+  },
+  {
+   "mode": 72,
+   "frequency_hz": 428.91,
+   "what": "frame 29 %, GPS mast 20 %, wing L 14 %",
+   "main_axis": "y",
+   "largest_motion_at": "CF_L (y)",
+   "kinetic_energy": {
+    "frame": 0.291,
+    "GPS mast": 0.203,
+    "wing L": 0.137,
+    "wing R": 0.117,
+    "tray": 0.086,
+    "battery": 0.084,
+    "torsion bar": 0.044,
+    "gearbox": 0.035
+   },
+   "crossings": []
+  },
+  {
+   "mode": 73,
+   "frequency_hz": 434.51,
+   "what": "elevon R 49 %, elevon L 49 %",
+   "main_axis": "y",
+   "largest_motion_at": "ER_B (y)",
+   "kinetic_energy": {
+    "elevon R": 0.487,
+    "elevon L": 0.487,
+    "wing L": 0.01,
+    "wing R": 0.008
+   },
+   "crossings": []
+  },
+  {
+   "mode": 74,
+   "frequency_hz": 435.48,
+   "what": "wing R 50 %, wing L 48 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB2_0.5 (z)",
+   "kinetic_energy": {
+    "wing R": 0.5,
+    "wing L": 0.485,
+    "elevon R": 0.006,
+    "elevon L": 0.006
+   },
+   "crossings": []
+  },
+  {
+   "mode": 75,
+   "frequency_hz": 438.2,
+   "what": "wing L 46 %, wing R 45 %, frame 5 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB2_0.5 (z)",
+   "kinetic_energy": {
+    "wing L": 0.456,
+    "wing R": 0.447,
+    "frame": 0.049,
+    "battery": 0.015,
+    "torsion bar": 0.014,
+    "tray": 0.01,
+    "gearbox": 0.008
+   },
+   "crossings": []
+  },
+  {
+   "mode": 76,
+   "frequency_hz": 456.89,
+   "what": "GPS mast 46 %, frame 19 %, battery 9 %",
+   "main_axis": "z",
+   "largest_motion_at": "C_GPS (z)",
+   "kinetic_energy": {
+    "GPS mast": 0.461,
+    "frame": 0.185,
+    "battery": 0.09,
+    "torsion bar": 0.07,
+    "wing L": 0.056,
+    "wing R": 0.056,
+    "tail hub": 0.034,
+    "tray": 0.02,
+    "fin": 0.009,
+    "elevon L": 0.008,
+    "elevon R": 0.008
+   },
+   "crossings": []
+  },
+  {
+   "mode": 77,
+   "frequency_hz": 459.47,
+   "what": "wing L 29 %, wing R 28 %, GPS mast 15 %",
+   "main_axis": "x",
+   "largest_motion_at": "WR_S187 (x)",
+   "kinetic_energy": {
+    "wing L": 0.287,
+    "wing R": 0.284,
+    "GPS mast": 0.15,
+    "frame": 0.132,
+    "torsion bar": 0.037,
+    "tail hub": 0.032,
+    "gearbox": 0.023,
+    "battery": 0.021,
+    "elevon R": 0.012,
+    "elevon L": 0.012,
+    "tray": 0.006,
+    "fin": 0.006
+   },
+   "crossings": []
+  },
+  {
+   "mode": 78,
+   "frequency_hz": 462.3,
+   "what": "wing R 50 %, wing L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_R20 (z)",
+   "kinetic_energy": {
+    "wing R": 0.496,
+    "wing L": 0.486,
+    "frame": 0.008
+   },
+   "crossings": []
+  },
+  {
+   "mode": 79,
+   "frequency_hz": 468.98,
+   "what": "wing L 45 %, wing R 45 %, frame 4 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_R20 (z)",
+   "kinetic_energy": {
+    "wing L": 0.454,
+    "wing R": 0.447,
+    "frame": 0.041,
+    "gearbox": 0.015,
+    "battery": 0.014,
+    "torsion bar": 0.012,
+    "tray": 0.01,
+    "GPS mast": 0.005
+   },
+   "crossings": []
+  },
+  {
+   "mode": 80,
+   "frequency_hz": 483.28,
+   "what": "wing R 50 %, wing L 49 %",
+   "main_axis": "y",
+   "largest_motion_at": "WR_RIB2_50.3 (y)",
+   "kinetic_energy": {
+    "wing R": 0.5,
+    "wing L": 0.495
+   },
+   "crossings": []
+  },
+  {
+   "mode": 81,
+   "frequency_hz": 485.2,
+   "what": "wing L 49 %, wing R 49 %",
+   "main_axis": "x",
+   "largest_motion_at": "WL_RIB2_50.3 (x)",
+   "kinetic_energy": {
+    "wing L": 0.492,
+    "wing R": 0.487
+   },
+   "crossings": []
+  },
+  {
+   "mode": 82,
+   "frequency_hz": 491.52,
+   "what": "elevon L 50 %, elevon R 50 %",
+   "main_axis": "y",
+   "largest_motion_at": "ER_C (x)",
+   "kinetic_energy": {
+    "elevon L": 0.5,
+    "elevon R": 0.5
+   },
+   "crossings": []
+  },
+  {
+   "mode": 83,
+   "frequency_hz": 491.97,
+   "what": "elevon R 50 %, elevon L 50 %",
+   "main_axis": "y",
+   "largest_motion_at": "ER_B (y)",
+   "kinetic_energy": {
+    "elevon R": 0.5,
+    "elevon L": 0.5
+   },
+   "crossings": []
+  },
+  {
+   "mode": 84,
+   "frequency_hz": 502.63,
+   "what": "fin 84 %, tail hub 6 %, elevon R 5 %",
+   "main_axis": "y",
+   "largest_motion_at": "FIN_2_5 (y)",
+   "kinetic_energy": {
+    "fin": 0.837,
+    "tail hub": 0.065,
+    "elevon R": 0.049,
+    "elevon L": 0.049
+   },
+   "crossings": []
+  },
+  {
+   "mode": 85,
+   "frequency_hz": 515.02,
+   "what": "elevon L 50 %, elevon R 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_BT (z)",
+   "kinetic_energy": {
+    "elevon L": 0.504,
+    "elevon R": 0.493
+   },
+   "crossings": []
+  },
+  {
+   "mode": 86,
+   "frequency_hz": 515.07,
+   "what": "elevon R 50 %, elevon L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_BT (z)",
+   "kinetic_energy": {
+    "elevon R": 0.505,
+    "elevon L": 0.493
+   },
+   "crossings": []
+  },
+  {
+   "mode": 87,
+   "frequency_hz": 521.97,
+   "what": "frame 43 %, GPS mast 10 %, battery 9 %",
+   "main_axis": "z",
+   "largest_motion_at": "CF_R (y)",
+   "kinetic_energy": {
+    "frame": 0.432,
+    "GPS mast": 0.104,
+    "battery": 0.094,
+    "gearbox": 0.09,
+    "tray": 0.063,
+    "torsion bar": 0.062,
+    "tail hub": 0.052,
+    "wing R": 0.028,
+    "elevon L": 0.02,
+    "wing L": 0.02,
+    "elevon R": 0.019,
+    "fin": 0.016
+   },
+   "crossings": []
+  },
+  {
+   "mode": 88,
+   "frequency_hz": 532.48,
+   "what": "wing L 50 %, wing R 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB3_57.1 (z)",
+   "kinetic_energy": {
+    "wing L": 0.505,
+    "wing R": 0.494
+   },
+   "crossings": []
+  },
+  {
+   "mode": 89,
+   "frequency_hz": 532.91,
+   "what": "wing R 50 %, wing L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB3_57.1 (z)",
+   "kinetic_energy": {
+    "wing R": 0.5,
+    "wing L": 0.49
+   },
+   "crossings": []
+  },
+  {
+   "mode": 90,
+   "frequency_hz": 550.79,
+   "what": "fin 92 %",
+   "main_axis": "y",
+   "largest_motion_at": "FIN_0_5 (y)",
+   "kinetic_energy": {
+    "fin": 0.925,
+    "elevon R": 0.026,
+    "elevon L": 0.025,
+    "tail hub": 0.016
+   },
+   "crossings": []
+  },
+  {
+   "mode": 91,
+   "frequency_hz": 557.94,
+   "what": "frame 29 %, tray 24 %, wing L 19 %",
+   "main_axis": "y",
+   "largest_motion_at": "CF_L (y)",
+   "kinetic_energy": {
+    "frame": 0.286,
+    "tray": 0.238,
+    "wing L": 0.186,
+    "wing R": 0.186,
+    "tail hub": 0.041,
+    "gearbox": 0.017,
+    "GPS mast": 0.012,
+    "fin": 0.012,
+    "elevon R": 0.009,
+    "elevon L": 0.007
+   },
+   "crossings": []
+  },
+  {
+   "mode": 92,
+   "frequency_hz": 569.28,
+   "what": "wing R 52 %, wing L 48 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB2_50.3 (z)",
+   "kinetic_energy": {
+    "wing R": 0.519,
+    "wing L": 0.48
+   },
+   "crossings": []
+  },
+  {
+   "mode": 93,
+   "frequency_hz": 569.36,
+   "what": "wing L 52 %, wing R 48 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB2_50.3 (z)",
+   "kinetic_energy": {
+    "wing L": 0.519,
+    "wing R": 0.48
+   },
+   "crossings": []
+  },
+  {
+   "mode": 94,
+   "frequency_hz": 575.09,
+   "what": "wing L 49 %, wing R 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_S445 (z)",
+   "kinetic_energy": {
+    "wing L": 0.495,
+    "wing R": 0.488
+   },
+   "crossings": []
+  },
+  {
+   "mode": 95,
+   "frequency_hz": 584.54,
+   "what": "elevon L 50 %, elevon R 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_S2 (z)",
+   "kinetic_energy": {
+    "elevon L": 0.5,
+    "elevon R": 0.485
+   },
+   "crossings": []
+  },
+  {
+   "mode": 96,
+   "frequency_hz": 585.25,
+   "what": "elevon R 50 %, elevon L 49 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_S2 (z)",
+   "kinetic_energy": {
+    "elevon R": 0.499,
+    "elevon L": 0.486,
+    "fin": 0.008
+   },
+   "crossings": []
+  },
+  {
+   "mode": 97,
+   "frequency_hz": 593.9,
+   "what": "wing R 46 %, wing L 44 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_S497 (z)",
+   "kinetic_energy": {
+    "wing R": 0.462,
+    "wing L": 0.436,
+    "frame": 0.04,
+    "gearbox": 0.018,
+    "battery": 0.011,
+    "tail hub": 0.009,
+    "tray": 0.009
+   },
+   "crossings": []
+  },
+  {
+   "mode": 98,
+   "frequency_hz": 596.03,
+   "what": "wing L 54 %, wing R 45 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_R-67 (z)",
+   "kinetic_energy": {
+    "wing L": 0.543,
+    "wing R": 0.45
+   },
+   "crossings": []
+  },
+  {
+   "mode": 99,
+   "frequency_hz": 596.69,
+   "what": "wing R 49 %, wing L 44 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_S497 (z)",
+   "kinetic_energy": {
+    "wing R": 0.494,
+    "wing L": 0.437,
+    "frame": 0.027,
+    "gearbox": 0.013,
+    "battery": 0.009,
+    "tray": 0.007
+   },
+   "crossings": []
+  },
+  {
+   "mode": 100,
+   "frequency_hz": 598.54,
+   "what": "wing R 69 %, wing L 31 %",
+   "main_axis": "x",
+   "largest_motion_at": "WR_RIB2_50.3 (y)",
+   "kinetic_energy": {
+    "wing R": 0.689,
+    "wing L": 0.309
+   },
+   "crossings": []
+  },
+  {
+   "mode": 101,
+   "frequency_hz": 598.6,
+   "what": "wing L 68 %, wing R 31 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB2_50.3 (y)",
+   "kinetic_energy": {
+    "wing L": 0.684,
+    "wing R": 0.311
+   },
+   "crossings": []
+  },
+  {
+   "mode": 102,
+   "frequency_hz": 614.63,
+   "what": "elevon L 52 %, elevon R 43 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_S2 (z)",
+   "kinetic_energy": {
+    "elevon L": 0.518,
+    "elevon R": 0.435,
+    "battery": 0.011,
+    "frame": 0.011,
+    "tray": 0.006,
+    "wing R": 0.005
+   },
+   "crossings": []
+  },
+  {
+   "mode": 103,
+   "frequency_hz": 618.41,
+   "what": "elevon R 49 %, elevon L 38 %, tray 6 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_S2 (z)",
+   "kinetic_energy": {
+    "elevon R": 0.488,
+    "elevon L": 0.379,
+    "tray": 0.058,
+    "fin": 0.038,
+    "tail hub": 0.016,
+    "wing R": 0.006,
+    "wing L": 0.006
+   },
+   "crossings": []
+  },
+  {
+   "mode": 104,
+   "frequency_hz": 621.39,
+   "what": "elevon L 61 %, elevon R 39 %",
+   "main_axis": "z",
+   "largest_motion_at": "EL_LM (z)",
+   "kinetic_energy": {
+    "elevon L": 0.605,
+    "elevon R": 0.393
+   },
+   "crossings": []
+  },
+  {
+   "mode": 105,
+   "frequency_hz": 621.51,
+   "what": "elevon R 60 %, elevon L 38 %",
+   "main_axis": "z",
+   "largest_motion_at": "ER_LM (z)",
+   "kinetic_energy": {
+    "elevon R": 0.597,
+    "elevon L": 0.383,
+    "tray": 0.01
+   },
+   "crossings": []
+  },
+  {
+   "mode": 106,
+   "frequency_hz": 628.66,
+   "what": "tray 55 %, wing R 8 %, wing L 8 %",
+   "main_axis": "y",
+   "largest_motion_at": "C_BEC (z)",
+   "kinetic_energy": {
+    "tray": 0.547,
+    "wing R": 0.082,
+    "wing L": 0.075,
+    "elevon L": 0.073,
+    "frame": 0.068,
+    "elevon R": 0.04,
+    "tail hub": 0.039,
+    "battery": 0.036,
+    "gearbox": 0.024,
+    "fin": 0.012
+   },
+   "crossings": []
+  },
+  {
+   "mode": 107,
+   "frequency_hz": 635.43,
+   "what": "fin 96 %",
+   "main_axis": "y",
+   "largest_motion_at": "FIN_0_0 (y)",
+   "kinetic_energy": {
+    "fin": 0.957,
+    "tray": 0.012,
+    "elevon R": 0.01,
+    "elevon L": 0.008
+   },
+   "crossings": []
+  },
+  {
+   "mode": 108,
+   "frequency_hz": 678.24,
+   "what": "wing L 49 %, wing R 48 %",
+   "main_axis": "z",
+   "largest_motion_at": "WL_RIB3_57.1 (z)",
+   "kinetic_energy": {
+    "wing L": 0.488,
+    "wing R": 0.484,
+    "battery": 0.008,
+    "frame": 0.005
+   },
+   "crossings": []
+  },
+  {
+   "mode": 109,
+   "frequency_hz": 678.6,
+   "what": "wing R 50 %, wing L 50 %",
+   "main_axis": "z",
+   "largest_motion_at": "WR_RIB3_57.1 (z)",
+   "kinetic_energy": {
+    "wing R": 0.502,
+    "wing L": 0.498
+   },
+   "crossings": []
+  },
+  {
+   "mode": 110,
+   "frequency_hz": 689.93,
+   "what": "battery 29 %, frame 18 %, tray 15 %",
+   "main_axis": "z",
+   "largest_motion_at": "C_GPS (x)",
+   "kinetic_energy": {
+    "battery": 0.289,
+    "frame": 0.175,
+    "tray": 0.151,
+    "GPS mast": 0.101,
+    "gearbox": 0.08,
+    "torsion bar": 0.079,
+    "wing L": 0.034,
+    "tail hub": 0.032,
+    "wing R": 0.028,
+    "elevon R": 0.013,
+    "elevon L": 0.012,
+    "fin": 0.006
+   },
+   "crossings": []
+  }
+ ]
+}

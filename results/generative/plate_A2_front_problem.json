@@ -1,0 +1,269 @@
+{
+ "title": "A2 front bulkhead (motor mount, intermediate, rocker bearings), CFRP 1.5 mm",
+ "outline": [
+  [
+   -20,
+   -20
+  ],
+  [
+   20,
+   -20
+  ],
+  [
+   20,
+   36
+  ],
+  [
+   -20,
+   36
+  ]
+ ],
+ "holes": [
+  {
+   "name": "RockerL",
+   "y": 8.5,
+   "z": 26.0,
+   "d": 10,
+   "ring": 1.8
+  },
+  {
+   "name": "RockerR",
+   "y": -8.5,
+   "z": 26.0,
+   "d": 10,
+   "ring": 1.8
+  },
+  {
+   "name": "Idler",
+   "y": -3.0,
+   "z": -9.526,
+   "d": 6,
+   "ring": 1.8
+  },
+  {
+   "name": "MotorBoss",
+   "y": 0,
+   "z": 1.627,
+   "d": 7,
+   "ring": 1.2
+  },
+  {
+   "name": "Mount",
+   "y": 0,
+   "z": -16,
+   "d": 2.2,
+   "ring": 2.0
+  },
+  {
+   "name": "MotorM1",
+   "y": 5.657,
+   "z": 7.284,
+   "d": 2.2,
+   "ring": 1.4
+  },
+  {
+   "name": "MotorM2",
+   "y": -5.657,
+   "z": 7.284,
+   "d": 2.2,
+   "ring": 1.4
+  },
+  {
+   "name": "MotorM3",
+   "y": -5.657,
+   "z": -4.03,
+   "d": 2.2,
+   "ring": 1.4
+  },
+  {
+   "name": "MotorM4",
+   "y": 5.657,
+   "z": -4.03,
+   "d": 2.2,
+   "ring": 1.4
+  },
+  {
+   "name": "TieL",
+   "y": 15.0,
+   "z": -16.0,
+   "d": 2.2,
+   "ring": 1.8
+  },
+  {
+   "name": "TieR",
+   "y": -15.0,
+   "z": -16.0,
+   "d": 2.2,
+   "ring": 1.8
+  },
+  {
+   "name": "TieTop",
+   "y": 0.0,
+   "z": 31.0,
+   "d": 2.2,
+   "ring": 1.8
+  }
+ ],
+ "supports": [
+  "TieL",
+  "TieR",
+  "TieTop",
+  "Mount"
+ ],
+ "load_cases": [
+  {
+   "name": "rod 45 deg, +90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "RockerL",
+     "fy": 12.92,
+     "fz": 12.92
+    },
+    {
+     "hole": "RockerR",
+     "fy": -12.92,
+     "fz": 12.92
+    },
+    {
+     "hole": "RockerL",
+     "fy": 0.0,
+     "fz": 16.0
+    },
+    {
+     "hole": "RockerR",
+     "fy": 0.0,
+     "fz": 16.0
+    },
+    {
+     "hole": "Idler",
+     "fy": -20.0,
+     "fz": 30.0
+    },
+    {
+     "hole": "MotorBoss",
+     "fy": 20.0,
+     "fz": -10.0
+    }
+   ]
+  },
+  {
+   "name": "rod 45 deg, -90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "RockerL",
+     "fy": -12.92,
+     "fz": -12.92
+    },
+    {
+     "hole": "RockerR",
+     "fy": 12.92,
+     "fz": -12.92
+    },
+    {
+     "hole": "RockerL",
+     "fy": 0.0,
+     "fz": 16.0
+    },
+    {
+     "hole": "RockerR",
+     "fy": 0.0,
+     "fz": 16.0
+    },
+    {
+     "hole": "Idler",
+     "fy": -20.0,
+     "fz": 30.0
+    },
+    {
+     "hole": "MotorBoss",
+     "fy": 20.0,
+     "fz": -10.0
+    }
+   ]
+  },
+  {
+   "name": "rod 75 deg, +90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "RockerL",
+     "fy": 4.73,
+     "fz": 17.65
+    },
+    {
+     "hole": "RockerR",
+     "fy": -4.73,
+     "fz": 17.65
+    },
+    {
+     "hole": "RockerL",
+     "fy": 0.0,
+     "fz": 16.0
+    },
+    {
+     "hole": "RockerR",
+     "fy": 0.0,
+     "fz": 16.0
+    },
+    {
+     "hole": "Idler",
+     "fy": -20.0,
+     "fz": 30.0
+    },
+    {
+     "hole": "MotorBoss",
+     "fy": 20.0,
+     "fz": -10.0
+    }
+   ]
+  },
+  {
+   "name": "rod 75 deg, -90 N",
+   "weight": 1.0,
+   "forces": [
+    {
+     "hole": "RockerL",
+     "fy": -4.73,
+     "fz": -17.65
+    },
+    {
+     "hole": "RockerR",
+     "fy": 4.73,
+     "fz": -17.65
+    },
+    {
+     "hole": "RockerL",
+     "fy": 0.0,
+     "fz": 16.0
+    },
+    {
+     "hole": "RockerR",
+     "fy": 0.0,
+     "fz": 16.0
+    },
+    {
+     "hole": "Idler",
+     "fy": -20.0,
+     "fz": 30.0
+    },
+    {
+     "hole": "MotorBoss",
+     "fy": 20.0,
+     "fz": -10.0
+    }
+   ]
+  }
+ ],
+ "element": 0.5,
+ "volume_fraction": 0.3,
+ "filter_radius": 1.5,
+ "penalty": 3,
+ "iterations": 70,
+ "rim": 0,
+ "material_outline": true,
+ "close_radius": 1.2,
+ "open_radius": 0.6,
+ "min_pocket_area": 10
+}

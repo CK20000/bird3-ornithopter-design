@@ -1,0 +1,91 @@
+{
+ "_doc": "Tail pushrod guide tube centreline (left side; the right side is the mirror y -> -y), layout frame mm. Clamped cubic B-spline in the plane z = z.  Written by tools/route_tail_pushrods.py.",
+ "z": 16.5,
+ "degree": 3,
+ "poles_xy": [
+  [
+   3.0,
+   14.3
+  ],
+  [
+   -4.4395,
+   14.3
+  ],
+  [
+   -18.0,
+   20.9469
+  ],
+  [
+   -45.0,
+   25.2735
+  ],
+  [
+   -75.0,
+   18.7693
+  ],
+  [
+   -100.0,
+   13.3491
+  ],
+  [
+   -115.0,
+   10.097
+  ],
+  [
+   -123.2884,
+   8.3
+  ],
+  [
+   -129.7,
+   8.3
+  ]
+ ],
+ "knots": [
+  0.0,
+  0.166667,
+  0.333333,
+  0.5,
+  0.666667,
+  0.833333,
+  1.0
+ ],
+ "mults": [
+  4,
+  1,
+  1,
+  1,
+  1,
+  1,
+  4
+ ],
+ "min_clearance_centreline_mm": 6.36,
+ "min_bend_radius_mm": 25.0,
+ "length_mm": 135.4,
+ "total_turning_deg": 63.1,
+ "nearest_obstacles": {
+  "KitConnector_TAIL": {
+   "clearance_mm": 6.36,
+   "x": -129.7
+  },
+  "KitServoTray": {
+   "clearance_mm": 6.38,
+   "x": 1.1
+  },
+  "KitRod_ST_L_AN_L": {
+   "clearance_mm": 7.09,
+   "x": -23.7
+  },
+  "KitRod_C71_B_TAIL": {
+   "clearance_mm": 7.6,
+   "x": -125.6
+  },
+  "KitConnector_AN_L": {
+   "clearance_mm": 7.7,
+   "x": -73.0
+  },
+  "KitRod_AN_L_TAIL": {
+   "clearance_mm": 7.97,
+   "x": -123.3
+  }
+ }
+}

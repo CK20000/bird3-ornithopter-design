@@ -1,0 +1,1316 @@
+{
+ "sockets": {
+  "RB_T": {
+   "sleeves": 3,
+   "merged": [],
+   "lengths": [
+    9.1,
+    9.1,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 7,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 19,
+    "kept": false,
+    "left": [],
+    "why": "too many"
+   },
+   "bleed": [
+    [
+     -0.671,
+     0.518,
+     0.53
+    ],
+    [
+     -0.671,
+     -0.518,
+     0.53
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ]
+   ],
+   "imprints": {
+    "internal_edges": 1,
+    "left": 0
+   }
+  },
+  "CF_T": {
+   "sleeves": 3,
+   "merged": [],
+   "lengths": [
+    9.1,
+    9.1,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 6,
+   "radius": 1.0,
+   "left": [],
+   "seconds": 1.1,
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 28,
+    "kept": false,
+    "left": [],
+    "why": "too many"
+   },
+   "bleed": [
+    [
+     0.465,
+     0.759,
+     0.456
+    ],
+    [
+     0.465,
+     -0.759,
+     0.456
+    ],
+    [
+     0.0,
+     0.0,
+     1.0
+    ],
+    [
+     0.268,
+     0.0,
+     0.963
+    ],
+    [
+     -0.004,
+     -0.525,
+     0.851
+    ],
+    [
+     0.268,
+     0.0,
+     0.963
+    ],
+    [
+     -0.004,
+     0.525,
+     0.851
+    ]
+   ],
+   "imprints": {
+    "internal_edges": 1,
+    "left": 0
+   }
+  },
+  "FY_L": {
+   "sleeves": 2,
+   "merged": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lengths": [
+    13.26,
+    13.26
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 0,
+   "radius": null,
+   "left": [],
+   "clean": true,
+   "cached": true
+  },
+  "FY_R": {
+   "sleeves": 2,
+   "merged": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lengths": [
+    13.26,
+    13.26
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 0,
+   "radius": null,
+   "left": [],
+   "clean": true,
+   "cached": true
+  },
+  "TE_L": {
+   "sleeves": 3,
+   "merged": [],
+   "lengths": [
+    9.1,
+    10.07,
+    13.07
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 9,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 11,
+    "radius": 0.4,
+    "left": [
+     [
+      3.66,
+      75.2
+     ],
+     [
+      3.07,
+      33.7
+     ]
+    ],
+    "seconds": 8.9,
+    "kept": false
+   },
+   "bleed": [
+    [
+     -0.117,
+     0.25,
+     -0.961
+    ],
+    [
+     0.641,
+     0.759,
+     0.118
+    ],
+    [
+     0.717,
+     0.426,
+     -0.552
+    ]
+   ],
+   "imprints": {
+    "internal_edges": 2,
+    "left": 0
+   }
+  },
+  "TE_R": {
+   "sleeves": 3,
+   "merged": [],
+   "lengths": [
+    9.1,
+    10.07,
+    13.07
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 9,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 11,
+    "radius": 0.4,
+    "left": [
+     [
+      3.66,
+      75.2
+     ],
+     [
+      3.07,
+      33.7
+     ]
+    ],
+    "seconds": 8.9,
+    "kept": false
+   },
+   "bleed": [
+    [
+     -0.117,
+     -0.25,
+     -0.961
+    ],
+    [
+     0.641,
+     -0.759,
+     0.118
+    ],
+    [
+     0.717,
+     -0.426,
+     -0.552
+    ]
+   ],
+   "imprints": {
+    "internal_edges": 2,
+    "left": 0
+   },
+   "mirrored_from": "TE_L"
+  },
+  "S1_L": {
+   "sleeves": 1,
+   "merged": [],
+   "lengths": [
+    11.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 0,
+   "radius": null,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 3,
+    "radius": 0.8,
+    "left": []
+   },
+   "bleed": [
+    [
+     -0.707,
+     0.707,
+     0.0
+    ]
+   ]
+  },
+  "S2_L": {
+   "sleeves": 2,
+   "merged": [],
+   "lengths": [
+    11.6,
+    11.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 2,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 9,
+    "radius": 0.8,
+    "left": []
+   },
+   "bleed": [
+    [
+     0.707,
+     0.707,
+     0.0
+    ],
+    [
+     -0.723,
+     0.69,
+     0.0
+    ]
+   ]
+  },
+  "AN_L": {
+   "sleeves": 3,
+   "merged": [],
+   "lengths": [
+    9.1,
+    9.1,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 6,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 14,
+    "radius": 0.8,
+    "left": [
+     [
+      2.7,
+      43.2
+     ],
+     [
+      1.15,
+      135.0
+     ],
+     [
+      3.81,
+      43.0
+     ],
+     [
+      0.29,
+      90.0
+     ],
+     [
+      3.57,
+      53.0
+     ],
+     [
+      0.18,
+      17.6
+     ],
+     [
+      0.57,
+      19.7
+     ],
+     [
+      0.22,
+      17.4
+     ],
+     [
+      4.04,
+      63.5
+     ],
+     [
+      4.83,
+      56.8
+     ],
+     [
+      4.54,
+      47.5
+     ],
+     [
+      0.04,
+      69.4
+     ],
+     [
+      0.07,
+      69.3
+     ]
+    ],
+    "seconds": 6.7,
+    "kept": false
+   },
+   "bleed": [
+    [
+     0.031,
+     0.982,
+     0.189
+    ],
+    [
+     -0.701,
+     0.671,
+     -0.242
+    ],
+    [
+     -0.186,
+     0.651,
+     0.736
+    ],
+    [
+     0.182,
+     0.174,
+     0.968
+    ]
+   ]
+  },
+  "LE_L": {
+   "sleeves": 1,
+   "merged": [],
+   "lengths": [
+    11.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 0,
+   "radius": null,
+   "left": [],
+   "clean": true,
+   "cached": true
+  },
+  "S1_R": {
+   "sleeves": 1,
+   "merged": [],
+   "lengths": [
+    11.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 0,
+   "radius": null,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 3,
+    "radius": 0.8,
+    "left": []
+   },
+   "bleed": [
+    [
+     -0.707,
+     -0.707,
+     0.0
+    ]
+   ],
+   "mirrored_from": "S1_L"
+  },
+  "S2_R": {
+   "sleeves": 2,
+   "merged": [],
+   "lengths": [
+    11.6,
+    11.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 2,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 9,
+    "radius": 0.8,
+    "left": []
+   },
+   "bleed": [
+    [
+     0.707,
+     -0.707,
+     0.0
+    ],
+    [
+     -0.723,
+     -0.69,
+     0.0
+    ]
+   ],
+   "mirrored_from": "S2_L"
+  },
+  "AN_R": {
+   "sleeves": 3,
+   "merged": [],
+   "lengths": [
+    9.1,
+    9.1,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 6,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 14,
+    "radius": 0.8,
+    "left": [
+     [
+      2.7,
+      43.2
+     ],
+     [
+      1.15,
+      135.0
+     ],
+     [
+      3.81,
+      43.0
+     ],
+     [
+      0.29,
+      90.0
+     ],
+     [
+      3.57,
+      53.0
+     ],
+     [
+      0.18,
+      17.6
+     ],
+     [
+      0.57,
+      19.7
+     ],
+     [
+      0.22,
+      17.4
+     ],
+     [
+      4.04,
+      63.5
+     ],
+     [
+      4.83,
+      56.8
+     ],
+     [
+      4.54,
+      47.5
+     ],
+     [
+      0.04,
+      69.4
+     ],
+     [
+      0.07,
+      69.3
+     ]
+    ],
+    "seconds": 6.7,
+    "kept": false
+   },
+   "bleed": [
+    [
+     0.031,
+     -0.982,
+     0.189
+    ],
+    [
+     -0.701,
+     -0.671,
+     -0.242
+    ],
+    [
+     -0.186,
+     -0.651,
+     0.736
+    ],
+    [
+     0.182,
+     -0.174,
+     0.968
+    ]
+   ],
+   "mirrored_from": "AN_L"
+  },
+  "LE_R": {
+   "sleeves": 1,
+   "merged": [],
+   "lengths": [
+    11.6
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 0,
+   "radius": null,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "mirrored_from": "LE_L"
+  },
+  "H1": {
+   "sleeves": 4,
+   "merged": [],
+   "lengths": [
+    9.1,
+    9.1,
+    9.1,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 8,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "bleed": [
+    [
+     0.707,
+     -0.707,
+     0.0
+    ],
+    [
+     0.707,
+     0.707,
+     -0.0
+    ],
+    [
+     -0.707,
+     -0.707,
+     0.0
+    ],
+    [
+     -0.707,
+     0.707,
+     0.0
+    ]
+   ]
+  },
+  "H2": {
+   "sleeves": 4,
+   "merged": [],
+   "lengths": [
+    9.1,
+    9.1,
+    9.1,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 8,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "bleed": [
+    [
+     0.723,
+     -0.69,
+     0.0
+    ],
+    [
+     0.723,
+     0.69,
+     -0.0
+    ],
+    [
+     -0.723,
+     -0.69,
+     0.0
+    ],
+    [
+     -0.723,
+     0.69,
+     0.0
+    ]
+   ]
+  },
+  "C71_B": {
+   "sleeves": 5,
+   "merged": [
+    [
+     0,
+     2
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   "lengths": [
+    13.05,
+    10.42,
+    13.05,
+    10.42,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 8,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "bleed": [
+    [
+     0.09,
+     0.114,
+     -0.989
+    ],
+    [
+     -0.769,
+     0.601,
+     -0.217
+    ],
+    [
+     0.09,
+     -0.114,
+     -0.989
+    ],
+    [
+     -0.769,
+     -0.601,
+     -0.217
+    ],
+    [
+     -0.369,
+     0.0,
+     -0.929
+    ]
+   ],
+   "imprints": {
+    "internal_edges": 4,
+    "left": 1
+   }
+  },
+  "TAIL": {
+   "sleeves": 3,
+   "merged": [
+    [
+     0,
+     1,
+     2
+    ]
+   ],
+   "lengths": [
+    14.59,
+    14.59,
+    14.59
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 0,
+   "radius": null,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 6,
+    "radius": null,
+    "left": [
+     [
+      1.16,
+      95.5
+     ],
+     [
+      4.96,
+      101.4
+     ],
+     [
+      4.96,
+      101.4
+     ],
+     [
+      1.76,
+      97.7
+     ],
+     [
+      6.41,
+      111.7
+     ],
+     [
+      1.76,
+      97.7
+     ]
+    ],
+    "seconds": 0.7,
+    "kept": false
+   },
+   "bleed": [
+    [
+     -0.193,
+     0.727,
+     0.659
+    ],
+    [
+     -0.193,
+     -0.727,
+     0.659
+    ],
+    [
+     -0.369,
+     0.0,
+     -0.929
+    ]
+   ]
+  },
+  "CR_L": {
+   "sleeves": 3,
+   "merged": [],
+   "lengths": [
+    9.1,
+    9.1,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 7,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "bleed": [
+    [
+     -0.264,
+     0.787,
+     0.558
+    ],
+    [
+     0.0,
+     0.759,
+     -0.651
+    ],
+    [
+     -0.629,
+     0.51,
+     -0.587
+    ]
+   ],
+   "imprints": {
+    "internal_edges": 1,
+    "left": 0
+   }
+  },
+  "CF_L": {
+   "sleeves": 4,
+   "merged": [
+    [
+     2,
+     3
+    ]
+   ],
+   "lengths": [
+    9.1,
+    9.1,
+    10.690000000000001,
+    10.690000000000001
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.6,
+   "creases": 15,
+   "radius": 1.2,
+   "left": [],
+   "seconds": 15.6,
+   "clean": true,
+   "cached": true,
+   "bleed": [
+    [
+     -0.956,
+     0.251,
+     0.151
+    ],
+    [
+     0.0,
+     0.65,
+     -0.76
+    ],
+    [
+     -0.036,
+     0.54,
+     -0.841
+    ],
+    [
+     0.349,
+     0.93,
+     -0.115
+    ]
+   ],
+   "imprints": {
+    "internal_edges": 3,
+    "left": 2
+   },
+   "dangling_faces": {
+    "lift": 0.0,
+    "faces": [
+     [
+      16,
+      0.785
+     ]
+    ]
+   },
+   "bleed_lift": 0.15
+  },
+  "NA_L": {
+   "sleeves": 6,
+   "merged": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lengths": [
+    13.26,
+    13.26,
+    9.1,
+    9.85,
+    12.6,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 19,
+   "radius": 0.6,
+   "left": [],
+   "seconds": 5.8,
+   "clean": true,
+   "junction": {
+    "creases": 31,
+    "kept": false,
+    "left": [],
+    "why": "too many"
+   },
+   "bleed": [
+    [
+     0.211,
+     0.619,
+     0.756
+    ],
+    [
+     0.108,
+     0.334,
+     0.936
+    ],
+    [
+     0.77,
+     0.63,
+     0.103
+    ],
+    [
+     0.161,
+     0.955,
+     0.25
+    ],
+    [
+     0.482,
+     0.634,
+     0.605
+    ],
+    [
+     0.668,
+     -0.574,
+     0.474
+    ]
+   ]
+  },
+  "CR_R": {
+   "sleeves": 3,
+   "merged": [],
+   "lengths": [
+    9.1,
+    9.1,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 7,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "bleed": [
+    [
+     -0.264,
+     -0.787,
+     0.558
+    ],
+    [
+     0.0,
+     -0.759,
+     -0.651
+    ],
+    [
+     -0.629,
+     -0.51,
+     -0.587
+    ]
+   ],
+   "imprints": {
+    "internal_edges": 1,
+    "left": 0
+   },
+   "mirrored_from": "CR_L"
+  },
+  "CF_R": {
+   "sleeves": 4,
+   "merged": [
+    [
+     2,
+     3
+    ]
+   ],
+   "lengths": [
+    9.1,
+    9.1,
+    10.690000000000001,
+    10.690000000000001
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.6,
+   "creases": 15,
+   "radius": 1.2,
+   "left": [],
+   "seconds": 15.6,
+   "clean": true,
+   "cached": true,
+   "bleed": [
+    [
+     -0.956,
+     -0.251,
+     0.151
+    ],
+    [
+     0.0,
+     -0.65,
+     -0.76
+    ],
+    [
+     -0.036,
+     -0.54,
+     -0.841
+    ],
+    [
+     0.349,
+     -0.93,
+     -0.115
+    ]
+   ],
+   "imprints": {
+    "internal_edges": 3,
+    "left": 2
+   },
+   "dangling_faces": {
+    "lift": 0.0,
+    "faces": [
+     [
+      16,
+      0.785
+     ]
+    ]
+   },
+   "bleed_lift": 0.15,
+   "mirrored_from": "CF_L"
+  },
+  "NA_R": {
+   "sleeves": 6,
+   "merged": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lengths": [
+    13.26,
+    13.26,
+    9.1,
+    9.85,
+    12.6,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 19,
+   "radius": 0.6,
+   "left": [],
+   "seconds": 5.8,
+   "clean": true,
+   "junction": {
+    "creases": 31,
+    "kept": false,
+    "left": [],
+    "why": "too many"
+   },
+   "bleed": [
+    [
+     0.211,
+     -0.619,
+     0.756
+    ],
+    [
+     0.108,
+     -0.334,
+     0.936
+    ],
+    [
+     0.77,
+     -0.63,
+     0.103
+    ],
+    [
+     0.161,
+     -0.955,
+     0.25
+    ],
+    [
+     0.482,
+     -0.634,
+     0.605
+    ],
+    [
+     0.668,
+     0.574,
+     0.474
+    ]
+   ],
+   "mirrored_from": "NA_L"
+  },
+  "HG": {
+   "sleeves": 4,
+   "merged": [],
+   "lengths": [
+    9.71,
+    9.71,
+    9.71,
+    9.71
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 12,
+   "radius": 1.0,
+   "left": [],
+   "clean": true,
+   "cached": true,
+   "junction": {
+    "creases": 13,
+    "radius": 0.8,
+    "left": [],
+    "seconds": 4.3
+   },
+   "bleed": [
+    [
+     0.417,
+     0.909,
+     -0.0
+    ],
+    [
+     0.015,
+     -0.543,
+     -0.84
+    ],
+    [
+     -0.402,
+     0.366,
+     -0.84
+    ],
+    [
+     -0.417,
+     -0.909,
+     0.0
+    ]
+   ]
+  },
+  "HD": {
+   "sleeves": 4,
+   "merged": [],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 0,
+   "radius": null,
+   "left": [],
+   "clean": true,
+   "lengths": [
+    23.84,
+    27.66,
+    23.84,
+    27.66
+   ],
+   "note": "sleeves with cone roots on the rear wall of the head frame",
+   "junction": {
+    "creases": 18,
+    "kept": false,
+    "left": [],
+    "why": "too many"
+   },
+   "bleed": "along the rod axis, through the rear wall into the plug"
+  },
+  "ST_L": {
+   "sleeves": 3,
+   "merged": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lengths": [
+    12.02,
+    12.02,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 4,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true
+  },
+  "ST_R": {
+   "sleeves": 3,
+   "merged": [
+    [
+     0,
+     1
+    ]
+   ],
+   "lengths": [
+    12.02,
+    12.02,
+    9.1
+   ],
+   "valid": true,
+   "solids": 1,
+   "ball_extra": 0.0,
+   "creases": 4,
+   "radius": 1.2,
+   "left": [],
+   "clean": true,
+   "cached": true
+  },
+  "servo_tray": {
+   "junction": {
+    "creases": 50,
+    "kept": false,
+    "left": [],
+    "why": "too many"
+   },
+   "bleed": [
+    [
+     0.354,
+     -0.119,
+     0.928
+    ],
+    [
+     0.237,
+     -0.766,
+     -0.597
+    ],
+    [
+     0.579,
+     -0.716,
+     -0.39
+    ],
+    [
+     0.354,
+     0.119,
+     0.928
+    ],
+    [
+     0.237,
+     0.766,
+     -0.597
+    ],
+    [
+     0.628,
+     0.51,
+     0.587
+    ]
+   ],
+   "imprints": {
+    "internal_edges": 6,
+    "left": 0
+   }
+  }
+ },
+ "mounts": {
+  "front bracket L": "ear nest",
+  "front bracket R": "ear nest",
+  "mid bracket": "ear nest"
+ }
+}

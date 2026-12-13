@@ -1,0 +1,199 @@
+{
+ "format": "ornithopter-mechanism/1",
+ "source": "cad/bird3_flapping_mechanism.FCStd (FreeCAD, spreadsheet Params)",
+ "layout": "dual_crank",
+ "frame": "mechanism frame: x forward along the hinge axes, y to the left wing, z up, origin midway between the two crank axes",
+ "frame_in_airframe_body_mm": {
+  "note": "bird3 places the mechanism origin at body (60, 23, 3.85) mm",
+  "translation": [
+   60.0,
+   23.0,
+   3.85
+  ]
+ },
+ "four_bar": {
+  "design": "explicit",
+  "crank_radius": 0.0068404029,
+  "coupler_length": 0.027912616799999998,
+  "rocker_length": 0.02,
+  "hinge_u": 0.0,
+  "hinge_v": 0.03365,
+  "branch": 1,
+  "lever_angle": -0.6624007618455432
+ },
+ "crank_axes_y_m": [
+  0.0085,
+  -0.0085
+ ],
+ "gear_train": {
+  "stage1": {
+   "module_mm": 0.4,
+   "pinion_teeth": 9,
+   "gear_teeth": 68,
+   "face_mm": 2.5,
+   "materials": "steel pinion, PA66-GF30 gear",
+   "centre_distance_mm": 15.4
+  },
+  "stage2": {
+   "module_mm": 0.5,
+   "pinion_teeth": 10,
+   "gear_teeth": 34,
+   "face_mm": 10.0,
+   "materials": "steel pinion, PA66-GF30 output gears",
+   "centre_distance_mm": 11.0
+  },
+  "output_gears_mesh": true,
+  "ratio": 25.688888888888886
+ },
+ "hinge_springs": {
+  "type": "torsion bar along each hinge axis",
+  "material": "Ti-6Al-4V rod, G = 44 GPa",
+  "diameter_mm": 2.8,
+  "active_length_mm": 133.0,
+  "stiffness_Nm_per_rad": 1.9963,
+  "rest_angle_deg": -16.0,
+  "note": "the rest angle is set by turning the bar in the anchor clamp before tightening it"
+ },
+ "masses": {
+  "mechanism_with_motor_g": 57.5,
+  "first_design_g": 81.0,
+  "parts": [
+   {
+    "part": "FrontPlate",
+    "mass_g": 2.48,
+    "material": "CFRP sheet 1.0 mm, topology-optimised pockets"
+   },
+   {
+    "part": "MiddlePlate",
+    "mass_g": 2.03,
+    "material": "CFRP sheet 1.0 mm, topology-optimised pockets"
+   },
+   {
+    "part": "RearPlate",
+    "mass_g": 2.08,
+    "material": "CFRP sheet 1.0 mm, topology-optimised pockets"
+   },
+   {
+    "part": "OutputGearL",
+    "mass_g": 2.96,
+    "material": "PA66-GF30 m0.5 z34, 10 mm face"
+   },
+   {
+    "part": "OutputGearR",
+    "mass_g": 2.96,
+    "material": "PA66-GF30 m0.5 z34, 10 mm face"
+   },
+   {
+    "part": "MotorPinion",
+    "mass_g": 0.13,
+    "material": "steel m0.4 z9"
+   },
+   {
+    "part": "CrankDiscL",
+    "mass_g": 0.39,
+    "material": "7075 crank arm with steel pin"
+   },
+   {
+    "part": "CrankDiscR",
+    "mass_g": 0.39,
+    "material": "7075 crank arm with steel pin"
+   },
+   {
+    "part": "PushrodL",
+    "mass_g": 0.31,
+    "material": "CFRP bar 3 x 2 mm, 4 mm eyes"
+   },
+   {
+    "part": "PushrodR",
+    "mass_g": 0.31,
+    "material": "CFRP bar 3 x 2 mm, 4 mm eyes"
+   },
+   {
+    "part": "OutputShaftL",
+    "mass_g": 0.94,
+    "material": ""
+   },
+   {
+    "part": "OutputShaftR",
+    "mass_g": 1.28,
+    "material": ""
+   },
+   {
+    "part": "IdlerShaft",
+    "mass_g": 0.51,
+    "material": ""
+   },
+   {
+    "part": "TorsionBarL",
+    "mass_g": 4.12,
+    "material": "Ti-6Al-4V rod 2.8 mm, 133 mm active"
+   },
+   {
+    "part": "TorsionBarR",
+    "mass_g": 4.12,
+    "material": "Ti-6Al-4V rod 2.8 mm, 133 mm active"
+   },
+   {
+    "part": "BarAnchor",
+    "mass_g": 1.63,
+    "material": "printed PA12 clamp"
+   },
+   {
+    "part": "SpacerRearTL",
+    "mass_g": 0.22,
+    "material": "aluminium M2 standoff"
+   },
+   {
+    "part": "SpacerFrontTL",
+    "mass_g": 0.1,
+    "material": "aluminium M2 standoff"
+   },
+   {
+    "part": "SpacerRearTR",
+    "mass_g": 0.22,
+    "material": "aluminium M2 standoff"
+   },
+   {
+    "part": "SpacerFrontTR",
+    "mass_g": 0.1,
+    "material": "aluminium M2 standoff"
+   },
+   {
+    "part": "SpacerRearBR",
+    "mass_g": 0.22,
+    "material": "aluminium M2 standoff"
+   },
+   {
+    "part": "SpacerFrontBR",
+    "mass_g": 0.1,
+    "material": "aluminium M2 standoff"
+   },
+   {
+    "part": "IdlerGear",
+    "mass_g": 3.47,
+    "material": "PA66-GF30 m0.4 z68 with pressed steel m0.5 z10 pinion"
+   },
+   {
+    "part": "WingRootL",
+    "mass_g": 4.22,
+    "material": "carbon tube 6/3 + 7075 horn + carbon spar socket"
+   },
+   {
+    "part": "WingRootR",
+    "mass_g": 4.22,
+    "material": "carbon tube 6/3 + 7075 horn + carbon spar socket"
+   },
+   {
+    "part": "Motor",
+    "mass_g": 18.0,
+    "material": "outrunner ~1806, 1740 rpm/V (18 g)"
+   }
+  ]
+ },
+ "checks": {
+  "wing_angle_vs_simulator_max_deg": 4.33e-05,
+  "linkage_closure_max_mm": 2.5e-14,
+  "interference": "none over a crank revolution (36 positions); gear meshes and pin/bore pairs are intended contacts"
+ },
+ "weight_optimisation": "generative sizing (tools/generative_design.py: gear modules/teeth/materials by Lewis stress, pushrods by buckling, springs by torsion fatigue) and topology-optimised plates (tools/topology_plate.py, results/generative/plate_A_*.png); first design 81 g -> 57.5 g"
+}

@@ -1,0 +1,3212 @@
+{
+ "parts": {
+  "C1": {
+   "value": "22u",
+   "footprint": "Capacitor_SMD:C_1210_3225Metric",
+   "symbol": "0770213d-79a8-4582-a3b3-5502915990bd",
+   "fields": {
+    "Rating": "22 uF 35 V X5R 1210",
+    "MPN": "C3225X5R1V226M250AC",
+    "Manufacturer": "TDK",
+    "Footprint": "Capacitor_SMD:C_1210_3225Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C2": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "379c105f-9bcd-4ccf-8660-cb948eb40ced",
+   "fields": {
+    "Rating": "100 nF 50 V X7R",
+    "MPN": "GRM155R71H104KE14D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C3": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "ba67b91b-a4b5-4ebe-bed1-35da61484f76",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C4": {
+   "value": "22u",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "symbol": "caeb34c5-3cca-4089-b7e2-cb87f53efb37",
+   "fields": {
+    "Rating": "22 uF 25 V X5R 0805",
+    "MPN": "CL21A226MAQNNNE",
+    "Manufacturer": "Samsung",
+    "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C5": {
+   "value": "22u",
+   "footprint": "Capacitor_SMD:C_0805_2012Metric",
+   "symbol": "e9d67081-9323-4350-8416-819b65ed25d0",
+   "fields": {
+    "Rating": "22 uF 25 V X5R 0805",
+    "MPN": "CL21A226MAQNNNE",
+    "Manufacturer": "Samsung",
+    "Footprint": "Capacitor_SMD:C_0805_2012Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C6": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "9ce97697-bbad-4f40-9e2e-c9066c034bfa",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C7": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "f69d6807-0ca2-4f47-b36c-e66efb33a987",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C8": {
+   "value": "220u",
+   "footprint": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+   "symbol": "c13f25b3-9221-42fc-b495-b2d36f9ece18",
+   "fields": {
+    "Rating": "220 uF 10 V polymer tantalum, 40 mOhm, 7343-31",
+    "MPN": "T520D227M010ATE040",
+    "Manufacturer": "KEMET",
+    "Footprint": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+    "Datasheet": "~",
+    "Description": "Polarized capacitor"
+   }
+  },
+  "C9": {
+   "value": "1u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "42399cbf-c918-444e-a443-e38cb2fe441a",
+   "fields": {
+    "Rating": "1 uF 16 V X5R",
+    "MPN": "GRM155R61C105KA12D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C10": {
+   "value": "2u2",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "596a0a46-69e6-419f-a686-2a0b1bb9dc42",
+   "fields": {
+    "Rating": "2.2 uF 10 V X5R",
+    "MPN": "GRM155R61A225KE95D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C11": {
+   "value": "1u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "cd01df07-0aaf-4380-ac36-4d90e2437045",
+   "fields": {
+    "Rating": "1 uF 16 V X5R",
+    "MPN": "GRM155R61C105KA12D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C12": {
+   "value": "2u2",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "32133e6a-a5a1-4b7c-8c31-75c43ebe4c3e",
+   "fields": {
+    "Rating": "2.2 uF 10 V X5R",
+    "MPN": "GRM155R61A225KE95D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C13": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "a441806f-2c09-4448-b29e-fc7b6a0fd5b4",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C14": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "f6cb1c7a-2c6c-4515-9e12-ecaf50cfaa51",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C15": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "3dfcfb1a-8df3-4a03-851b-0eb134fc8efd",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C16": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "2fa0df8c-5049-4d35-8804-e10dacfa39a8",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C17": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "677dd161-1292-4e9a-9edc-eb662ce7df62",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C18": {
+   "value": "4u7",
+   "footprint": "Capacitor_SMD:C_0603_1608Metric",
+   "symbol": "444f0d9b-2f47-4203-b27b-075a4fa4e959",
+   "fields": {
+    "Rating": "4.7 uF 10 V X5R 0603",
+    "MPN": "GRM188R61A475KE15D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0603_1608Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C19": {
+   "value": "1u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "a3486961-fbd7-4868-b6a8-3f62a30cc3ca",
+   "fields": {
+    "Rating": "1 uF 16 V X5R",
+    "MPN": "GRM155R61C105KA12D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C20": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "73f3af34-2b43-4921-9da5-3ff6d2211934",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C21": {
+   "value": "2u2",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "a411859d-5146-4a4a-afa6-6ebd8a78d5f5",
+   "fields": {
+    "Rating": "2.2 uF 10 V X5R",
+    "MPN": "GRM155R61A225KE95D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C22": {
+   "value": "2u2",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "7cc4cae6-d8b5-44be-80c6-49dfc2746f34",
+   "fields": {
+    "Rating": "2.2 uF 10 V X5R",
+    "MPN": "GRM155R61A225KE95D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C23": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "5d310bc7-7fa4-4b93-aea9-ebd5341e663c",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C24": {
+   "value": "12p",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "a931f307-fe57-4799-bdfc-26b20cb1453a",
+   "fields": {
+    "Rating": "12 pF 50 V C0G",
+    "MPN": "GRM1555C1H120JA01D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C25": {
+   "value": "12p",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "b6740c24-1fdd-451f-abc5-259921a766ce",
+   "fields": {
+    "Rating": "12 pF 50 V C0G",
+    "MPN": "GRM1555C1H120JA01D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C26": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "3bae8208-1b3d-4b37-be29-6022234db37a",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C27": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "6b950996-595f-4f5c-b61f-0657be8ebceb",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C28": {
+   "value": "2u2",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "751f7aec-e74e-4d91-9264-d058c7ab39c8",
+   "fields": {
+    "Rating": "2.2 uF 10 V X5R",
+    "MPN": "GRM155R61A225KE95D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C29": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "ae39e6cb-30cc-4b24-9ea4-739d14c572cd",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C30": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "4ee79c0f-c4c0-478c-a1d7-26af6d27baa2",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C31": {
+   "value": "2u2",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "57a57f04-ace6-453d-bc58-226c8e68276a",
+   "fields": {
+    "Rating": "2.2 uF 10 V X5R",
+    "MPN": "GRM155R61A225KE95D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C32": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "73637455-814e-4af6-98b3-43a0beea81c4",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C33": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "d0082791-8b6d-4131-be57-33801377b44d",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C34": {
+   "value": "100n",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "c8fbae8b-442b-4359-ad9d-9376ee8d8be8",
+   "fields": {
+    "Rating": "100 nF 16 V X7R",
+    "MPN": "GRM155R71C104KA88D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "C35": {
+   "value": "1u",
+   "footprint": "Capacitor_SMD:C_0402_1005Metric",
+   "symbol": "8c842ca0-1f2f-464b-98f8-f98343e4b4ae",
+   "fields": {
+    "Rating": "1 uF 16 V X5R",
+    "MPN": "GRM155R61C105KA12D",
+    "Manufacturer": "Murata",
+    "Footprint": "Capacitor_SMD:C_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Unpolarized capacitor"
+   }
+  },
+  "D1": {
+   "value": "SMAJ18A",
+   "footprint": "Diode_SMD:D_SMA",
+   "symbol": "69f510ad-1676-492f-a636-d3c641ce594b",
+   "fields": {
+    "Rating": "18 V stand-off, clamps 29.2 V at 13.7 A, 400 W",
+    "MPN": "SMAJ18A",
+    "Manufacturer": "Littelfuse",
+    "Footprint": "Diode_SMD:D_SMA",
+    "Datasheet": "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet",
+    "Description": "400W unidirectional Transient Voltage Suppressor, 18.0Vr, SMA(DO-214AC)"
+   }
+  },
+  "D2": {
+   "value": "PMEG4020ER",
+   "footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
+   "symbol": "134ebe8b-e1a0-4e3a-80df-9aeb4bf5ec8e",
+   "fields": {
+    "Rating": "40 V 2 A Schottky, SOD-123W",
+    "MPN": "PMEG4020ER,115",
+    "Manufacturer": "Nexperia",
+    "Footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
+    "Datasheet": "~",
+    "Description": "Schottky diode"
+   }
+  },
+  "D3": {
+   "value": "PMEG4020ER",
+   "footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
+   "symbol": "84051b73-cc99-4748-90ea-fcabce6c5904",
+   "fields": {
+    "Rating": "40 V 2 A Schottky, SOD-123W",
+    "MPN": "PMEG4020ER,115",
+    "Manufacturer": "Nexperia",
+    "Footprint": "Diode_SMD:Nexperia_CFP3_SOD-123W",
+    "Datasheet": "~",
+    "Description": "Schottky diode"
+   }
+  },
+  "D4": {
+   "value": "1N4148",
+   "footprint": "Diode_SMD:D_SOD-323",
+   "symbol": "ef0dce17-2885-42ff-923b-1b3cbbf00392",
+   "fields": {
+    "Rating": "switching diode 75 V 150 mA, SOD-323",
+    "MPN": "1N4148WS-7-F",
+    "Manufacturer": "Diodes Incorporated",
+    "Sim.Device": "D",
+    "Sim.Pins": "1=K 2=A",
+    "Footprint": "Diode_SMD:D_SOD-323",
+    "Datasheet": "~",
+    "Description": "Diode"
+   }
+  },
+  "D5": {
+   "value": "red",
+   "footprint": "LED_SMD:LED_0603_1608Metric",
+   "symbol": "508225b4-f95d-4b7f-8d41-00518ffab980",
+   "fields": {
+    "Rating": "LED red 0603, 2.0 V",
+    "MPN": "150060RS75000",
+    "Manufacturer": "Wurth Elektronik",
+    "Sim.Pins": "1=K 2=A",
+    "Footprint": "LED_SMD:LED_0603_1608Metric",
+    "Datasheet": "~",
+    "Description": "Light emitting diode"
+   }
+  },
+  "D6": {
+   "value": "green",
+   "footprint": "LED_SMD:LED_0603_1608Metric",
+   "symbol": "5e79d880-70e8-463c-b002-a851a6d7e9b0",
+   "fields": {
+    "Rating": "LED green 570 nm 0603, 2.0 V",
+    "MPN": "150060GS75000",
+    "Manufacturer": "Wurth Elektronik",
+    "Sim.Pins": "1=K 2=A",
+    "Footprint": "LED_SMD:LED_0603_1608Metric",
+    "Datasheet": "~",
+    "Description": "Light emitting diode"
+   }
+  },
+  "FB1": {
+   "value": "BLM15AG601",
+   "footprint": "Inductor_SMD:L_0402_1005Metric",
+   "symbol": "c2ab3ee7-d2aa-4f90-8e28-7f8f9386271d",
+   "fields": {
+    "Rating": "600 Ohm at 100 MHz, 300 mA",
+    "MPN": "BLM15AG601SN1D",
+    "Manufacturer": "Murata",
+    "Footprint": "Inductor_SMD:L_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Ferrite bead, small symbol"
+   }
+  },
+  "H1": {
+   "value": "4.0 NPTH",
+   "footprint": "bird3_fc:MountingHole_4mm_NPTH_Grommet7mm",
+   "symbol": "e66d7e9e-171b-42ac-b6f4-66c43b3adae6",
+   "fields": {
+    "Footprint": "bird3_fc:MountingHole_4mm_NPTH_Grommet7mm",
+    "Datasheet": "~",
+    "Description": "Mounting Hole without connection"
+   }
+  },
+  "H2": {
+   "value": "4.0 NPTH",
+   "footprint": "bird3_fc:MountingHole_4mm_NPTH_Grommet7mm",
+   "symbol": "0d7c4e96-0d7d-45e3-bc89-8529b077f3e4",
+   "fields": {
+    "Footprint": "bird3_fc:MountingHole_4mm_NPTH_Grommet7mm",
+    "Datasheet": "~",
+    "Description": "Mounting Hole without connection"
+   }
+  },
+  "H3": {
+   "value": "4.0 NPTH",
+   "footprint": "bird3_fc:MountingHole_4mm_NPTH_Grommet7mm",
+   "symbol": "db22bede-c6ef-4271-8af6-d3be49516219",
+   "fields": {
+    "Footprint": "bird3_fc:MountingHole_4mm_NPTH_Grommet7mm",
+    "Datasheet": "~",
+    "Description": "Mounting Hole without connection"
+   }
+  },
+  "H4": {
+   "value": "4.0 NPTH",
+   "footprint": "bird3_fc:MountingHole_4mm_NPTH_Grommet7mm",
+   "symbol": "18b0c81e-8564-40d1-914b-7f91416c8a31",
+   "fields": {
+    "Footprint": "bird3_fc:MountingHole_4mm_NPTH_Grommet7mm",
+    "Datasheet": "~",
+    "Description": "Mounting Hole without connection"
+   }
+  },
+  "J1": {
+   "value": "J_SERVO_L",
+   "footprint": "bird3_fc:Servo_1x03_Horizontal_Aft",
+   "symbol": "3c27ae60-f52e-40ed-81d7-4c58b252b3ac",
+   "fields": {
+    "Rating": "1 x 3 pin header 2.54 mm, right angle",
+    "MPN": "61300311021",
+    "Manufacturer": "Wurth Elektronik",
+    "Footprint": "bird3_fc:Servo_1x03_Horizontal_Aft",
+    "Datasheet": "~",
+    "Description": "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+   }
+  },
+  "J2": {
+   "value": "J_SERVO_R",
+   "footprint": "bird3_fc:PinHeader_1x03_P2.54mm_Horizontal_MirroredNumbering",
+   "symbol": "7fa06762-20aa-4691-8c52-16fc297cf167",
+   "fields": {
+    "Rating": "1 x 3 pin header 2.54 mm, right angle",
+    "MPN": "61300311021",
+    "Manufacturer": "Wurth Elektronik",
+    "Footprint": "bird3_fc:PinHeader_1x03_P2.54mm_Horizontal_MirroredNumbering",
+    "Datasheet": "~",
+    "Description": "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+   }
+  },
+  "J3": {
+   "value": "J_ESC",
+   "footprint": "bird3_fc:SolderPads_1x03_P2.54mm_1.8x2.2mm_Drill1.0mm",
+   "symbol": "2941796d-8073-4a54-9751-1126b7513334",
+   "fields": {
+    "Rating": "wire pads 1.8 x 2.2 mm with 1.0 mm plated hole",
+    "MPN": "solder pads, no part",
+    "Manufacturer": "-",
+    "Footprint": "bird3_fc:SolderPads_1x03_P2.54mm_1.8x2.2mm_Drill1.0mm",
+    "Datasheet": "~",
+    "Description": "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+   }
+  },
+  "J4": {
+   "value": "J_BEC",
+   "footprint": "bird3_fc:SolderPads_1x03_P2.54mm_1.8x2.2mm_Drill1.0mm",
+   "symbol": "7f9a4717-871c-43a4-b6be-284bdfbf5758",
+   "fields": {
+    "Rating": "wire pads 1.8 x 2.2 mm with 1.0 mm plated hole",
+    "MPN": "solder pads, no part",
+    "Manufacturer": "-",
+    "Footprint": "bird3_fc:SolderPads_1x03_P2.54mm_1.8x2.2mm_Drill1.0mm",
+    "Datasheet": "~",
+    "Description": "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+   }
+  },
+  "J5": {
+   "value": "J_USB",
+   "footprint": "bird3_fc:USB_C_HRO_TYPE-C-31-M-12_Flush",
+   "symbol": "f1457b9f-dc97-4ae5-8230-b7fa448c902d",
+   "fields": {
+    "Rating": "USB-C 2.0 receptacle, 16 contacts, 3.26 mm high",
+    "MPN": "TYPE-C-31-M-12",
+    "Manufacturer": "Korean Hroparts Elec",
+    "Footprint": "bird3_fc:USB_C_HRO_TYPE-C-31-M-12_Flush",
+    "Datasheet": "https://www.usb.org/sites/default/files/documents/usb_type-c.zip",
+    "Description": "USB 2.0-only 16P Type-C Receptacle connector"
+   }
+  },
+  "J6": {
+   "value": "J_RX",
+   "footprint": "bird3_fc:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal_EdgeFlush",
+   "symbol": "731f6211-fe9c-4736-93e7-958541327e67",
+   "fields": {
+    "Rating": "SH 1.0 mm, 4 contacts, side entry",
+    "MPN": "SM04B-SRSS-TB(LF)(SN)",
+    "Manufacturer": "JST",
+    "Footprint": "bird3_fc:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal_EdgeFlush",
+    "Datasheet": "~",
+    "Description": "Generic connectable mounting pin connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)"
+   }
+  },
+  "J7": {
+   "value": "J_GPS",
+   "footprint": "bird3_fc:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal_EdgeFlush",
+   "symbol": "1dccdca7-f2e7-4be9-b224-ea533156f037",
+   "fields": {
+    "Rating": "SH 1.0 mm, 6 contacts, side entry",
+    "MPN": "SM06B-SRSS-TB(LF)(SN)",
+    "Manufacturer": "JST",
+    "Footprint": "bird3_fc:JST_SH_SM06B-SRSS-TB_1x06-1MP_P1.00mm_Horizontal_EdgeFlush",
+    "Datasheet": "~",
+    "Description": "Generic connectable mounting pin connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
+   }
+  },
+  "JP1": {
+   "value": "open",
+   "footprint": "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+   "symbol": "21811284-e1b4-4bae-a635-4a80c784cd73",
+   "fields": {
+    "Rating": "open",
+    "MPN": "solder jumper, no part",
+    "Manufacturer": "-",
+    "Footprint": "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm",
+    "Datasheet": "~",
+    "Description": "Solder Jumper, 2-pole, open"
+   }
+  },
+  "L1": {
+   "value": "6.8uH",
+   "footprint": "Inductor_SMD:L_Coilcraft_XAL4030-XXX",
+   "symbol": "fb54b24e-b0a9-4862-bf2d-04b525b4b99a",
+   "fields": {
+    "Rating": "6.8 uH, Isat 3.6 A, 74 mOhm max",
+    "MPN": "XAL4030-682ME",
+    "Manufacturer": "Coilcraft",
+    "Footprint": "Inductor_SMD:L_Coilcraft_XAL4030-XXX",
+    "Datasheet": "~",
+    "Description": "Inductor"
+   }
+  },
+  "Q1": {
+   "value": "AO3400A",
+   "footprint": "Package_TO_SOT_SMD:SOT-23",
+   "symbol": "7b1689da-c8d5-4365-80c0-74b22d595b1d",
+   "fields": {
+    "Rating": "N-MOSFET 30 V, 45 mOhm max at 2.5 V gate, SOT-23",
+    "MPN": "AO3400A",
+    "Manufacturer": "Alpha and Omega",
+    "Footprint": "Package_TO_SOT_SMD:SOT-23",
+    "Datasheet": "http://www.aosmd.com/pdfs/datasheet/AO3400A.pdf",
+    "Description": "30V Vds, 5.7A Id, N-Channel MOSFET, SOT-23"
+   }
+  },
+  "R1": {
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "efd031cc-a0c3-46dd-8b73-b60205b18f26",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-0710KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R2": {
+   "value": "1k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "bcc681fd-81ca-44e8-a4e9-984df9a1146a",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-071KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R3": {
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "6cfda501-4a92-4cf7-a228-7648cab25f84",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-0710KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R4": {
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "17204625-fd7a-450b-8bb1-780e9202e913",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-0710KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R5": {
+   "value": "100R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "b358a10a-44c7-469e-b1ac-5f0dc5f2d33c",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-07100RL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R6": {
+   "value": "100R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "3eca942a-d068-4647-823b-6bde6a9c5355",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-07100RL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R7": {
+   "value": "5k1",
+   "footprint": "bird3_fc:R_0402_1005Metric_USB_CC1",
+   "symbol": "0a40195c-7335-4c25-ba0a-e0abdd2790e3",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-075K1L",
+    "Manufacturer": "Yageo",
+    "Footprint": "bird3_fc:R_0402_1005Metric_USB_CC1",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R8": {
+   "value": "5k1",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "d47cab51-401a-48e9-8809-2f2666b7827d",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-075K1L",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R9": {
+   "value": "1k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "1cda7b29-f991-4159-a0b4-da339d0d3652",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-071KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R10": {
+   "value": "2k2",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "b9f285db-4e76-406b-acc5-7e8a1decd678",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-072K2L",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R11": {
+   "value": "100R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "71a27ec2-8750-496b-bce3-6273382ce583",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-07100RL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R12": {
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "2087c190-1cf4-449f-87cb-f6832d7f6971",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-0710KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R13": {
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "21f85e74-bd2b-4a4f-aa55-0a0a19fd3191",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-0710KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R14": {
+   "value": "2k2",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "2ab5c78e-0268-48bb-a9a0-b0b4041c4b9a",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-072K2L",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R15": {
+   "value": "2k2",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "c0d5c3b9-bab5-42a1-9132-7f28970cb051",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-072K2L",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R16": {
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "8a92ce46-3cc5-4761-96b9-5af7b92af68e",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-0710KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R17": {
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "52c47833-50cf-436e-b5b8-7470eb74b03c",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-0710KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R18": {
+   "value": "4R7",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "3770dbdb-d01f-4409-bfb6-82c19e704526",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-074R7L",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R19": {
+   "value": "1k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "d0b2dd16-c70a-4b8c-accd-ecb3704dbf11",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-071KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R20": {
+   "value": "1k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "67789ffe-e0ea-4dca-b50b-65d10f43710a",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-071KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R21": {
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "b538bf76-e136-4496-9794-669a14bca77f",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-0710KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R22": {
+   "value": "10k",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "932521b6-d676-4870-8888-4946469eb67a",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-0710KL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R23": {
+   "value": "0R",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "73cb2f8e-0239-46f1-b7a8-a51ff426d6b6",
+   "fields": {
+    "Rating": "0 Ohm jumper",
+    "MPN": "RC0402JR-070RL",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R24": {
+   "value": "4R7",
+   "footprint": "Resistor_SMD:R_0402_1005Metric",
+   "symbol": "0aec7508-4ed3-421a-9288-c95cbe0e8f42",
+   "fields": {
+    "Rating": "1 % 1/16 W",
+    "MPN": "RC0402FR-074R7L",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0402_1005Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "R25": {
+   "value": "0R47",
+   "footprint": "Resistor_SMD:R_0805_2012Metric",
+   "symbol": "4a077d63-a595-4fe0-a6c9-c3835b8eed85",
+   "fields": {
+    "Rating": "0.47 Ohm 1 % 1/8 W, 0805",
+    "MPN": "RL0805FR-070R47L",
+    "Manufacturer": "Yageo",
+    "Footprint": "Resistor_SMD:R_0805_2012Metric",
+    "Datasheet": "~",
+    "Description": "Resistor"
+   }
+  },
+  "SW1": {
+   "value": "BOOT",
+   "footprint": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+   "symbol": "fccedeef-1adb-415e-9ab5-ddd9679397c3",
+   "fields": {
+    "Rating": "push button 3 x 2.5 mm, top actuated",
+    "MPN": "B3U-1000P",
+    "Manufacturer": "Omron",
+    "Footprint": "Button_Switch_SMD:SW_SPST_B3U-1000P",
+    "Datasheet": "~",
+    "Description": "Push button switch, generic, two pins"
+   }
+  },
+  "TP1": {
+   "value": "UART3_TX",
+   "footprint": "bird3_fc:SolderPad_D1.5mm",
+   "symbol": "489e0a4e-4091-4874-8bf6-80f105240d36",
+   "fields": {
+    "Footprint": "bird3_fc:SolderPad_D1.5mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP2": {
+   "value": "UART3_RX",
+   "footprint": "bird3_fc:SolderPad_D1.5mm",
+   "symbol": "8a48821c-3a60-44e2-95db-58d4e96204fd",
+   "fields": {
+    "Footprint": "bird3_fc:SolderPad_D1.5mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP3": {
+   "value": "UART4_TX",
+   "footprint": "bird3_fc:SolderPad_D1.5mm",
+   "symbol": "5208dab1-5676-44b8-8afa-063584362e8a",
+   "fields": {
+    "Footprint": "bird3_fc:SolderPad_D1.5mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP4": {
+   "value": "UART4_RX",
+   "footprint": "bird3_fc:SolderPad_D1.5mm",
+   "symbol": "ba3b654b-0d6c-4bbe-9524-f82f5165bd5c",
+   "fields": {
+    "Footprint": "bird3_fc:SolderPad_D1.5mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP5": {
+   "value": "MOTOR2",
+   "footprint": "bird3_fc:SolderPad_D1.5mm",
+   "symbol": "31453340-25aa-4307-a4e0-cbf8ebcbe117",
+   "fields": {
+    "Footprint": "bird3_fc:SolderPad_D1.5mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP6": {
+   "value": "LED_STRIP",
+   "footprint": "bird3_fc:SolderPad_D1.5mm",
+   "symbol": "3db9ccbd-86e2-4209-9760-95e537bb511c",
+   "fields": {
+    "Footprint": "bird3_fc:SolderPad_D1.5mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP7": {
+   "value": "CURR_SENSE",
+   "footprint": "bird3_fc:SolderPad_D1.5mm",
+   "symbol": "cede6b1b-0377-4de5-a893-37b537c04c8c",
+   "fields": {
+    "Footprint": "bird3_fc:SolderPad_D1.5mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP8": {
+   "value": "ADC_SPARE",
+   "footprint": "bird3_fc:SolderPad_D1.5mm",
+   "symbol": "f16afd11-2163-4123-89e2-f0f28fc846d1",
+   "fields": {
+    "Footprint": "bird3_fc:SolderPad_D1.5mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP9": {
+   "value": "SWDIO",
+   "footprint": "bird3_fc:ProbePad_D1.0mm",
+   "symbol": "3408f21e-3f4a-4a10-8db3-3ec6f5758353",
+   "fields": {
+    "Footprint": "bird3_fc:ProbePad_D1.0mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP10": {
+   "value": "SWCLK",
+   "footprint": "bird3_fc:ProbePad_D1.0mm",
+   "symbol": "1dc4c4d4-8230-4b45-8a61-602f38e61729",
+   "fields": {
+    "Footprint": "bird3_fc:ProbePad_D1.0mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP11": {
+   "value": "3V3",
+   "footprint": "bird3_fc:ProbePad_D1.0mm",
+   "symbol": "632e1cc6-a974-4957-b56f-c39269e30e51",
+   "fields": {
+    "Footprint": "bird3_fc:ProbePad_D1.0mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP12": {
+   "value": "GND",
+   "footprint": "bird3_fc:ProbePad_D1.0mm",
+   "symbol": "a99a2159-7fbc-4f07-a219-5c4fa39b24a5",
+   "fields": {
+    "Footprint": "bird3_fc:ProbePad_D1.0mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP13": {
+   "value": "NRST",
+   "footprint": "bird3_fc:ProbePad_D1.0mm",
+   "symbol": "b7173acf-3dde-4921-b4f1-6b7cbc84152c",
+   "fields": {
+    "Footprint": "bird3_fc:ProbePad_D1.0mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP14": {
+   "value": "BUZ+",
+   "footprint": "bird3_fc:SolderPad_D1.5mm",
+   "symbol": "10ec352c-6108-4ee9-b7a2-1fc8cceb6692",
+   "fields": {
+    "Footprint": "bird3_fc:SolderPad_D1.5mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "TP15": {
+   "value": "BUZ-",
+   "footprint": "bird3_fc:SolderPad_D1.5mm",
+   "symbol": "04afe113-a15c-4418-8693-26398f8a3e5c",
+   "fields": {
+    "Footprint": "bird3_fc:SolderPad_D1.5mm",
+    "Datasheet": "~",
+    "Description": "test point"
+   }
+  },
+  "U1": {
+   "value": "STM32F405RGT6",
+   "footprint": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
+   "symbol": "4b44b2cc-3f9b-4a53-b5a5-ac74a10579cc",
+   "fields": {
+    "Rating": "Cortex-M4F 168 MHz, 1 MB flash, LQFP-64",
+    "MPN": "STM32F405RGT6",
+    "Manufacturer": "STMicroelectronics",
+    "Footprint": "Package_QFP:LQFP-64_10x10mm_P0.5mm",
+    "Datasheet": "https://www.st.com/resource/en/datasheet/stm32f405rg.pdf",
+    "Description": "STMicroelectronics Arm Cortex-M4 MCU, 1024KB flash, 192KB RAM, 168 MHz, 1.8-3.6V, 51 GPIO, LQFP64"
+   }
+  },
+  "U2": {
+   "value": "ICM-42688-P",
+   "footprint": "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm",
+   "symbol": "d2def846-d33b-45b7-8ba7-7c494717f5eb",
+   "fields": {
+    "Rating": "6-axis IMU, LGA-14 2.5 x 3 mm",
+    "MPN": "ICM-42688-P",
+    "Manufacturer": "TDK InvenSense",
+    "Footprint": "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm",
+    "Datasheet": "https://product.tdk.com/system/files/dam/doc/product/sensor/mortion-inertial/imu/data_sheet/ds-000347-icm-42688-p-v1.6.pdf",
+    "Description": "6-axis MEMS IMU, +-2000 deg/s, +-16 g, SPI, LGA-14 2.5 x 3 mm. Pin 9 is INT2 / FSYNC / CLKIN: drawn as the FSYNC input, tied to ground when not used; pin 7 reserved, to ground"
+   }
+  },
+  "U3": {
+   "value": "BMI270",
+   "footprint": "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm",
+   "symbol": "595313c7-fc44-41be-99a8-2a090815305d",
+   "fields": {
+    "Rating": "6-axis IMU, LGA-14 2.5 x 3 mm",
+    "MPN": "BMI270",
+    "Manufacturer": "Bosch Sensortec",
+    "Footprint": "Package_LGA:Bosch_LGA-14_3x2.5mm_P0.5mm",
+    "Datasheet": "https://www.bosch-sensortec.com/media/boschsensortec/downloads/datasheets/bst-bmi270-ds000.pdf",
+    "Description": "6-axis MEMS IMU, +-2000 deg/s, +-16 g, SPI/I2C, LGA-14 2.5 x 3.0 mm"
+   }
+  },
+  "U4": {
+   "value": "DPS310",
+   "footprint": "bird3_fc:DPS310_LGA8_Foam",
+   "symbol": "bbb07e8c-6a36-4535-a9cc-1191695db972",
+   "fields": {
+    "Rating": "barometer, LGA-8 2 x 2.5 mm",
+    "MPN": "DPS310XTSA1",
+    "Manufacturer": "Infineon",
+    "Footprint": "bird3_fc:DPS310_LGA8_Foam",
+    "Datasheet": "https://www.infineon.com/dgdl/Infineon-DPS310-DataSheet-v01_02-EN.pdf?fileId=5546d462576f34750157750826c42242",
+    "Description": "Barometric pressure sensor, I2C/SPI, LGA-8 2.0 x 2.5 mm, pads and pins as the BMP280. SDO drawn as an input: in I2C mode it selects the address (low = 0x76)"
+   }
+  },
+  "U5": {
+   "value": "W25Q128JVPIQ",
+   "footprint": "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm",
+   "symbol": "e477e5d5-c211-47dd-8488-3b9ecf95062f",
+   "fields": {
+    "Rating": "128 Mbit SPI NOR flash, WSON-8 6 x 5 mm",
+    "MPN": "W25Q128JVPIQ",
+    "Manufacturer": "Winbond",
+    "Footprint": "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4.3mm",
+    "Datasheet": "https://www.winbond.com/resource-files/w25q128jv_dtr%20revc%2003272018%20plus.pdf",
+    "Description": "128Mbit / 16MiB Serial Flash Memory, Standard/Dual/Quad SPI, 2.7-3.6V, WSON-8"
+   }
+  },
+  "U6": {
+   "value": "AP63205WU-7",
+   "footprint": "Package_TO_SOT_SMD:TSOT-23-6",
+   "symbol": "23bcb500-2d91-47bc-bc60-c9f2e4619c34",
+   "fields": {
+    "Rating": "3.8-32 V in, 5 V 2 A, 1.1 MHz",
+    "MPN": "AP63205WU-7",
+    "Manufacturer": "Diodes Incorporated",
+    "Footprint": "Package_TO_SOT_SMD:TSOT-23-6",
+    "Datasheet": "https://www.diodes.com/assets/Datasheets/AP63200-AP63201-AP63203-AP63205.pdf",
+    "Description": "2A, 1.1MHz Buck DC/DC Converter, fixed 5.0V output voltage, TSOT-23-6"
+   }
+  },
+  "U7": {
+   "value": "TLV75533PDRV",
+   "footprint": "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm",
+   "symbol": "97762961-02ba-45b9-93ae-0ac9d5e90148",
+   "fields": {
+    "Rating": "3.3 V 0.5 A LDO, WSON-6 2 x 2 mm",
+    "MPN": "TLV75533PDRVR",
+    "Manufacturer": "Texas Instruments",
+    "Footprint": "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm",
+    "Datasheet": "http://www.ti.com/lit/ds/symlink/tlv755p.pdf",
+    "Description": "500mA Low Dropout Voltage Regulator, Fixed Output 3.3V, WSON6"
+   }
+  },
+  "U8": {
+   "value": "LP5907MFX-3.3",
+   "footprint": "Package_TO_SOT_SMD:SOT-23-5",
+   "symbol": "8351ac04-2b1b-4f26-9c37-648d9e05d565",
+   "fields": {
+    "Rating": "3.3 V 250 mA low-noise LDO, SOT-23-5",
+    "MPN": "LP5907MFX-3.3/NOPB",
+    "Manufacturer": "Texas Instruments",
+    "Footprint": "Package_TO_SOT_SMD:SOT-23-5",
+    "Datasheet": "http://www.ti.com/lit/ds/symlink/lp5907.pdf",
+    "Description": "250-mA Ultra-Low-Noise Low-IQ LDO, 3.3V, SOT-23"
+   }
+  },
+  "U9": {
+   "value": "USBLC6-2SC6",
+   "footprint": "Package_TO_SOT_SMD:SOT-23-6",
+   "symbol": "e05499bb-e04b-4887-bdbc-ff3b50581395",
+   "fields": {
+    "Rating": "ESD array for D+ / D- / VBUS, SOT-23-6",
+    "MPN": "USBLC6-2SC6",
+    "Manufacturer": "STMicroelectronics",
+    "Footprint": "Package_TO_SOT_SMD:SOT-23-6",
+    "Datasheet": "https://www.st.com/resource/en/datasheet/usblc6-2.pdf",
+    "Description": "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
+   }
+  },
+  "Y1": {
+   "value": "8MHz",
+   "footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+   "symbol": "79717048-3c43-4644-b5f0-be1187cab71a",
+   "fields": {
+    "Rating": "8 MHz, 3.2 x 2.5 mm, load 10 pF, ESR 400 Ohm max, C0 3 pF max, 100 uW max (as reported from abm8.pdf)",
+    "MPN": "ABM8-8.000MHZ-10-1-U-T",
+    "Manufacturer": "Abracon",
+    "Footprint": "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm",
+    "Datasheet": "~",
+    "Description": "Four pin crystal, GND on pins 2 and 4"
+   }
+  }
+ },
+ "nets": {
+  "+3V3": [
+   [
+    "C10",
+    "1",
+    ""
+   ],
+   [
+    "C13",
+    "1",
+    ""
+   ],
+   [
+    "C14",
+    "1",
+    ""
+   ],
+   [
+    "C15",
+    "1",
+    ""
+   ],
+   [
+    "C16",
+    "1",
+    ""
+   ],
+   [
+    "C17",
+    "1",
+    ""
+   ],
+   [
+    "C18",
+    "1",
+    ""
+   ],
+   [
+    "C34",
+    "1",
+    ""
+   ],
+   [
+    "R14",
+    "1",
+    ""
+   ],
+   [
+    "R15",
+    "1",
+    ""
+   ],
+   [
+    "R16",
+    "2",
+    ""
+   ],
+   [
+    "R18",
+    "2",
+    ""
+   ],
+   [
+    "R19",
+    "1",
+    ""
+   ],
+   [
+    "R20",
+    "1",
+    ""
+   ],
+   [
+    "R21",
+    "2",
+    ""
+   ],
+   [
+    "R22",
+    "2",
+    ""
+   ],
+   [
+    "SW1",
+    "1",
+    "1"
+   ],
+   [
+    "TP11",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "1",
+    "VBAT"
+   ],
+   [
+    "U1",
+    "19",
+    "VDD"
+   ],
+   [
+    "U1",
+    "32",
+    "VDD"
+   ],
+   [
+    "U1",
+    "48",
+    "VDD"
+   ],
+   [
+    "U1",
+    "64",
+    "VDD"
+   ],
+   [
+    "U5",
+    "8",
+    "VCC"
+   ],
+   [
+    "U7",
+    "1",
+    "OUT"
+   ]
+  ],
+  "+5V": [
+   [
+    "C4",
+    "1",
+    ""
+   ],
+   [
+    "C5",
+    "1",
+    ""
+   ],
+   [
+    "C9",
+    "1",
+    ""
+   ],
+   [
+    "D3",
+    "1",
+    "K"
+   ],
+   [
+    "D4",
+    "1",
+    "K"
+   ],
+   [
+    "J6",
+    "1",
+    "Pin_1"
+   ],
+   [
+    "J7",
+    "1",
+    "Pin_1"
+   ],
+   [
+    "JP1",
+    "2",
+    "B"
+   ],
+   [
+    "L1",
+    "2",
+    "2"
+   ],
+   [
+    "R24",
+    "1",
+    ""
+   ],
+   [
+    "TP14",
+    "1",
+    "1"
+   ],
+   [
+    "U6",
+    "1",
+    "FB"
+   ],
+   [
+    "U7",
+    "4",
+    "EN"
+   ],
+   [
+    "U7",
+    "6",
+    "IN"
+   ]
+  ],
+  "/5V_FILT": [
+   [
+    "C11",
+    "1",
+    ""
+   ],
+   [
+    "FB1",
+    "2",
+    ""
+   ],
+   [
+    "U8",
+    "1",
+    "IN"
+   ],
+   [
+    "U8",
+    "3",
+    "EN"
+   ]
+  ],
+  "/ADC_SPARE": [
+   [
+    "TP8",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "10",
+    "PC2"
+   ]
+  ],
+  "/BOOT0": [
+   [
+    "R12",
+    "1",
+    ""
+   ],
+   [
+    "SW1",
+    "2",
+    "2"
+   ],
+   [
+    "U1",
+    "60",
+    "BOOT0"
+   ]
+  ],
+  "/BOOT1": [
+   [
+    "R13",
+    "1",
+    ""
+   ],
+   [
+    "U1",
+    "28",
+    "PB2"
+   ]
+  ],
+  "/BUZZER": [
+   [
+    "Q1",
+    "1",
+    "G"
+   ],
+   [
+    "R17",
+    "1",
+    ""
+   ],
+   [
+    "U1",
+    "55",
+    "PB3"
+   ]
+  ],
+  "/CRSF_RX": [
+   [
+    "J6",
+    "3",
+    "Pin_3"
+   ],
+   [
+    "U1",
+    "59",
+    "PB7"
+   ]
+  ],
+  "/CRSF_TX": [
+   [
+    "J6",
+    "4",
+    "Pin_4"
+   ],
+   [
+    "U1",
+    "58",
+    "PB6"
+   ]
+  ],
+  "/CURR_SENSE": [
+   [
+    "TP7",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "9",
+    "PC1"
+   ]
+  ],
+  "/ESC_SIG": [
+   [
+    "J3",
+    "3",
+    "Pin_3"
+   ],
+   [
+    "R11",
+    "2",
+    ""
+   ]
+  ],
+  "/FLASH_CS": [
+   [
+    "R16",
+    "1",
+    ""
+   ],
+   [
+    "U1",
+    "50",
+    "PA15"
+   ],
+   [
+    "U5",
+    "1",
+    "~{CS}"
+   ]
+  ],
+  "/FLASH_MISO": [
+   [
+    "U1",
+    "52",
+    "PC11"
+   ],
+   [
+    "U5",
+    "2",
+    "DO/IO_{1}"
+   ]
+  ],
+  "/FLASH_MOSI": [
+   [
+    "U1",
+    "53",
+    "PC12"
+   ],
+   [
+    "U5",
+    "5",
+    "DI/IO_{0}"
+   ]
+  ],
+  "/FLASH_SCK": [
+   [
+    "U1",
+    "51",
+    "PC10"
+   ],
+   [
+    "U5",
+    "6",
+    "CLK"
+   ]
+  ],
+  "/GPS_RX": [
+   [
+    "J7",
+    "4",
+    "Pin_4"
+   ],
+   [
+    "U1",
+    "17",
+    "PA3"
+   ]
+  ],
+  "/GPS_TX": [
+   [
+    "J7",
+    "3",
+    "Pin_3"
+   ],
+   [
+    "U1",
+    "16",
+    "PA2"
+   ]
+  ],
+  "/HSE_IN": [
+   [
+    "C24",
+    "1",
+    ""
+   ],
+   [
+    "U1",
+    "5",
+    "PH0"
+   ],
+   [
+    "Y1",
+    "1",
+    "1"
+   ]
+  ],
+  "/HSE_OUT": [
+   [
+    "R23",
+    "2",
+    ""
+   ],
+   [
+    "U1",
+    "6",
+    "PH1"
+   ]
+  ],
+  "/I2C1_SCL": [
+   [
+    "J7",
+    "6",
+    "Pin_6"
+   ],
+   [
+    "R14",
+    "2",
+    ""
+   ],
+   [
+    "U1",
+    "61",
+    "PB8"
+   ],
+   [
+    "U4",
+    "4",
+    "SCK"
+   ]
+  ],
+  "/I2C1_SDA": [
+   [
+    "J7",
+    "5",
+    "Pin_5"
+   ],
+   [
+    "R15",
+    "2",
+    ""
+   ],
+   [
+    "U1",
+    "62",
+    "PB9"
+   ],
+   [
+    "U4",
+    "3",
+    "SDI"
+   ]
+  ],
+  "/IMU1_CS": [
+   [
+    "U1",
+    "20",
+    "PA4"
+   ],
+   [
+    "U2",
+    "12",
+    "CS"
+   ]
+  ],
+  "/IMU1_INT": [
+   [
+    "U1",
+    "24",
+    "PC4"
+   ],
+   [
+    "U2",
+    "4",
+    "INT1"
+   ]
+  ],
+  "/IMU1_MISO": [
+   [
+    "U1",
+    "22",
+    "PA6"
+   ],
+   [
+    "U2",
+    "1",
+    "SDO"
+   ]
+  ],
+  "/IMU1_MOSI": [
+   [
+    "U1",
+    "23",
+    "PA7"
+   ],
+   [
+    "U2",
+    "14",
+    "SDI"
+   ]
+  ],
+  "/IMU1_SCK": [
+   [
+    "U1",
+    "21",
+    "PA5"
+   ],
+   [
+    "U2",
+    "13",
+    "SCLK"
+   ]
+  ],
+  "/IMU2_CS": [
+   [
+    "U1",
+    "33",
+    "PB12"
+   ],
+   [
+    "U3",
+    "12",
+    "CSB"
+   ]
+  ],
+  "/IMU2_INT": [
+   [
+    "U1",
+    "25",
+    "PC5"
+   ],
+   [
+    "U3",
+    "4",
+    "INT1"
+   ]
+  ],
+  "/IMU2_MISO": [
+   [
+    "U1",
+    "35",
+    "PB14"
+   ],
+   [
+    "U3",
+    "1",
+    "SDO"
+   ]
+  ],
+  "/IMU2_MOSI": [
+   [
+    "U1",
+    "36",
+    "PB15"
+   ],
+   [
+    "U3",
+    "14",
+    "SDx"
+   ]
+  ],
+  "/IMU2_SCK": [
+   [
+    "U1",
+    "34",
+    "PB13"
+   ],
+   [
+    "U3",
+    "13",
+    "SCx"
+   ]
+  ],
+  "/LED1": [
+   [
+    "D5",
+    "1",
+    "K"
+   ],
+   [
+    "U1",
+    "57",
+    "PB5"
+   ]
+  ],
+  "/LED2": [
+   [
+    "D6",
+    "1",
+    "K"
+   ],
+   [
+    "U1",
+    "56",
+    "PB4"
+   ]
+  ],
+  "/LED_STRIP": [
+   [
+    "TP6",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "41",
+    "PA8"
+   ]
+  ],
+  "/MOTOR2": [
+   [
+    "TP5",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "27",
+    "PB1"
+   ]
+  ],
+  "/NRST": [
+   [
+    "C23",
+    "1",
+    ""
+   ],
+   [
+    "TP13",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "7",
+    "NRST"
+   ]
+  ],
+  "/SERVO_L_PWM": [
+   [
+    "R5",
+    "2",
+    ""
+   ],
+   [
+    "U1",
+    "37",
+    "PC6"
+   ]
+  ],
+  "/SERVO_R_PWM": [
+   [
+    "R6",
+    "2",
+    ""
+   ],
+   [
+    "U1",
+    "38",
+    "PC7"
+   ]
+  ],
+  "/SERVO_SENSE": [
+   [
+    "C7",
+    "1",
+    ""
+   ],
+   [
+    "R3",
+    "2",
+    ""
+   ],
+   [
+    "R4",
+    "1",
+    ""
+   ],
+   [
+    "U1",
+    "11",
+    "PC3"
+   ]
+  ],
+  "/SWCLK": [
+   [
+    "TP10",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "49",
+    "PA14"
+   ]
+  ],
+  "/SWDIO": [
+   [
+    "TP9",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "46",
+    "PA13"
+   ]
+  ],
+  "/UART3_RX": [
+   [
+    "TP2",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "30",
+    "PB11"
+   ]
+  ],
+  "/UART3_TX": [
+   [
+    "TP1",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "29",
+    "PB10"
+   ]
+  ],
+  "/UART4_RX": [
+   [
+    "TP4",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "15",
+    "PA1"
+   ]
+  ],
+  "/UART4_TX": [
+   [
+    "TP3",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "14",
+    "PA0"
+   ]
+  ],
+  "/USB_DM": [
+   [
+    "J5",
+    "A7",
+    "D-"
+   ],
+   [
+    "J5",
+    "B7",
+    "D-"
+   ],
+   [
+    "U1",
+    "44",
+    "PA11"
+   ],
+   [
+    "U9",
+    "1",
+    "I/O1"
+   ],
+   [
+    "U9",
+    "6",
+    "I/O1"
+   ]
+  ],
+  "/USB_DP": [
+   [
+    "J5",
+    "A6",
+    "D+"
+   ],
+   [
+    "J5",
+    "B6",
+    "D+"
+   ],
+   [
+    "U1",
+    "45",
+    "PA12"
+   ],
+   [
+    "U9",
+    "3",
+    "I/O2"
+   ],
+   [
+    "U9",
+    "4",
+    "I/O2"
+   ]
+  ],
+  "/VBAT_SENSE": [
+   [
+    "C6",
+    "1",
+    ""
+   ],
+   [
+    "R1",
+    "2",
+    ""
+   ],
+   [
+    "R2",
+    "1",
+    ""
+   ],
+   [
+    "U1",
+    "8",
+    "PC0"
+   ]
+  ],
+  "/VBUS_SENSE": [
+   [
+    "R10",
+    "1",
+    ""
+   ],
+   [
+    "R9",
+    "2",
+    ""
+   ],
+   [
+    "U1",
+    "42",
+    "PA9"
+   ]
+  ],
+  "/VIN_BUCK": [
+   [
+    "C1",
+    "1",
+    ""
+   ],
+   [
+    "C2",
+    "1",
+    ""
+   ],
+   [
+    "D2",
+    "1",
+    "K"
+   ],
+   [
+    "U6",
+    "2",
+    "EN"
+   ],
+   [
+    "U6",
+    "3",
+    "IN"
+   ]
+  ],
+  "3V3_SENS": [
+   [
+    "C12",
+    "1",
+    ""
+   ],
+   [
+    "C26",
+    "1",
+    ""
+   ],
+   [
+    "C27",
+    "1",
+    ""
+   ],
+   [
+    "C28",
+    "1",
+    ""
+   ],
+   [
+    "C29",
+    "1",
+    ""
+   ],
+   [
+    "C30",
+    "1",
+    ""
+   ],
+   [
+    "C31",
+    "1",
+    ""
+   ],
+   [
+    "C32",
+    "1",
+    ""
+   ],
+   [
+    "C33",
+    "1",
+    ""
+   ],
+   [
+    "U2",
+    "5",
+    "VDDIO"
+   ],
+   [
+    "U2",
+    "8",
+    "VDD"
+   ],
+   [
+    "U3",
+    "5",
+    "VDDIO"
+   ],
+   [
+    "U3",
+    "8",
+    "VDD"
+   ],
+   [
+    "U4",
+    "2",
+    "CSB"
+   ],
+   [
+    "U4",
+    "6",
+    "VDDIO"
+   ],
+   [
+    "U4",
+    "8",
+    "VDD"
+   ],
+   [
+    "U8",
+    "5",
+    "OUT"
+   ]
+  ],
+  "5V_SERVO": [
+   [
+    "C8",
+    "1",
+    ""
+   ],
+   [
+    "J1",
+    "2",
+    "Pin_2"
+   ],
+   [
+    "J2",
+    "2",
+    "Pin_2"
+   ],
+   [
+    "J4",
+    "3",
+    "Pin_3"
+   ],
+   [
+    "JP1",
+    "1",
+    "A"
+   ],
+   [
+    "R3",
+    "1",
+    ""
+   ]
+  ],
+  "GND": [
+   [
+    "C1",
+    "2",
+    ""
+   ],
+   [
+    "C10",
+    "2",
+    ""
+   ],
+   [
+    "C11",
+    "2",
+    ""
+   ],
+   [
+    "C12",
+    "2",
+    ""
+   ],
+   [
+    "C13",
+    "2",
+    ""
+   ],
+   [
+    "C14",
+    "2",
+    ""
+   ],
+   [
+    "C15",
+    "2",
+    ""
+   ],
+   [
+    "C16",
+    "2",
+    ""
+   ],
+   [
+    "C17",
+    "2",
+    ""
+   ],
+   [
+    "C18",
+    "2",
+    ""
+   ],
+   [
+    "C19",
+    "2",
+    ""
+   ],
+   [
+    "C2",
+    "2",
+    ""
+   ],
+   [
+    "C20",
+    "2",
+    ""
+   ],
+   [
+    "C21",
+    "2",
+    ""
+   ],
+   [
+    "C22",
+    "2",
+    ""
+   ],
+   [
+    "C23",
+    "2",
+    ""
+   ],
+   [
+    "C24",
+    "2",
+    ""
+   ],
+   [
+    "C25",
+    "2",
+    ""
+   ],
+   [
+    "C26",
+    "2",
+    ""
+   ],
+   [
+    "C27",
+    "2",
+    ""
+   ],
+   [
+    "C28",
+    "2",
+    ""
+   ],
+   [
+    "C29",
+    "2",
+    ""
+   ],
+   [
+    "C30",
+    "2",
+    ""
+   ],
+   [
+    "C31",
+    "2",
+    ""
+   ],
+   [
+    "C32",
+    "2",
+    ""
+   ],
+   [
+    "C33",
+    "2",
+    ""
+   ],
+   [
+    "C34",
+    "2",
+    ""
+   ],
+   [
+    "C35",
+    "2",
+    ""
+   ],
+   [
+    "C4",
+    "2",
+    ""
+   ],
+   [
+    "C5",
+    "2",
+    ""
+   ],
+   [
+    "C6",
+    "2",
+    ""
+   ],
+   [
+    "C7",
+    "2",
+    ""
+   ],
+   [
+    "C8",
+    "2",
+    ""
+   ],
+   [
+    "C9",
+    "2",
+    ""
+   ],
+   [
+    "D1",
+    "2",
+    "A2"
+   ],
+   [
+    "J1",
+    "3",
+    "Pin_3"
+   ],
+   [
+    "J2",
+    "3",
+    "Pin_3"
+   ],
+   [
+    "J3",
+    "2",
+    "Pin_2"
+   ],
+   [
+    "J4",
+    "2",
+    "Pin_2"
+   ],
+   [
+    "J5",
+    "A1",
+    "GND"
+   ],
+   [
+    "J5",
+    "A12",
+    "GND"
+   ],
+   [
+    "J5",
+    "B1",
+    "GND"
+   ],
+   [
+    "J5",
+    "B12",
+    "GND"
+   ],
+   [
+    "J5",
+    "S1",
+    "SHIELD"
+   ],
+   [
+    "J6",
+    "2",
+    "Pin_2"
+   ],
+   [
+    "J6",
+    "MP",
+    "MountPin"
+   ],
+   [
+    "J7",
+    "2",
+    "Pin_2"
+   ],
+   [
+    "J7",
+    "MP",
+    "MountPin"
+   ],
+   [
+    "Q1",
+    "2",
+    "S"
+   ],
+   [
+    "R10",
+    "2",
+    ""
+   ],
+   [
+    "R12",
+    "2",
+    ""
+   ],
+   [
+    "R13",
+    "2",
+    ""
+   ],
+   [
+    "R17",
+    "2",
+    ""
+   ],
+   [
+    "R2",
+    "2",
+    ""
+   ],
+   [
+    "R4",
+    "2",
+    ""
+   ],
+   [
+    "R7",
+    "2",
+    ""
+   ],
+   [
+    "R8",
+    "2",
+    ""
+   ],
+   [
+    "TP12",
+    "1",
+    "1"
+   ],
+   [
+    "U1",
+    "12",
+    "VSSA"
+   ],
+   [
+    "U1",
+    "18",
+    "VSS"
+   ],
+   [
+    "U1",
+    "63",
+    "VSS"
+   ],
+   [
+    "U2",
+    "6",
+    "GND"
+   ],
+   [
+    "U2",
+    "7",
+    "RESV"
+   ],
+   [
+    "U2",
+    "9",
+    "FSYNC"
+   ],
+   [
+    "U3",
+    "6",
+    "GNDIO"
+   ],
+   [
+    "U3",
+    "7",
+    "GND"
+   ],
+   [
+    "U4",
+    "1",
+    "GND"
+   ],
+   [
+    "U4",
+    "5",
+    "SDO"
+   ],
+   [
+    "U4",
+    "7",
+    "GND"
+   ],
+   [
+    "U5",
+    "4",
+    "GND"
+   ],
+   [
+    "U5",
+    "9",
+    "EP"
+   ],
+   [
+    "U6",
+    "4",
+    "GND"
+   ],
+   [
+    "U7",
+    "3",
+    "GND"
+   ],
+   [
+    "U7",
+    "7",
+    "GND"
+   ],
+   [
+    "U8",
+    "2",
+    "GND"
+   ],
+   [
+    "U9",
+    "2",
+    "GND"
+   ],
+   [
+    "Y1",
+    "2",
+    "2"
+   ],
+   [
+    "Y1",
+    "4",
+    "4"
+   ]
+  ],
+  "Net-(C25-Pad1)": [
+   [
+    "C25",
+    "1",
+    ""
+   ],
+   [
+    "R23",
+    "1",
+    ""
+   ],
+   [
+    "Y1",
+    "3",
+    "3"
+   ]
+  ],
+  "Net-(D3-A)": [
+   [
+    "D3",
+    "2",
+    "A"
+   ],
+   [
+    "R25",
+    "2",
+    ""
+   ]
+  ],
+  "Net-(D4-A)": [
+   [
+    "D4",
+    "2",
+    "A"
+   ],
+   [
+    "Q1",
+    "3",
+    "D"
+   ],
+   [
+    "TP15",
+    "1",
+    "1"
+   ]
+  ],
+  "Net-(D5-A)": [
+   [
+    "D5",
+    "2",
+    "A"
+   ],
+   [
+    "R19",
+    "2",
+    ""
+   ]
+  ],
+  "Net-(D6-A)": [
+   [
+    "D6",
+    "2",
+    "A"
+   ],
+   [
+    "R20",
+    "2",
+    ""
+   ]
+  ],
+  "Net-(FB1-Pad1)": [
+   [
+    "FB1",
+    "1",
+    ""
+   ],
+   [
+    "R24",
+    "2",
+    ""
+   ]
+  ],
+  "Net-(J1-Pin_1)": [
+   [
+    "J1",
+    "1",
+    "Pin_1"
+   ],
+   [
+    "R5",
+    "1",
+    ""
+   ]
+  ],
+  "Net-(J2-Pin_1)": [
+   [
+    "J2",
+    "1",
+    "Pin_1"
+   ],
+   [
+    "R6",
+    "1",
+    ""
+   ]
+  ],
+  "Net-(J5-CC1)": [
+   [
+    "J5",
+    "A5",
+    "CC1"
+   ],
+   [
+    "R7",
+    "1",
+    ""
+   ]
+  ],
+  "Net-(J5-CC2)": [
+   [
+    "J5",
+    "B5",
+    "CC2"
+   ],
+   [
+    "R8",
+    "1",
+    ""
+   ]
+  ],
+  "Net-(U1-PB0)": [
+   [
+    "R11",
+    "1",
+    ""
+   ],
+   [
+    "U1",
+    "26",
+    "PB0"
+   ]
+  ],
+  "Net-(U1-VCAP_1)": [
+   [
+    "C21",
+    "1",
+    ""
+   ],
+   [
+    "U1",
+    "31",
+    "VCAP_1"
+   ]
+  ],
+  "Net-(U1-VCAP_2)": [
+   [
+    "C22",
+    "1",
+    ""
+   ],
+   [
+    "U1",
+    "47",
+    "VCAP_2"
+   ]
+  ],
+  "Net-(U5-~{HOLD}{slash}~{RESET}{slash}IO_{3})": [
+   [
+    "R22",
+    "1",
+    ""
+   ],
+   [
+    "U5",
+    "7",
+    "~{HOLD}/~{RESET}/IO_{3}"
+   ]
+  ],
+  "Net-(U5-~{WP}{slash}IO_{2})": [
+   [
+    "R21",
+    "1",
+    ""
+   ],
+   [
+    "U5",
+    "3",
+    "~{WP}/IO_{2}"
+   ]
+  ],
+  "Net-(U6-BST)": [
+   [
+    "C3",
+    "1",
+    ""
+   ],
+   [
+    "U6",
+    "6",
+    "BST"
+   ]
+  ],
+  "Net-(U6-SW)": [
+   [
+    "C3",
+    "2",
+    ""
+   ],
+   [
+    "L1",
+    "1",
+    "1"
+   ],
+   [
+    "U6",
+    "5",
+    "SW"
+   ]
+  ],
+  "VBAT": [
+   [
+    "D1",
+    "1",
+    "A1"
+   ],
+   [
+    "D2",
+    "2",
+    "A"
+   ],
+   [
+    "J3",
+    "1",
+    "Pin_1"
+   ],
+   [
+    "J4",
+    "1",
+    "Pin_1"
+   ],
+   [
+    "R1",
+    "1",
+    ""
+   ]
+  ],
+  "VBUS": [
+   [
+    "C35",
+    "1",
+    ""
+   ],
+   [
+    "J5",
+    "A4",
+    "VBUS"
+   ],
+   [
+    "J5",
+    "A9",
+    "VBUS"
+   ],
+   [
+    "J5",
+    "B4",
+    "VBUS"
+   ],
+   [
+    "J5",
+    "B9",
+    "VBUS"
+   ],
+   [
+    "R25",
+    "1",
+    ""
+   ],
+   [
+    "R9",
+    "1",
+    ""
+   ],
+   [
+    "U9",
+    "5",
+    "VBUS"
+   ]
+  ],
+  "VDDA": [
+   [
+    "C19",
+    "1",
+    ""
+   ],
+   [
+    "C20",
+    "1",
+    ""
+   ],
+   [
+    "R18",
+    "1",
+    ""
+   ],
+   [
+    "U1",
+    "13",
+    "VDDA"
+   ]
+  ],
+  "unconnected-(J5-SBU1-PadA8)": [
+   [
+    "J5",
+    "A8",
+    "SBU1"
+   ]
+  ],
+  "unconnected-(J5-SBU2-PadB8)": [
+   [
+    "J5",
+    "B8",
+    "SBU2"
+   ]
+  ],
+  "unconnected-(U1-PA10-Pad43)": [
+   [
+    "U1",
+    "43",
+    "PA10"
+   ]
+  ],
+  "unconnected-(U1-PC8-Pad39)": [
+   [
+    "U1",
+    "39",
+    "PC8"
+   ]
+  ],
+  "unconnected-(U1-PC9-Pad40)": [
+   [
+    "U1",
+    "40",
+    "PC9"
+   ]
+  ],
+  "unconnected-(U1-PC13-Pad2)": [
+   [
+    "U1",
+    "2",
+    "PC13"
+   ]
+  ],
+  "unconnected-(U1-PC14-Pad3)": [
+   [
+    "U1",
+    "3",
+    "PC14"
+   ]
+  ],
+  "unconnected-(U1-PC15-Pad4)": [
+   [
+    "U1",
+    "4",
+    "PC15"
+   ]
+  ],
+  "unconnected-(U1-PD2-Pad54)": [
+   [
+    "U1",
+    "54",
+    "PD2"
+   ]
+  ],
+  "unconnected-(U2-RESV-Pad2)": [
+   [
+    "U2",
+    "2",
+    "RESV"
+   ]
+  ],
+  "unconnected-(U2-RESV-Pad3)": [
+   [
+    "U2",
+    "3",
+    "RESV"
+   ]
+  ],
+  "unconnected-(U2-RESV-Pad10)": [
+   [
+    "U2",
+    "10",
+    "RESV"
+   ]
+  ],
+  "unconnected-(U2-RESV-Pad11)": [
+   [
+    "U2",
+    "11",
+    "RESV"
+   ]
+  ],
+  "unconnected-(U3-ASCx-Pad3)": [
+   [
+    "U3",
+    "3",
+    "ASCx"
+   ]
+  ],
+  "unconnected-(U3-ASDx-Pad2)": [
+   [
+    "U3",
+    "2",
+    "ASDx"
+   ]
+  ],
+  "unconnected-(U3-INT2-Pad9)": [
+   [
+    "U3",
+    "9",
+    "INT2"
+   ]
+  ],
+  "unconnected-(U3-OCSB-Pad10)": [
+   [
+    "U3",
+    "10",
+    "OCSB"
+   ]
+  ],
+  "unconnected-(U3-OSDO-Pad11)": [
+   [
+    "U3",
+    "11",
+    "OSDO"
+   ]
+  ],
+  "unconnected-(U7-NC-Pad2)": [
+   [
+    "U7",
+    "2",
+    "NC"
+   ]
+  ],
+  "unconnected-(U7-NC-Pad5)": [
+   [
+    "U7",
+    "5",
+    "NC"
+   ]
+  ],
+  "unconnected-(U8-NC-Pad4)": [
+   [
+    "U8",
+    "4",
+    "NC"
+   ]
+  ]
+ }
+}
