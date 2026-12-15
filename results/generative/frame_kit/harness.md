@@ -1,3 +1,5 @@
+> **A3 v4 override • HOLD** — [connection schedule and stop conditions](../../../docs/wiring.md). J4.1 is live battery copper: leave insulated and unwired. J4.2 ground, J4.3 regulated 5 V servo supply only; JP1 open. Prior cut lengths below are study values.
+
 # bird3 wiring harness: leads, plugs and ties
 
 Written by `tools/harness_table.py` from `results/generative/frame_kit/harness.json` (`tools/freecad/build_wiring.py`).  Lengths are the centrelines of the modelled cables; "cut" is the length to cut where it differs (the two ESC leads have to reach over the whole slide of the battery).  Leads that belong to a bought part carry no mass here.

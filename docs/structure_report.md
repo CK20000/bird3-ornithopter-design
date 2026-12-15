@@ -1,3 +1,7 @@
+> **Historical study only.** Do not fabricate, procure or commission from this document. See the [v4 project and acceptance record](../../README.md), the [current purchasing holds](bird3_cost_LK.xlsx) and [loom corrections](wiring.md).
+
+> **V4 / HOLD**: 2.2 mm bundle clearance and 17 N load margins are superseded screens. At Ø2.66 mm, estimated harness clearance is only 2.896 mm vs 3 mm required. No manufacture, power or motion release.
+
 # bird3 structure, connector FEA and vibration
 
 **Revision 2 hinge-line frame · Saved analyses, 13 December 2026**

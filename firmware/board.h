@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// bird3_fc, schematic rev 0.1, layout rev B: every fact the firmware takes from the
+// bird3_fc, schematic rev 0.1, layout rev B4: every fact the firmware takes from the
 // board, as drawn in the KiCad project (bird3_fc.kicad_sch, bird3_fc.net,
 // bird3_fc.kicad_pcb).
 // `python build.py pcb` compares each row and constant below with those files.
@@ -10,7 +10,7 @@
 
 // Project, revision of the schematic (its title block) and revision of the layout
 // (first word of the title block of the board file).  `status` prints this name.
-#define B3_BOARD_NAME "bird3_fc-0.1-B"
+#define B3_BOARD_NAME "bird3_fc-0.1-B4"
 
 // U1, STM32F405RGT6 (LQFP-64).
 //  signal      port pin  first state   AF  MCU function    KiCad net         pin at the other end

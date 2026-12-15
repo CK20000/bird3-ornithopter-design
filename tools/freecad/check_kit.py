@@ -1,6 +1,6 @@
 # FreeCAD macro: assembly checks and manufacturing exports of the bird3 frame kit (cad/bird3_airframe.FCStd)
 #
-#     exec(open(r"tools/freecad/check_kit.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/check_kit.py").read())
 #     report = check_assembly(App.getDocument("bird3_airframe"))     # interference + "nothing floats"
 #     export_kit(App.getDocument("bird3_airframe"))                   # masses, STL, STEP, DXF, clearance meshes
 #
@@ -16,7 +16,7 @@ import os
 
 import FreeCAD as App
 
-ROOT = "C:/bird3-ornithopter-design"
+ROOT = "D:/vector/ornithopter-v4/ornithopter-v3"
 EXPECTED = ("self-tapping", "into standoff", "tapped M2", "thread")
 NO_MASS = ("part of the servo", "PCB", "part of the wing", "bought part")     # counted with the bought component
 DENSITY = {"PA12": 1.01e-3, "pultruded carbon rod": 1.55e-3, "CFRP plate 1.0 mm": 1.55e-3, "CFRP rod": 1.55e-3,
@@ -134,7 +134,7 @@ def wiring_clashes(doc, least=0.02, near=1.0, names=None):
     within `near` mm without touching, [(wire, other, gap mm)].  Wires that end on a pad or in a cup touch it:
     contact is no clash.
     names: test these parts of the harness only (object names).  The whole harness takes more than a minute
-    (distances to the gears): in the GUI it is tested in pieces of a few parts each (development log 1, 55)."""
+    (distances to the gears): in the GUI it is tested in pieces of a few parts each (FAILURES.md 1, 55)."""
     wiring = [it for it in assembly_items(doc, groups=("Wiring",)) if it[1] == "kit"]
     others = assembly_items(doc, groups=("FrameKit", "WingsAndTail"))
     clashes, close = [], []
@@ -166,7 +166,7 @@ def component_clashes(doc, least=0.02, near=0.5, extra=("KitFlightControllerBoar
     """Every bought part (battery, ESC, BEC, receiver, GPS, servos), the flight controller and the tape of the BEC
     against every other solid of the assembly: [(part, other, overlap mm3)] and, for what comes within `near` mm
     without touching, [(part, other, gap mm)].  A part in its seat touches it (overlap 0): that is no clash.
-    Takes seconds: run it with wiring_clashes after EVERY rebuild of the kit or of the wiring (development log 56 - the
+    Takes seconds: run it with wiring_clashes after EVERY rebuild of the kit or of the wiring (FAILURES.md 56 - the
     BEC stood in the foot of a tray bracket and only the complete check_assembly would have seen it)."""
     items = assembly_items(doc)
     chosen = [item for item in items if item[1] == "component" or item[3].Name in extra]
@@ -200,7 +200,7 @@ def export_kit(doc, clearance=True, stages=EXPORT_STAGES, budget=None, resume=Fa
     of the tray and the fin, and the bought parts as placed (components.json).
     stages: what to write besides kit_parts.json, which is always written.  All of it takes two minutes: in the
     GUI call it once per stage, and the stage "meshes" (90 s) in slices - budget = seconds per call, repeated
-    with resume=True until "meshes_done" is true (development log 1, 55).
+    with resume=True until "meshes_done" is true (FAILURES.md 1, 55).
     only: object names - the stage "meshes" writes the files of these parts again and leaves all others as they are
     (after a small change: one cable rerouted, one part reshaped)."""
     import time
@@ -248,7 +248,7 @@ def export_kit(doc, clearance=True, stages=EXPORT_STAGES, budget=None, resume=Fa
             continue
         safe = "".join(ch if ch.isalnum() else "_" for ch in label).strip("_")
         if material == "PA12":
-            # print file: 0.02 mm, unless the trial at 0.1 mm says that makes one long native call (development log 1)
+            # print file: 0.02 mm, unless the trial at 0.1 mm says that makes one long native call (FAILURES_cad 1)
             print_points, print_facets, _ = _mate_mesh(shape, 0.02, most=250000, long_parts=0.02)
             Mesh.Mesh((print_points, print_facets)).write(f"{print_dir}/{safe}.stl")
         if clearance and group != "" and not moving:
@@ -357,7 +357,7 @@ def export_wing_poses(doc, reach=110.0, tolerance=0.05):
 # overlap volume of every pair.  Part 2 is tools/mate_check.py (plain Python): contact areas, what holds every
 # part, what it could still slide along.
 #
-#     exec(open(r"tools/freecad/check_kit.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/check_kit.py").read())
 #     export_mates(App.getDocument("bird3_airframe"))            # -> build/mates/*.npz, parts.json, overlaps.json
 #         (in the GUI, in slices below a minute:  export_mates(doc, budget=35), then export_mates(doc, budget=35,
 #          resume=True) until "done", then mate_overlaps(doc, budget=35) until "done")
@@ -402,7 +402,7 @@ def _mate_mesh(shape, deflection, most=60000, long_parts=0.05):
     """Triangles of one solid for the mate check: (points, facets, deflection used).  Wanted: `deflection` for
     small parts, 0.05 mm for long ones (sails, spars).  A swept liner or wire makes hundreds of thousands of
     facets at that, in ONE native call of half a minute - and the script bridge of the GUI gives up on a single
-    long native call, whatever the time budget of the script (development log 58).  So a trial at 0.1 mm comes first
+    long native call, whatever the time budget of the script (FAILURES.md 58).  So a trial at 0.1 mm comes first
     (fast), and the facets it has tell what the wanted deflection would make (they grow with the root of 1 / d on
     surfaces curved in one direction); a solid that would pass `most` gets the deflection that stays below it."""
     wanted = deflection if shape.BoundBox.DiagonalLength < 150.0 else long_parts
@@ -433,7 +433,7 @@ def export_mates(doc, out_dir=ROOT + "/build/mates", deflection=0.01, overlaps=T
     """Every solid as a triangle mesh (part_NNN.npz), parts.json and - with `overlaps` - overlaps.json.
 
     Without `budget` everything is done in one call: use that headless only.  In the GUI one call must stay below a
-    minute (development log 1, 55): give `budget` seconds; the call returns {"done": False, ...} when the time is up and
+    minute (FAILURES.md 1, 55): give `budget` seconds; the call returns {"done": False, ...} when the time is up and
     is repeated with resume=True until "done" is true; then mate_overlaps(doc, budget=...) is called the same way.
     One line per 25 solids goes to out_dir/meshes_progress.log."""
     import time

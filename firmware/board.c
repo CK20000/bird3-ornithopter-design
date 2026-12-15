@@ -239,11 +239,29 @@ static void pwm_init(const Config *cfg) {
     TIM8->CR1 = TIM_CR1_ARPE | TIM_CR1_CEN;
 }
 
-void apply_outputs(const Outputs *out) {
-    if (stalled) return;
-    TIM3->CCR3 = out->esc_us;
-    TIM8->CCR1 = out->left_us;
-    TIM8->CCR2 = out->right_us;
+// TIM6 counts microseconds within the current release. Keep an explicit
+// 50 us commit reserve, to be measured against hardware worst case.
+static bool same_release(uint32_t release) {
+    return !stalled && ms_count == release && !(TIM6->SR & TIM_SR_UIF) && TIM6->CNT < 950u;
+}
+
+bool apply_outputs(const Outputs *out, uint32_t release) {
+    __disable_irq();
+    bool valid = same_release(release);
+    if (valid) {
+        TIM8->CR1 |= TIM_CR1_UDIS;
+        TIM8->CCR1 = out->left_us;
+        TIM8->CCR2 = out->right_us;
+        TIM8->CR1 &= ~TIM_CR1_UDIS;
+        TIM3->CCR3 = out->esc_us;
+    } else {
+        stalled = true;
+        motor_off();
+        TIM8->CCR1 = left_park;
+        TIM8->CCR2 = right_park;
+    }
+    __enable_irq();
+    return valid;
 }
 
 static void tick_irq(void) {
@@ -261,13 +279,15 @@ bool deadline_fault(void) { return stalled; }
 
 // ---- IMU data-ready lines (U2.4 -> PC4, U3.4 -> PC5) ------------------------------------
 // The flight loop reads both sensors over SPI and does not depend on these nets.
-// Their rising edges are only counted, so that the bench can see both lines work.
-static volatile uint32_t drdy_edges[2];
+// Capture rising edges for comparison; the foreground rejects a sample spanning another edge.
+static volatile uint32_t drdy_edges[2], latest_edge_us[2];
+uint32_t drdy_time(unsigned unit) { return latest_edge_us[unit]; }
 static volatile uint8_t drdy_burst[2];
 static volatile bool drdy_storm;
 
 static void drdy_irq(unsigned i, uint32_t line) {
     EXTI->PR = line;
+    latest_edge_us[i] = micros();
     ++drdy_edges[i];
     // 1 kHz and 1.6 kHz are expected. A line that chatters is masked for good
     // before it can starve the foreground.
@@ -335,10 +355,16 @@ void start_clock(const Config *cfg) {
     drdy_start();
 }
 
-void kick_watchdog(void) {
-    if (stalled) return;
-    last_kick_ms = millis();
-    IWDG->KR = 0xaaaa;
+void kick_watchdog(uint32_t release) {
+    __disable_irq();
+    if (same_release(release)) {
+        last_kick_ms = release;
+        IWDG->KR = 0xaaaa;
+    } else {
+        stalled = true;
+        motor_off();
+    }
+    __enable_irq();
 }
 
 static bool adc(unsigned channel, uint16_t *value) {
@@ -366,6 +392,8 @@ typedef struct {
     uint8_t bytes[256];
     volatile uint8_t head, tail;
     volatile bool lost;
+    volatile uint32_t errors, burst_ms;
+    volatile uint8_t burst;
 } RxRing;
 
 static RxRing receiver, gps;
@@ -389,7 +417,15 @@ static void receive(USART_TypeDef *uart, RxRing *buffer, uint32_t sr) {
         uint8_t b = (uint8_t)uart->DR;
         uint8_t next = (uint8_t)(buffer->head + 1u);
         if (next == buffer->tail || (sr & (USART_SR_ORE | USART_SR_FE | USART_SR_NE | USART_SR_PE))) {
-            buffer->lost = true;
+            ++buffer->errors;
+            // Discard isolated bad bytes; CRC and parser timeout reject their frame.
+            // Never refresh the last valid timestamp. A dropped queue or burst is fatal.
+            if (ms_count - buffer->burst_ms >= 20) {
+                buffer->burst_ms = ms_count;
+                buffer->burst = 0;
+            }
+            if (next == buffer->tail || (sr & USART_SR_ORE) || ++buffer->burst >= 3)
+                buffer->lost = true;
             return;
         }
         buffer->bytes[buffer->head] = b;

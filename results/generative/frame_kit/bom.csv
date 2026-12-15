@@ -1,305 +1,308 @@
-kind,item,count,mass_g,material_or_process,file_or_note,assembly,source_ids
-bought,BEC Matek Micro BEC 6-30 V to 5 V / 1.5 A (supply of the two servos),1,1.0,power,catalogue mass,components,BEC
-bought,ESC Hobbywing XRotor Micro 20A (24 x 13.9 x 5.5 mm) with its leads,1,7.0,power,catalogue mass,components,ESC
-bought,"GPS + compass, M10 module 22 x 22 mm, on the cradle of the arch hub",1,7.8,avionics,catalogue mass,components,GPS
-bought,battery Gens ace 3S 1300 mAh 25C (72 x 35 x 24 mm) with leads and XT60,1,108.0,power,catalogue mass,components,Battery
-bought,"flight controller, 30.5 mm F405-class board on grommets",1,9.0,avionics,catalogue mass,components,FlightController
-bought,receiver RadioMaster RP1 V2 ExpressLRS with its T antenna,1,2.2,avionics,catalogue mass,components,Receiver
-bought,tail servo L Hitec HS-55 with lead and arm,1,8.0,controls,catalogue mass,components,ServoL
-bought,tail servo R Hitec HS-55 with lead and arm,1,8.0,controls,catalogue mass,components,ServoR
-printed,Elevon L elevon corner A (spine / leading edge),1,0.312,PA12,cad/print/kit/Elevon_L_elevon_corner_A__spine___leading_edge.stl,elevon_L,ElevonL_CornerA
-printed,"Elevon L elevon corner B (leading-edge kink, batten)",1,0.461,PA12,cad/print/kit/Elevon_L_elevon_corner_B__leading_edge_kink__batten.stl,elevon_L,ElevonL_CornerB
-printed,"Elevon L elevon root fitting (hub, spine socket, 10 mm horn)",1,0.653,PA12,cad/print/kit/Elevon_L_elevon_root_fitting__hub__spine_socket__10_mm_horn.stl,elevon_L,ElevonL_Fitting
-printed,Elevon L elevon spine end cap with the nock,1,0.105,PA12,cad/print/kit/Elevon_L_elevon_spine_end_cap_with_the_nock.stl,elevon_L,ElevonL_SpineCap
-printed,Elevon L elevon tip cap with the tip nock,1,0.081,PA12,cad/print/kit/Elevon_L_elevon_tip_cap_with_the_tip_nock.stl,elevon_L,ElevonL_TipCap
-rod,Elevon L elevon batten 1 x 159.6 mm,1,0.194,pultruded carbon rod,CFRP rod 1 mm,elevon_L,ElevonL_Batten
-rod,"Elevon L elevon leading edge, outer part 1.5 x 140.0 mm",1,0.384,pultruded carbon rod,CFRP rod 1.5 mm,elevon_L,ElevonL_LeOuter
-tube,"Elevon L elevon leading edge, root part: tube 3 x 2 x 38.5 mm",1,0.234,pultruded carbon tube,CFRP tube 3 x 2 mm,elevon_L,ElevonL_LeRoot
-tube,Elevon L elevon spine tube 3 x 2 x 246.0 mm,1,1.497,pultruded carbon tube,CFRP tube 3 x 2 mm,elevon_L,ElevonL_Spine
-wing/tail,"Elevon L elevon sail (membrane on top of the frame, rod pockets, hemmed trailing edge)",1,0.798,ripstop membrane 50 g/m2 (0.1 mm model),ripstop polyester 31 g/m2 (Icarex PC31 class),elevon_L,ElevonL_Membrane
-wing/tail,"Elevon L elevon sail corner patch, inner trailing-edge corner (Dacron, two layers)",1,0.055,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,elevon_L,ElevonL_PatchInner
-wing/tail,"Elevon L elevon sail corner patch, tip (Dacron, two layers)",1,0.098,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,elevon_L,ElevonL_PatchTip
-wing/tail,"Elevon L elevon sail eyelet, inner trailing-edge corner (brass, 2 mm)",1,0.053,brass,brass eyelet 2 mm (sail / leather eyelet),elevon_L,ElevonL_EyeletInner
-wing/tail,"Elevon L elevon sail eyelet, tip (brass, 2 mm)",1,0.053,brass,brass eyelet 2 mm (sail / leather eyelet),elevon_L,ElevonL_EyeletTip
-printed,Elevon R elevon corner A (spine / leading edge),1,0.312,PA12,cad/print/kit/Elevon_R_elevon_corner_A__spine___leading_edge.stl,elevon_R,ElevonR_CornerA
-printed,"Elevon R elevon corner B (leading-edge kink, batten)",1,0.461,PA12,cad/print/kit/Elevon_R_elevon_corner_B__leading_edge_kink__batten.stl,elevon_R,ElevonR_CornerB
-printed,"Elevon R elevon root fitting (hub, spine socket, 10 mm horn)",1,0.653,PA12,cad/print/kit/Elevon_R_elevon_root_fitting__hub__spine_socket__10_mm_horn.stl,elevon_R,ElevonR_Fitting
-printed,Elevon R elevon spine end cap with the nock,1,0.105,PA12,cad/print/kit/Elevon_R_elevon_spine_end_cap_with_the_nock.stl,elevon_R,ElevonR_SpineCap
-printed,Elevon R elevon tip cap with the tip nock,1,0.081,PA12,cad/print/kit/Elevon_R_elevon_tip_cap_with_the_tip_nock.stl,elevon_R,ElevonR_TipCap
-rod,Elevon R elevon batten 1 x 159.6 mm,1,0.194,pultruded carbon rod,CFRP rod 1 mm,elevon_R,ElevonR_Batten
-rod,"Elevon R elevon leading edge, outer part 1.5 x 140.0 mm",1,0.384,pultruded carbon rod,CFRP rod 1.5 mm,elevon_R,ElevonR_LeOuter
-tube,"Elevon R elevon leading edge, root part: tube 3 x 2 x 38.5 mm",1,0.234,pultruded carbon tube,CFRP tube 3 x 2 mm,elevon_R,ElevonR_LeRoot
-tube,Elevon R elevon spine tube 3 x 2 x 246.0 mm,1,1.497,pultruded carbon tube,CFRP tube 3 x 2 mm,elevon_R,ElevonR_Spine
-wing/tail,"Elevon R elevon sail (membrane on top of the frame, rod pockets, hemmed trailing edge)",1,0.798,ripstop membrane 50 g/m2 (0.1 mm model),ripstop polyester 31 g/m2 (Icarex PC31 class),elevon_R,ElevonR_Membrane
-wing/tail,"Elevon R elevon sail corner patch, inner trailing-edge corner (Dacron, two layers)",1,0.055,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,elevon_R,ElevonR_PatchInner
-wing/tail,"Elevon R elevon sail corner patch, tip (Dacron, two layers)",1,0.098,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,elevon_R,ElevonR_PatchTip
-wing/tail,"Elevon R elevon sail eyelet, inner trailing-edge corner (brass, 2 mm)",1,0.053,brass,brass eyelet 2 mm (sail / leather eyelet),elevon_R,ElevonR_EyeletInner
-wing/tail,"Elevon R elevon sail eyelet, tip (brass, 2 mm)",1,0.053,brass,brass eyelet 2 mm (sail / leather eyelet),elevon_R,ElevonR_EyeletTip
-hardware,"2 x 8 servo mounting screw, supplied with servo",4,0.9,steel,servo mounting screw 2 x 8 (supplied with the servo),fittings and mounts,KitScrew003; KitScrew002; KitScrew001; KitScrew
-hardware,BEC foam tape 14 x 10 x 1 mm,1,0.028,double-sided foam tape,double-sided foam tape 1 mm,fittings and mounts,KitBecTape
-hardware,"Battery pad, EVA 3 mm",1,0.413,EVA foam,EVA sheet 3 mm,fittings and mounts,KitPad
-hardware,"Battery strap, velcro 10 x 200 mm",2,1.654,velcro,velcro strap 10 x 200 mm,fittings and mounts,KitStrap2; KitStrap1
-hardware,"FC grommet, lower",4,0.136,silicone,"grommet, lower",fittings and mounts,KitFcHardware016; KitFcHardware011; KitFcHardware006; KitFcHardware001
-hardware,"FC grommet, upper",4,0.172,silicone,"grommet, upper",fittings and mounts,KitFcHardware017; KitFcHardware012; KitFcHardware007; KitFcHardware002
-hardware,"FC screw M3 x 4 nylon, under the tray",4,0.328,nylon,"screw M3 x 4 nylon, under the tray",fittings and mounts,KitFcHardware019; KitFcHardware014; KitFcHardware009; KitFcHardware004
-hardware,"FC screw M3 x 6 nylon, top",4,0.392,nylon,"screw M3 x 6 nylon, top",fittings and mounts,KitFcHardware018; KitFcHardware013; KitFcHardware008; KitFcHardware003
-hardware,FC standoff M3 nylon F-F 8 mm,4,0.596,nylon,standoff M3 nylon F-F 8 mm,fittings and mounts,KitFcHardware015; KitFcHardware010; KitFcHardware005; KitFcHardware
-hardware,"Flight controller, generic 30.5 mm board (36 x 36, 9 g)",1,0.0,PCB,30.5 x 30.5 mm flight controller (F405 class),fittings and mounts,KitFlightControllerBoard
-hardware,"M2 x 10 button head, tray/brackets into standoffs",4,1.388,stainless A2,M2 ISO 7380,fittings and mounts,KitScrew013; KitScrew012; KitScrew011; KitScrew010
-hardware,M2 x 3 brass heat-set insert,15,1.875,brass,"M2 x 3 mm heat-set insert for plastic, OD 3.2-3.5 mm (knurled brass)",fittings and mounts,KitInsert014; KitInsert013; KitInsert012; KitInsert011; KitInsert010; KitInsert009; KitInsert008; KitInsert007; KitInsert006; KitInsert005; KitInsert004; KitInsert003; KitInsert002; KitInsert001; KitInsert
-hardware,"M2 x 4 button head, tray into inserts",8,1.584,stainless A2,M2 ISO 7380,fittings and mounts,KitScrew022; KitScrew021; KitScrew020; KitScrew019; KitScrew018; KitScrew017; KitScrew016; KitScrew015
-hardware,"M2 x 5 button head, mid bracket",1,0.218,stainless A2,M2 ISO 7380,fittings and mounts,KitScrew014
-hardware,"M2 x 6 countersunk, bulkhead connectors and yokes",6,0.876,stainless A2,M2 ISO 10642,fittings and mounts,KitScrew009; KitScrew008; KitScrew007; KitScrew006; KitScrew005; KitScrew004
-hardware,"M2 x 8 button head, tapped anchor",2,0.546,stainless A2,M2 ISO 7380,fittings and mounts,KitScrew024; KitScrew023
-hardware,"Servo L arm (single arm, hole at 7.1 mm)",1,0.0,part of the servo,"arm from the horn set of the HS-55, cut to one arm",fittings and mounts,KitServoHornL
-hardware,"Servo R arm (single arm, hole at 7.1 mm)",1,0.0,part of the servo,"arm from the horn set of the HS-55, cut to one arm",fittings and mounts,KitServoHornR
-cnc,Avionics tray 1.0 mm CFRP,1,7.12,CFRP plate 1.0 mm,cad/cnc/bird3_kit_tray_cfrp_1.0mm.dxf,frame CNC,KitTray
-cnc,Dorsal fin 0.5 mm CFRP (54.6 cm^2),1,4.301,CFRP plate 0.5 mm,cad/cnc/bird3_kit_fin_cfrp_0.5mm.dxf,frame CNC,KitFin
-rod,Fin keel rod d2 x 121.5 mm,1,0.592,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitFinKeel
-rod,Rod AN_L-C71_B d2 x 30.8 mm,1,0.15,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_AN_L_C71_B
-rod,Rod AN_L-TAIL d2 x 62.8 mm,1,0.306,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_AN_L_TAIL
-rod,Rod AN_R-C71_B d2 x 30.8 mm,1,0.15,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_AN_R_C71_B
-rod,Rod AN_R-TAIL d2 x 62.8 mm,1,0.306,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_AN_R_TAIL
-rod,Rod C71_B-TAIL d2 x 69.4 mm,1,0.338,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_C71_B_TAIL
-rod,Rod CF_L-NA_L d2 x 63.8 mm,1,0.311,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_L_NA_L
-rod,Rod CF_L-TE_L d2 x 57.0 mm,1,0.278,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_L_TE_L
-rod,Rod CF_R-NA_R d2 x 63.8 mm,1,0.311,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_R_NA_R
-rod,Rod CF_R-TE_R d2 x 57.0 mm,1,0.278,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_R_TE_R
-rod,Rod CF_T-CF_L d2 x 57.9 mm,1,0.282,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_T_CF_L
-rod,Rod CF_T-CF_R d2 x 57.9 mm,1,0.282,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_T_CF_R
-rod,Rod CR_L-CF_L d2 x 62.3 mm,1,0.303,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CR_L_CF_L
-rod,Rod CR_L-ST_L d2 x 19.0 mm,1,0.092,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CR_L_ST_L
-rod,Rod CR_R-CF_R d2 x 62.3 mm,1,0.303,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CR_R_CF_R
-rod,Rod CR_R-ST_R d2 x 19.0 mm,1,0.092,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CR_R_ST_R
-rod,Rod FY_L-HG d2 x 23.6 mm,1,0.115,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_FY_L_HG
-rod,Rod FY_L-NA_L d2 x 48.8 mm,1,0.238,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_FY_L_NA_L
-rod,Rod FY_R-HG d2 x 23.6 mm,1,0.115,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_FY_R_HG
-rod,Rod FY_R-NA_R d2 x 48.8 mm,1,0.238,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_FY_R_NA_R
-rod,Rod LE_L-H2 d2 x 21.7 mm,1,0.106,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_LE_L_H2
-rod,Rod LE_R-H2 d2 x 21.7 mm,1,0.106,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_LE_R_H2
-rod,Rod NA_L-HD d3 x 22.6 mm,1,0.248,pultruded carbon rod,CFRP rod 3 mm,frame carbon,KitRod_NA_L_HD
-rod,Rod NA_L-HG d2 x 23.6 mm,1,0.115,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_NA_L_HG
-rod,Rod NA_L-NA_R d2 x 21.8 mm,1,0.106,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_NA_L_NA_R
-rod,Rod NA_L-TE_L d2 x 37.2 mm,1,0.181,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_NA_L_TE_L
-rod,Rod NA_R-HD d3 x 22.6 mm,1,0.248,pultruded carbon rod,CFRP rod 3 mm,frame carbon,KitRod_NA_R_HD
-rod,Rod NA_R-HG d2 x 23.6 mm,1,0.115,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_NA_R_HG
-rod,Rod NA_R-TE_R d2 x 37.2 mm,1,0.181,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_NA_R_TE_R
-rod,Rod RB_T-CF_T d2 x 44.3 mm,1,0.216,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_RB_T_CF_T
-rod,Rod RB_T-CR_L d2 x 60.4 mm,1,0.294,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_RB_T_CR_L
-rod,Rod RB_T-CR_R d2 x 60.4 mm,1,0.294,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_RB_T_CR_R
-rod,Rod S1_L-H1 d2 x 22.4 mm,1,0.109,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S1_L_H1
-rod,Rod S1_R-H1 d2 x 22.4 mm,1,0.109,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S1_R_H1
-rod,Rod S2_L-H1 d2 x 22.4 mm,1,0.109,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S2_L_H1
-rod,Rod S2_L-H2 d2 x 21.7 mm,1,0.106,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S2_L_H2
-rod,Rod S2_R-H1 d2 x 22.4 mm,1,0.109,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S2_R_H1
-rod,Rod S2_R-H2 d2 x 21.7 mm,1,0.106,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S2_R_H2
-rod,Rod ST_L-AN_L d2 x 68.9 mm,1,0.336,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_ST_L_AN_L
-rod,Rod ST_L-C71_B d2 x 62.1 mm,1,0.303,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_ST_L_C71_B
-rod,Rod ST_R-AN_R d2 x 68.9 mm,1,0.336,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_ST_R_AN_R
-rod,Rod ST_R-C71_B d2 x 62.1 mm,1,0.303,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_ST_R_C71_B
-rod,Rod TE_L-HD d3 x 27.5 mm,1,0.302,pultruded carbon rod,CFRP rod 3 mm,frame carbon,KitRod_TE_L_HD
-rod,Rod TE_R-HD d3 x 27.5 mm,1,0.302,pultruded carbon rod,CFRP rod 3 mm,frame carbon,KitRod_TE_R_HD
-tube,Longeron L carbon tube 6 x 4 x 107.8 mm,1,2.625,pultruded carbon tube,CFRP tube 6 x 4 mm,frame carbon,KitLongeronL
-tube,Longeron R carbon tube 6 x 4 x 107.8 mm,1,2.625,pultruded carbon tube,CFRP tube 6 x 4 mm,frame carbon,KitLongeronR
-printed,Connector AN_L (anchor connector with the longeron cup),1,1.163,PA12,cad/print/kit/Connector_AN_L__anchor_connector_with_the_longeron_cup.stl,frame printed,KitConnector_AN_L
-printed,Connector AN_R (anchor connector with the longeron cup),1,1.163,PA12,cad/print/kit/Connector_AN_R__anchor_connector_with_the_longeron_cup.stl,frame printed,KitConnector_AN_R
-printed,Connector C71_B (node),1,0.906,PA12,cad/print/kit/Connector_C71_B__node.stl,frame printed,KitConnector_C71_B
-printed,Connector CF_L (node),1,0.679,PA12,cad/print/kit/Connector_CF_L__node.stl,frame printed,KitConnector_CF_L
-printed,Connector CF_R (node),1,0.679,PA12,cad/print/kit/Connector_CF_R__node.stl,frame printed,KitConnector_CF_R
-printed,"Connector CF_T (front yoke (bolted to the gearbox front face, arch lobes))",1,6.951,PA12,cad/print/kit/Connector_CF_T__front_yoke__bolted_to_the_gearbox_front_face__arch_lobes.stl,frame printed,KitConnector_CF_T
-printed,Connector CR_L (node),1,0.46,PA12,cad/print/kit/Connector_CR_L__node.stl,frame printed,KitConnector_CR_L
-printed,Connector CR_R (node),1,0.46,PA12,cad/print/kit/Connector_CR_R__node.stl,frame printed,KitConnector_CR_R
-printed,Connector H1 (X hub),1,0.593,PA12,cad/print/kit/Connector_H1__X_hub.stl,frame printed,KitConnector_H1
-printed,Connector H2 (X hub),1,0.593,PA12,cad/print/kit/Connector_H2__X_hub.stl,frame printed,KitConnector_H2
-printed,"Connector HD (head frame (four sockets, plug of the TPU head))",1,4.115,PA12,cad/print/kit/Connector_HD__head_frame__four_sockets__plug_of_the_TPU_head.stl,frame printed,KitConnector_HD
-printed,Connector HG (front-arch X hub and GPS cradle),1,2.166,PA12,cad/print/kit/Connector_HG__front_arch_X_hub_and_GPS_cradle.stl,frame printed,KitConnector_HG
-printed,Connector NA_L (arch knee with a camera ear),1,1.393,PA12,cad/print/kit/Connector_NA_L__arch_knee_with_a_camera_ear.stl,frame printed,KitConnector_NA_L
-printed,Connector NA_R (arch knee with a camera ear),1,1.393,PA12,cad/print/kit/Connector_NA_R__arch_knee_with_a_camera_ear.stl,frame printed,KitConnector_NA_R
-printed,"Connector RB_T (rear yoke (bolted to the gearbox rear face, longeron cups))",1,5.189,PA12,cad/print/kit/Connector_RB_T__rear_yoke__bolted_to_the_gearbox_rear_face__longeron_cups.stl,frame printed,KitConnector_RB_T
-printed,Connector S1_L (longeron collar),1,0.422,PA12,cad/print/kit/Connector_S1_L__longeron_collar.stl,frame printed,KitConnector_S1_L
-printed,Connector S1_R (longeron collar),1,0.422,PA12,cad/print/kit/Connector_S1_R__longeron_collar.stl,frame printed,KitConnector_S1_R
-printed,Connector S2_L (longeron collar),1,0.536,PA12,cad/print/kit/Connector_S2_L__longeron_collar.stl,frame printed,KitConnector_S2_L
-printed,Connector S2_R (longeron collar),1,0.536,PA12,cad/print/kit/Connector_S2_R__longeron_collar.stl,frame printed,KitConnector_S2_R
-printed,Connector TAIL (tail hub (elevon axle)),1,2.901,PA12,cad/print/kit/Connector_TAIL__tail_hub__elevon_axle.stl,frame printed,KitConnector_TAIL
-printed,Connector TE_L (tray-edge foot),1,0.73,PA12,cad/print/kit/Connector_TE_L__tray_edge_foot.stl,frame printed,KitConnector_TE_L
-printed,Connector TE_R (tray-edge foot),1,0.73,PA12,cad/print/kit/Connector_TE_R__tray_edge_foot.stl,frame printed,KitConnector_TE_R
-printed,ESC clip (24 x 13.9 x 5.5 ESC),1,1.391,PA12,cad/print/kit/ESC_clip__24_x_13_9_x_5_5_ESC.stl,frame printed,KitEscClip
-printed,"Head (bumper), TPU 95A",1,5.223,TPU 95A,"Print export pending: FDM print, standing on its rear end: 4 perimeters (the walls are solid), no infill, no support",frame printed,KitHead
-printed,Receiver clip (13 x 11 x 3),1,0.5,PA12,cad/print/kit/Receiver_clip__13_x_11_x_3.stl,frame printed,KitRxClip
-printed,Servo tray (boom root),1,6.468,PA12,cad/print/kit/Servo_tray__boom_root.stl,frame printed,KitServoTray
-printed,Steering L pushrod guide mid clip (snaps on the AN-C71_B rod),1,0.194,PA12,cad/print/kit/Steering_L_pushrod_guide_mid_clip__snaps_on_the_AN_C71_B_rod.stl,frame printed,SteerL_MidClip
-printed,Steering R pushrod guide mid clip (snaps on the AN-C71_B rod),1,0.194,PA12,cad/print/kit/Steering_R_pushrod_guide_mid_clip__snaps_on_the_AN_C71_B_rod.stl,frame printed,SteerR_MidClip
-printed,Tray bracket front L,1,0.68,PA12,cad/print/kit/Tray_bracket_front_L.stl,frame printed,KitBracketFrontL
-printed,Tray bracket front R,1,0.673,PA12,cad/print/kit/Tray_bracket_front_R.stl,frame printed,KitBracketFrontR
-printed,Tray bracket mid,1,0.507,PA12,cad/print/kit/Tray_bracket_mid.stl,frame printed,KitBracketMid
-printed,"pushrod tail anchor clip (snaps on the C71_B-TAIL rod, holds both guides)",1,0.455,PA12,cad/print/kit/pushrod_tail_anchor_clip__snaps_on_the_C71_B_TAIL_rod__holds_both_guides.stl,frame printed,Steer_TailAnchorClip
-mechanism,BarAnchor,1,4.131,7075,springs,gearbox,BarAnchor
-mechanism,BulkheadFront,1,2.903,CFRP,frame,gearbox,BulkheadFront
-mechanism,BulkheadMid,1,1.479,CFRP,frame,gearbox,BulkheadMid
-mechanism,BulkheadRear,1,2.759,CFRP,frame,gearbox,BulkheadRear
-mechanism,CrankL,1,1.114,7075,crank-rocker,gearbox,CrankL
-mechanism,CrankR,1,1.114,7075,crank-rocker,gearbox,CrankR
-mechanism,MotorPinion,1,0.283,brass,gear train,gearbox,MotorPinion
-mechanism,OutputGearL,1,3.114,7075,gear train,gearbox,OutputGearL
-mechanism,OutputGearR,1,3.114,7075,gear train,gearbox,OutputGearR
-mechanism,PinionShaft,1,1.755,steel,gear train,gearbox,PinionShaft
-mechanism,PushrodL,1,1.679,7075,crank-rocker,gearbox,PushrodL
-mechanism,PushrodR,1,1.679,7075,crank-rocker,gearbox,PushrodR
-mechanism,RockerL,1,7.584,Ti-6Al-4V,crank-rocker,gearbox,RockerL
-mechanism,RockerR,1,7.584,Ti-6Al-4V,crank-rocker,gearbox,RockerR
-mechanism,SparSocketL,1,2.847,7075,crank-rocker,gearbox,SparSocketL
-mechanism,SparSocketR,1,2.847,7075,crank-rocker,gearbox,SparSocketR
-mechanism,Stage1Gear,1,3.611,7075,gear train,gearbox,Stage1Gear
-mechanism,StandoffMidFrontL,1,0.611,Al standoff,frame,gearbox,StandoffMidFrontL
-mechanism,StandoffMidFrontR,1,0.611,Al standoff,frame,gearbox,StandoffMidFrontR
-mechanism,StandoffRearMidL,1,0.618,Al standoff,frame,gearbox,StandoffRearMidL
-mechanism,StandoffRearMidR,1,0.618,Al standoff,frame,gearbox,StandoffRearMidR
-mechanism,TorsionBarStepL,1,5.861,Ti-6Al-4V,springs,gearbox,TorsionBarStepL
-mechanism,TorsionBarStepR,1,5.861,Ti-6Al-4V,springs,gearbox,TorsionBarStepR
-mechanism,"motor Hacker A10-9L (kv 1700, 21 x 25 mm, catalogue mass)",1,20.0,bought,"bought (motor, adhesive)",gearbox,"motor Hacker A10-9L (kv 1700, 21 x 25 mm, catalogue mass)"
-mechanism,"retaining compound, epoxy, grease",1,0.5,bought,"bought (motor, adhesive)",gearbox,"retaining compound, epoxy, grease"
-mechanism hardware,Crank bearing mid L MR104 (floating),1,1.081,bearing steel,crank-rocker,gearbox,HwCrankBearingMidL
-mechanism hardware,Crank bearing mid R MR104 (floating),1,1.081,bearing steel,crank-rocker,gearbox,HwCrankBearingMidR
-mechanism hardware,Crank bearing rear L MF104ZZ (locating),1,1.506,bearing steel,crank-rocker,gearbox,HwCrankBearingRearL
-mechanism hardware,Crank bearing rear R MF104ZZ (locating),1,1.506,bearing steel,crank-rocker,gearbox,HwCrankBearingRearR
-mechanism hardware,"Crank journal L 4 h6 x 15.9 (D-flat 0.4, E-clip groove)",1,1.534,silver steel,crank-rocker,gearbox,HwShaftJournalL
-mechanism hardware,"Crank journal R 4 h6 x 7.3 (D-flat 0.4, E-clip groove)",1,0.686,silver steel,crank-rocker,gearbox,HwShaftJournalR
-mechanism hardware,Crank pin L dowel 3 h6 x 7.6,1,0.422,steel,crank-rocker,gearbox,HwCrankPinL
-mechanism hardware,Crank pin R dowel 3 h6 x 7.6,1,0.422,steel,crank-rocker,gearbox,HwCrankPinR
-mechanism hardware,Crank shim R 4 x 7 x 0.4,1,0.081,steel,crank-rocker,gearbox,HwCrankSpacerR
-mechanism hardware,Crank spacer L 4 x 6 x 9.0,1,1.11,steel,crank-rocker,gearbox,HwCrankSpacerL
-mechanism hardware,E-clip DIN 6799-2.3 pinion shaft,1,0.083,steel,gear train,gearbox,HwPinionClip
-mechanism hardware,E-clip DIN 6799-3.2 crankshaft L,1,0.159,steel,crank-rocker,gearbox,HwCrankClipL
-mechanism hardware,E-clip DIN 6799-3.2 crankshaft R,1,0.159,steel,crank-rocker,gearbox,HwCrankClipR
-mechanism hardware,E-clip DIN 6799-3.2 output gear L,1,0.159,steel,gear train,gearbox,HwGearClipL
-mechanism hardware,E-clip DIN 6799-3.2 output gear R,1,0.159,steel,gear train,gearbox,HwGearClipR
-mechanism hardware,Idler gear shim PTFE 3 x 6 x 0.3,1,0.014,PTFE,gear train,gearbox,HwStage1Shim
-mechanism hardware,Idler gear spacer 3 x 5 x 4.9 (brass tube),1,0.523,brass,gear train,gearbox,HwStage1Spacer
-mechanism hardware,Lever pin L dowel 3 h6 x 6.6,1,0.366,steel,crank-rocker,gearbox,HwLeverPinL
-mechanism hardware,Lever pin R dowel 3 h6 x 6.6,1,0.366,steel,crank-rocker,gearbox,HwLeverPinR
-mechanism hardware,Motor screw 1 countersunk M2 x 4 (thread),1,0.122,steel,frame,gearbox,HwMotorScrew1
-mechanism hardware,Motor screw 2 countersunk M2 x 4 (thread),1,0.122,steel,frame,gearbox,HwMotorScrew2
-mechanism hardware,Output gear shim L 4 x 6 x 0.5,1,0.062,steel,gear train,gearbox,HwGearShimL
-mechanism hardware,Output gear shim R 4 x 6 x 0.5,1,0.062,steel,gear train,gearbox,HwGearShimR
-mechanism hardware,"Output shaft L 4 h6 x 12.8 (two D-flats 0.4, E-clip groove)",1,1.196,silver steel,gear train,gearbox,HwShaftOutputL
-mechanism hardware,"Output shaft R 4 h6 x 21.4 (two D-flats 0.4, E-clip groove)",1,2.044,silver steel,gear train,gearbox,HwShaftOutputR
-mechanism hardware,Pinion bearing mid MF63ZZ,1,0.33,bearing steel,gear train,gearbox,HwPinionBearingMid
-mechanism hardware,"Pinion bush front, flanged sintered bronze 3 x 6 x 1.5",1,0.381,bronze,gear train,gearbox,HwPinionBushFront
-mechanism hardware,Pushrod bush crank end L DU 0303,1,0.186,PTFE-lined bronze,crank-rocker,gearbox,HwPushrodBushCrankL
-mechanism hardware,Pushrod bush crank end R DU 0303,1,0.186,PTFE-lined bronze,crank-rocker,gearbox,HwPushrodBushCrankR
-mechanism hardware,Pushrod bush lever end L DU 0303,1,0.186,PTFE-lined bronze,crank-rocker,gearbox,HwPushrodBushLeverL
-mechanism hardware,Pushrod bush lever end R DU 0303,1,0.186,PTFE-lined bronze,crank-rocker,gearbox,HwPushrodBushLeverR
-mechanism hardware,Rocker bearing front L MF106ZZ,1,0.889,bearing steel,crank-rocker,gearbox,HwRockerBearingFrontL
-mechanism hardware,Rocker bearing front R MF106ZZ,1,0.889,bearing steel,crank-rocker,gearbox,HwRockerBearingFrontR
-mechanism hardware,Rocker bearing rear L MF106ZZ,1,0.889,bearing steel,crank-rocker,gearbox,HwRockerBearingRearL
-mechanism hardware,Rocker bearing rear R MF106ZZ,1,0.889,bearing steel,crank-rocker,gearbox,HwRockerBearingRearR
-mechanism hardware,Rocker spacer front L POM 6 x 7.5 x 20.1,1,0.451,POM,crank-rocker,gearbox,HwRockerSpacerFrontL
-mechanism hardware,Rocker spacer front R POM 6 x 7.5 x 28.7,1,0.644,POM,crank-rocker,gearbox,HwRockerSpacerFrontR
-mechanism hardware,Rocker spacer rear L POM 6 x 7.5 x 9.2,1,0.206,POM,crank-rocker,gearbox,HwRockerSpacerRearL
-mechanism hardware,Rocker spacer rear R POM 6 x 7.5 x 0.6,1,0.013,POM,crank-rocker,gearbox,HwRockerSpacerRearR
-mechanism hardware,Standoff stud L M2 x 8 (thread),1,0.197,steel,frame,gearbox,HwStandoffStudL
-mechanism hardware,Standoff stud R M2 x 8 (thread),1,0.197,steel,frame,gearbox,HwStandoffStudR
-mechanism hardware,Thrust washer L1 PTFE 3 x 5.8 x 0.3 (crank pin),1,0.013,PTFE,crank-rocker,gearbox,HwCrankWasherL1
-mechanism hardware,Thrust washer L1 PTFE 3 x 5.8 x 0.3 (lever pin),1,0.013,PTFE,crank-rocker,gearbox,HwLeverWasherL1
-mechanism hardware,Thrust washer L2 PTFE 3 x 5.8 x 0.3 (crank pin),1,0.013,PTFE,crank-rocker,gearbox,HwCrankWasherL2
-mechanism hardware,Thrust washer L2 PTFE 3 x 5.8 x 0.3 (lever pin),1,0.013,PTFE,crank-rocker,gearbox,HwLeverWasherL2
-mechanism hardware,Thrust washer R1 PTFE 3 x 5.8 x 0.3 (crank pin),1,0.013,PTFE,crank-rocker,gearbox,HwCrankWasherR1
-mechanism hardware,Thrust washer R1 PTFE 3 x 5.8 x 0.3 (lever pin),1,0.013,PTFE,crank-rocker,gearbox,HwLeverWasherR1
-mechanism hardware,Thrust washer R2 PTFE 3 x 5.8 x 0.3 (crank pin),1,0.013,PTFE,crank-rocker,gearbox,HwCrankWasherR2
-mechanism hardware,Thrust washer R2 PTFE 3 x 5.8 x 0.3 (lever pin),1,0.013,PTFE,crank-rocker,gearbox,HwLeverWasherR2
-mechanism hardware,Torsion bar pin front L 1.2 x 8,1,0.071,steel,crank-rocker,gearbox,HwBarPinFrontL
-mechanism hardware,Torsion bar pin front R 1.2 x 8,1,0.071,steel,crank-rocker,gearbox,HwBarPinFrontR
-mechanism hardware,Torsion bar pin rear L 1.2 x 8,1,0.071,steel,springs,gearbox,HwBarPinRearL
-mechanism hardware,Torsion bar pin rear R 1.2 x 8,1,0.071,steel,springs,gearbox,HwBarPinRearR
-harness,"BEC input + 26 AWG: battery + from the ESC pad, 24 mm",1,0.062,silicone wire,silicone wire 26 AWG,harness,Wire_LeadBecInPlus
-harness,"BEC input - 26 AWG: battery - from the ESC pad, 36 mm",1,0.093,silicone wire,silicone wire 26 AWG,harness,Wire_LeadBecInMinus
-harness,"BEC output pair 2 x 26 AWG: 5 V and ground to the servo rail, 65 mm",1,0.338,silicone wire,"silicone wire 26 AWG, twisted",harness,Wire_LeadBecOut
-harness,"Balance lead of the battery 4 x 26 AWG (part of the pack), 10 mm",1,0.0,silicone wire,balance lead of the battery pack,harness,Wire_LeadBalance
-harness,Balance plug JST-XH 4-pin (part of the pack),1,0.0,bought part,part of the battery pack,harness,Wire_PlugBalance
-harness,"Battery lead minus 14 AWG (part of the pack), 120 mm",1,0.0,silicone wire,discharge lead of the battery pack,harness,Wire_LeadBatteryMinus
-harness,"Battery lead plus 14 AWG (part of the pack), 120 mm",1,0.0,silicone wire,discharge lead of the battery pack,harness,Wire_LeadBatteryPlus
-harness,"Cable tie 2.5 x 100 mm, trimmed",15,3.75,nylon,cable tie 2.5 x 100 mm,harness,Wire_TiePillar2; Wire_TiePillar1; Wire_TieAntenna; Wire_TieServoRailR3; Wire_TieServoRailL3; Wire_TieServoRailR2; Wire_TieServoRailL2; Wire_TieServoRailR1; Wire_TieServoRailL1; Wire_TieBecLead2; Wire_TieBecLead1; Wire_TieEscLead2; Wire_TieEscLead1; Wire_TiePowerLeads; Wire_TieBatteryLeads
-harness,"ESC lead minus 20 AWG, 80 mm",1,0.0,silicone wire,"lead of the ESC (100 mm supplied), cut to length",harness,Wire_LeadEscMinus
-harness,"ESC lead plus 20 AWG, 80 mm",1,0.0,silicone wire,"lead of the ESC (100 mm supplied), cut to length",harness,Wire_LeadEscPlus
-harness,"GPS lead 6 x 30 AWG: 5 V, ground, TX, RX, SDA, SCL, 72 mm",1,0.426,silicone wire,6-pin SH lead,harness,Wire_LeadGps
-harness,"GPS plug (6-pin, 1 mm pitch) on the flight controller",1,0.15,bought part,6-pin SH lead,harness,Wire_PlugGpsBoard
-harness,"GPS plug (6-pin, 1 mm pitch) on the module",1,0.15,bought part,6-pin SH lead,harness,Wire_PlugGpsModule
-harness,"Lead flight controller - ESC, 3 wires: motor signal, ground, battery +, 77 mm",1,0.506,silicone wire,"silicone wire 2 x 28 AWG + 1 x 26 AWG, twisted",harness,Wire_LeadEscSignal
-harness,"Motor lead A 22 AWG, 30 mm",1,0.0,silicone wire,"lead of the motor, cut to length",harness,Wire_LeadMotorA
-harness,"Motor lead B 22 AWG, 28 mm",1,0.0,silicone wire,"lead of the motor, cut to length",harness,Wire_LeadMotorB
-harness,"Motor lead C 22 AWG, 30 mm",1,0.0,silicone wire,"lead of the motor, cut to length",harness,Wire_LeadMotorC
-harness,"Receiver antenna coax 1.13 mm (65 mm as supplied), 62 mm",1,0.0,silicone wire,part of the T antenna,harness,Wire_AntennaCoax
-harness,Receiver antenna: T element 54 mm (2.4 GHz dipole),1,0.0,bought part,T antenna of the receiver (65 mm coax),harness,Wire_AntennaElement
-harness,"Receiver jumper 4 x 30 AWG: 5 V, ground, TX, RX, 17 mm",1,0.068,silicone wire,"4-pin SH lead, cut",harness,Wire_JumperReceiver
-harness,"Receiver plug (4-pin, 1 mm pitch) on the flight controller",1,0.1,bought part,4-pin SH lead,harness,Wire_PlugReceiver
-harness,"Servo L lead 3 x 28 AWG as supplied (flat ribbon, drawn round), 250 mm",1,0.0,silicone wire,"lead of the Hitec HS-55, not cut",harness,Wire_LeadServoL
-harness,Servo L plug (3-pin) on its header,1,0.0,bought part,part of the servo,harness,Wire_PlugServoL
-harness,"Servo R lead 3 x 28 AWG as supplied (flat ribbon, drawn round), 250 mm",1,0.0,silicone wire,"lead of the Hitec HS-55, not cut",harness,Wire_LeadServoR
-harness,Servo R plug (3-pin) on its header,1,0.0,bought part,part of the servo,harness,Wire_PlugServoR
-harness,U.FL plug of the antenna on the receiver,1,0.0,bought part,part of the T antenna,harness,Wire_PlugAntenna
-harness,XT60 of the battery pack (female),1,0.0,bought part,XT60 female on the battery leads,harness,Wire_PlugBattery
-harness,XT60 on the ESC leads (male),1,3.5,bought part,Amass XT60 male,harness,Wire_PlugEsc
-printed,Antenna mount (clip on the right front pillar),1,0.218,PA12,cad/print/kit/Antenna_mount__clip_on_the_right_front_pillar.stl,harness,Wire_AntennaMount
-hardware,"Steering L pushrod guide tube, aluminium 3 x 0.5, bent to the route (135 mm)",1,1.435,aluminium,aluminium tube 3 x 0.5 mm,tail steering and axle,SteerL_Guide
-hardware,Steering L pushrod liner PTFE 2 x 1,1,0.702,PTFE,PTFE tube 2 x 1 mm,tail steering and axle,SteerL_Liner
-hardware,Steering L pushrod wire 0.8 mm music wire (185 mm),1,0.735,steel,music wire 0.8 mm,tail steering and axle,SteerL_Wire
-hardware,Steering L screw-lock pushrod connector on the servo arm,1,0.326,brass,"pushrod connector (EZ type) for 0.8 mm wire, 1.5 mm shank",tail steering and axle,SteerL_Connector
-hardware,"Steering R pushrod guide tube, aluminium 3 x 0.5, bent to the route (135 mm)",1,1.435,aluminium,aluminium tube 3 x 0.5 mm,tail steering and axle,SteerR_Guide
-hardware,Steering R pushrod liner PTFE 2 x 1,1,0.702,PTFE,PTFE tube 2 x 1 mm,tail steering and axle,SteerR_Liner
-hardware,Steering R pushrod wire 0.8 mm music wire (185 mm),1,0.735,steel,music wire 0.8 mm,tail steering and axle,SteerR_Wire
-hardware,Steering R screw-lock pushrod connector on the servo arm,1,0.326,brass,"pushrod connector (EZ type) for 0.8 mm wire, 1.5 mm shank",tail steering and axle,SteerR_Connector
-hardware,elevon axle 2 x 32.6 mm,1,0.809,steel,silver steel / stainless rod 2 mm h6,tail steering and axle,Tail_TailAxle
-hardware,elevon washer L (PTFE 2 x 5 x 0.3),1,0.011,PTFE,PTFE washer M2,tail steering and axle,Tail_WasherL
-hardware,elevon washer R (PTFE 2 x 5 x 0.3),1,0.011,PTFE,PTFE washer M2,tail steering and axle,Tail_WasherR
-hardware,"elevon wheel collar L (2 mm bore, M2 grub screw)",1,0.391,steel,wheel collar 2 mm,tail steering and axle,Tail_CollarL
-hardware,"elevon wheel collar R (2 mm bore, M2 grub screw)",1,0.391,steel,wheel collar 2 mm,tail steering and axle,Tail_CollarR
-printed,"Wing L aerofoil rib 0 on the root rib rod (r 30.5 mm, chord 171 mm)",1,1.133,PA12,cad/print/kit/Wing_L_aerofoil_rib_0_on_the_root_rib_rod__r_30_5_mm__chord_171_mm.stl,wing_L,WingL_Rib0
-printed,"Wing L aerofoil rib 1 at r 135 mm (chord 166 mm, diagonal at 58 % chord)",1,1.054,PA12,cad/print/kit/Wing_L_aerofoil_rib_1_at_r_135_mm__chord_166_mm__diagonal_at_58___chord.stl,wing_L,WingL_Rib1
-printed,"Wing L aerofoil rib 2 at r 240 mm (chord 154 mm, diagonal at 31 % chord)",1,0.968,PA12,cad/print/kit/Wing_L_aerofoil_rib_2_at_r_240_mm__chord_154_mm__diagonal_at_31___chord.stl,wing_L,WingL_Rib2
-printed,"Wing L aerofoil rib 4 at r 445 mm (chord 98 mm, outer wing)",1,0.535,PA12,cad/print/kit/Wing_L_aerofoil_rib_4_at_r_445_mm__chord_98_mm__outer_wing.stl,wing_L,WingL_Rib4
-printed,Wing L spar / diagonal junction fitting at r 340 mm with the junction rib (chord 133 mm),1,1.503,PA12,cad/print/kit/Wing_L_spar___diagonal_junction_fitting_at_r_340_mm_with_the_junction_rib__chord_133_mm.stl,wing_L,WingL_Junction
-printed,"Wing L wing rear knuckle (second hinge on the longeron, diagonal socket)",1,1.109,PA12,cad/print/kit/Wing_L_wing_rear_knuckle__second_hinge_on_the_longeron__diagonal_socket.stl,wing_L,WingL_Knuckle
-printed,"Wing L wing root fitting (collar, root rib socket, tack tab)",1,0.717,PA12,cad/print/kit/Wing_L_wing_root_fitting__collar__root_rib_socket__tack_tab.stl,wing_L,WingL_RootFitting
-printed,Wing L wing tip cap with the tip nock,1,0.108,PA12,cad/print/kit/Wing_L_wing_tip_cap_with_the_tip_nock.stl,wing_L,WingL_TipCap
-rod,Wing L diagonal spar 2 x 327.5 mm,1,1.595,pultruded carbon rod,CFRP rod 2 mm,wing_L,WingL_Diagonal
-rod,Wing L root rib 3 x 162.4 mm,1,1.78,pultruded carbon rod,CFRP rod 3 mm,wing_L,WingL_RootRib
-tube,Wing L spar tip tube 3 x 2 x 175.0 mm,1,1.065,pultruded carbon tube,CFRP tube 3 x 2 mm,wing_L,WingL_SparTipRod
-tube,Wing L spar tube 5 x 3 x 395.0 mm,1,7.694,pultruded carbon tube,CFRP tube 5 x 3 mm,wing_L,WingL_SparTube
-wing/tail,Wing L finishing tape over rib 0 (12 mm adhesive ripstop),1,0.056,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_L,WingL_Tape0
-wing/tail,Wing L finishing tape over rib 1 (12 mm adhesive ripstop),1,0.124,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_L,WingL_Tape1
-wing/tail,Wing L finishing tape over rib 2 (12 mm adhesive ripstop),1,0.115,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_L,WingL_Tape2
-wing/tail,Wing L finishing tape over rib 3 (12 mm adhesive ripstop),1,0.098,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_L,WingL_Tape3
-wing/tail,Wing L finishing tape over rib 4 (12 mm adhesive ripstop),1,0.072,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_L,WingL_Tape4
-wing/tail,Wing L knuckle plain bearing 6 x 8 x 6 (polymer),1,0.193,polymer bearing,iglidur G300 GSM-0608-06 class,wing_L,WingL_KnuckleBush
-wing/tail,"Wing L sail corner patch, clew (Dacron, two layers)",1,0.114,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_L,WingL_PatchClew
-wing/tail,"Wing L sail corner patch, head (tip) (Dacron, two layers)",1,0.183,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_L,WingL_PatchHead
-wing/tail,"Wing L sail corner patch, tack (Dacron, two layers)",1,0.11,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_L,WingL_PatchTack
-wing/tail,"Wing L sail eyelet, clew (rear root corner) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_L,WingL_EyeletClew
-wing/tail,"Wing L sail eyelet, head (tip) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_L,WingL_EyeletHead
-wing/tail,"Wing L sail eyelet, tack (front root corner) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_L,WingL_EyeletTack
-wing/tail,"Wing L wing sail (membrane on the rib flanges, leading-edge sleeve, hemmed trailing edge)",1,3.637,ripstop membrane 50 g/m2 (0.1 mm model),ripstop polyester 31 g/m2 (Icarex PC31 class),wing_L,WingL_Membrane
-printed,"Wing R aerofoil rib 0 on the root rib rod (r 30.5 mm, chord 171 mm)",1,1.133,PA12,cad/print/kit/Wing_R_aerofoil_rib_0_on_the_root_rib_rod__r_30_5_mm__chord_171_mm.stl,wing_R,WingR_Rib0
-printed,"Wing R aerofoil rib 1 at r 135 mm (chord 166 mm, diagonal at 58 % chord)",1,1.054,PA12,cad/print/kit/Wing_R_aerofoil_rib_1_at_r_135_mm__chord_166_mm__diagonal_at_58___chord.stl,wing_R,WingR_Rib1
-printed,"Wing R aerofoil rib 2 at r 240 mm (chord 154 mm, diagonal at 31 % chord)",1,0.968,PA12,cad/print/kit/Wing_R_aerofoil_rib_2_at_r_240_mm__chord_154_mm__diagonal_at_31___chord.stl,wing_R,WingR_Rib2
-printed,"Wing R aerofoil rib 4 at r 445 mm (chord 98 mm, outer wing)",1,0.535,PA12,cad/print/kit/Wing_R_aerofoil_rib_4_at_r_445_mm__chord_98_mm__outer_wing.stl,wing_R,WingR_Rib4
-printed,Wing R spar / diagonal junction fitting at r 340 mm with the junction rib (chord 133 mm),1,1.503,PA12,cad/print/kit/Wing_R_spar___diagonal_junction_fitting_at_r_340_mm_with_the_junction_rib__chord_133_mm.stl,wing_R,WingR_Junction
-printed,"Wing R wing rear knuckle (second hinge on the longeron, diagonal socket)",1,1.109,PA12,cad/print/kit/Wing_R_wing_rear_knuckle__second_hinge_on_the_longeron__diagonal_socket.stl,wing_R,WingR_Knuckle
-printed,"Wing R wing root fitting (collar, root rib socket, tack tab)",1,0.717,PA12,cad/print/kit/Wing_R_wing_root_fitting__collar__root_rib_socket__tack_tab.stl,wing_R,WingR_RootFitting
-printed,Wing R wing tip cap with the tip nock,1,0.108,PA12,cad/print/kit/Wing_R_wing_tip_cap_with_the_tip_nock.stl,wing_R,WingR_TipCap
-rod,Wing R diagonal spar 2 x 327.5 mm,1,1.595,pultruded carbon rod,CFRP rod 2 mm,wing_R,WingR_Diagonal
-rod,Wing R root rib 3 x 162.4 mm,1,1.78,pultruded carbon rod,CFRP rod 3 mm,wing_R,WingR_RootRib
-tube,Wing R spar tip tube 3 x 2 x 175.0 mm,1,1.065,pultruded carbon tube,CFRP tube 3 x 2 mm,wing_R,WingR_SparTipRod
-tube,Wing R spar tube 5 x 3 x 395.0 mm,1,7.694,pultruded carbon tube,CFRP tube 5 x 3 mm,wing_R,WingR_SparTube
-wing/tail,Wing R finishing tape over rib 0 (12 mm adhesive ripstop),1,0.056,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_R,WingR_Tape0
-wing/tail,Wing R finishing tape over rib 1 (12 mm adhesive ripstop),1,0.124,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_R,WingR_Tape1
-wing/tail,Wing R finishing tape over rib 2 (12 mm adhesive ripstop),1,0.115,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_R,WingR_Tape2
-wing/tail,Wing R finishing tape over rib 3 (12 mm adhesive ripstop),1,0.098,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_R,WingR_Tape3
-wing/tail,Wing R finishing tape over rib 4 (12 mm adhesive ripstop),1,0.072,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_R,WingR_Tape4
-wing/tail,Wing R knuckle plain bearing 6 x 8 x 6 (polymer),1,0.193,polymer bearing,iglidur G300 GSM-0608-06 class,wing_R,WingR_KnuckleBush
-wing/tail,"Wing R sail corner patch, clew (Dacron, two layers)",1,0.114,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_R,WingR_PatchClew
-wing/tail,"Wing R sail corner patch, head (tip) (Dacron, two layers)",1,0.183,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_R,WingR_PatchHead
-wing/tail,"Wing R sail corner patch, tack (Dacron, two layers)",1,0.11,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_R,WingR_PatchTack
-wing/tail,"Wing R sail eyelet, clew (rear root corner) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_R,WingR_EyeletClew
-wing/tail,"Wing R sail eyelet, head (tip) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_R,WingR_EyeletHead
-wing/tail,"Wing R sail eyelet, tack (front root corner) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_R,WingR_EyeletTack
-wing/tail,"Wing R wing sail (membrane on the rib flanges, leading-edge sleeve, hemmed trailing edge)",1,3.637,ripstop membrane 50 g/m2 (0.1 mm model),ripstop polyester 31 g/m2 (Icarex PC31 class),wing_R,WingR_Membrane
+kind,item,count,mass_g,material_or_process,file_or_note,assembly,source_ids,route_mm,nominal_mm,stock,disposition
+bought,BEC Matek Micro BEC 6-30 V to 5 V / 1.5 A (supply of the two servos),1,1.0,power,catalogue mass,components,BEC,,,,HOLD • fit and material evidence; build engineer
+bought,ESC Hobbywing XRotor Micro 20A (24 x 13.9 x 5.5 mm) with its leads,1,7.0,power,catalogue mass,components,ESC,,,,HOLD • fit and material evidence; build engineer
+bought,"GPS + compass, M10 module 22 x 22 mm, on the cradle of the arch hub",1,7.8,avionics,catalogue mass,components,GPS,,,,HOLD • fit and material evidence; build engineer
+bought,battery Gens ace 3S 1300 mAh 25C (72 x 35 x 24 mm) with leads and XT60,1,108.0,power,catalogue mass,components,Battery,,,,HOLD • fit and material evidence; build engineer
+bought,"flight controller, 30.5 mm F405-class board on grommets",1,9.0,avionics,catalogue mass,components,FlightController,,,,HOLD • fit and material evidence; build engineer
+bought,receiver RadioMaster RP1 V2 ExpressLRS with its T antenna,1,2.2,avionics,catalogue mass,components,Receiver,,,,HOLD • fit and material evidence; build engineer
+bought,tail servo L Hitec HS-55 with lead and arm,1,8.0,controls,catalogue mass,components,ServoL,,,,HOLD • fit and material evidence; build engineer
+bought,tail servo R Hitec HS-55 with lead and arm,1,8.0,controls,catalogue mass,components,ServoR,,,,HOLD • fit and material evidence; build engineer
+printed,Elevon L elevon corner A (spine / leading edge),1,0.312,PA12,cad/print/kit/Elevon_L_elevon_corner_A__spine___leading_edge.stl,elevon_L,ElevonL_CornerA,,,,HOLD • fit and material evidence; build engineer
+printed,"Elevon L elevon corner B (leading-edge kink, batten)",1,0.461,PA12,cad/print/kit/Elevon_L_elevon_corner_B__leading_edge_kink__batten.stl,elevon_L,ElevonL_CornerB,,,,HOLD • fit and material evidence; build engineer
+printed,"Elevon L elevon root fitting (hub, spine socket, 10 mm horn)",1,0.653,PA12,cad/print/kit/Elevon_L_elevon_root_fitting__hub__spine_socket__10_mm_horn.stl,elevon_L,ElevonL_Fitting,,,,HOLD • fit and material evidence; build engineer
+printed,Elevon L elevon spine end cap with the nock,1,0.105,PA12,cad/print/kit/Elevon_L_elevon_spine_end_cap_with_the_nock.stl,elevon_L,ElevonL_SpineCap,,,,HOLD • fit and material evidence; build engineer
+printed,Elevon L elevon tip cap with the tip nock,1,0.081,PA12,cad/print/kit/Elevon_L_elevon_tip_cap_with_the_tip_nock.stl,elevon_L,ElevonL_TipCap,,,,HOLD • fit and material evidence; build engineer
+rod,Elevon L elevon batten 1 x 159.6 mm,1,0.194,pultruded carbon rod,CFRP rod 1 mm,elevon_L,ElevonL_Batten,,,,HOLD • fit and material evidence; build engineer
+rod,"Elevon L elevon leading edge, outer part 1.5 x 140.0 mm",1,0.384,pultruded carbon rod,CFRP rod 1.5 mm,elevon_L,ElevonL_LeOuter,,,,HOLD • fit and material evidence; build engineer
+tube,"Elevon L elevon leading edge, root part: tube 3 x 2 x 38.5 mm",1,0.234,pultruded carbon tube,CFRP tube 3 x 2 mm,elevon_L,ElevonL_LeRoot,,,,HOLD • fit and material evidence; build engineer
+tube,Elevon L elevon spine tube 3 x 2 x 246.0 mm,1,1.497,pultruded carbon tube,CFRP tube 3 x 2 mm,elevon_L,ElevonL_Spine,,,,HOLD • fit and material evidence; build engineer
+wing/tail,"Elevon L elevon sail (membrane on top of the frame, rod pockets, hemmed trailing edge)",1,0.798,ripstop membrane 50 g/m2 (0.1 mm model),ripstop polyester 31 g/m2 (Icarex PC31 class),elevon_L,ElevonL_Membrane,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Elevon L elevon sail corner patch, inner trailing-edge corner (Dacron, two layers)",1,0.055,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,elevon_L,ElevonL_PatchInner,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Elevon L elevon sail corner patch, tip (Dacron, two layers)",1,0.098,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,elevon_L,ElevonL_PatchTip,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Elevon L elevon sail eyelet, inner trailing-edge corner (brass, 2 mm)",1,0.053,brass,brass eyelet 2 mm (sail / leather eyelet),elevon_L,ElevonL_EyeletInner,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Elevon L elevon sail eyelet, tip (brass, 2 mm)",1,0.053,brass,brass eyelet 2 mm (sail / leather eyelet),elevon_L,ElevonL_EyeletTip,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+printed,Elevon R elevon corner A (spine / leading edge),1,0.312,PA12,cad/print/kit/Elevon_R_elevon_corner_A__spine___leading_edge.stl,elevon_R,ElevonR_CornerA,,,,HOLD • fit and material evidence; build engineer
+printed,"Elevon R elevon corner B (leading-edge kink, batten)",1,0.461,PA12,cad/print/kit/Elevon_R_elevon_corner_B__leading_edge_kink__batten.stl,elevon_R,ElevonR_CornerB,,,,HOLD • fit and material evidence; build engineer
+printed,"Elevon R elevon root fitting (hub, spine socket, 10 mm horn)",1,0.653,PA12,cad/print/kit/Elevon_R_elevon_root_fitting__hub__spine_socket__10_mm_horn.stl,elevon_R,ElevonR_Fitting,,,,HOLD • fit and material evidence; build engineer
+printed,Elevon R elevon spine end cap with the nock,1,0.105,PA12,cad/print/kit/Elevon_R_elevon_spine_end_cap_with_the_nock.stl,elevon_R,ElevonR_SpineCap,,,,HOLD • fit and material evidence; build engineer
+printed,Elevon R elevon tip cap with the tip nock,1,0.081,PA12,cad/print/kit/Elevon_R_elevon_tip_cap_with_the_tip_nock.stl,elevon_R,ElevonR_TipCap,,,,HOLD • fit and material evidence; build engineer
+rod,Elevon R elevon batten 1 x 159.6 mm,1,0.194,pultruded carbon rod,CFRP rod 1 mm,elevon_R,ElevonR_Batten,,,,HOLD • fit and material evidence; build engineer
+rod,"Elevon R elevon leading edge, outer part 1.5 x 140.0 mm",1,0.384,pultruded carbon rod,CFRP rod 1.5 mm,elevon_R,ElevonR_LeOuter,,,,HOLD • fit and material evidence; build engineer
+tube,"Elevon R elevon leading edge, root part: tube 3 x 2 x 38.5 mm",1,0.234,pultruded carbon tube,CFRP tube 3 x 2 mm,elevon_R,ElevonR_LeRoot,,,,HOLD • fit and material evidence; build engineer
+tube,Elevon R elevon spine tube 3 x 2 x 246.0 mm,1,1.497,pultruded carbon tube,CFRP tube 3 x 2 mm,elevon_R,ElevonR_Spine,,,,HOLD • fit and material evidence; build engineer
+wing/tail,"Elevon R elevon sail (membrane on top of the frame, rod pockets, hemmed trailing edge)",1,0.798,ripstop membrane 50 g/m2 (0.1 mm model),ripstop polyester 31 g/m2 (Icarex PC31 class),elevon_R,ElevonR_Membrane,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Elevon R elevon sail corner patch, inner trailing-edge corner (Dacron, two layers)",1,0.055,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,elevon_R,ElevonR_PatchInner,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Elevon R elevon sail corner patch, tip (Dacron, two layers)",1,0.098,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,elevon_R,ElevonR_PatchTip,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Elevon R elevon sail eyelet, inner trailing-edge corner (brass, 2 mm)",1,0.053,brass,brass eyelet 2 mm (sail / leather eyelet),elevon_R,ElevonR_EyeletInner,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Elevon R elevon sail eyelet, tip (brass, 2 mm)",1,0.053,brass,brass eyelet 2 mm (sail / leather eyelet),elevon_R,ElevonR_EyeletTip,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+hardware,"2 x 8 servo mounting screw, supplied with servo",4,0.9,steel,servo mounting screw 2 x 8 (supplied with the servo),fittings and mounts,KitScrew003; KitScrew002; KitScrew001; KitScrew,,,,"HOLD • fitted length, clamping and bottom clearance; mechanical lead"
+hardware,BEC foam tape 14 x 10 x 1 mm,1,0.028,double-sided foam tape,double-sided foam tape 1 mm,fittings and mounts,KitBecTape,,,,HOLD • fit and material evidence; build engineer
+hardware,"Battery pad, EVA 3 mm",1,0.413,EVA foam,EVA sheet 3 mm,fittings and mounts,KitPad,,,,HOLD • fit and material evidence; build engineer
+hardware,"Battery strap, velcro 10 x 200 mm",2,1.654,velcro,velcro strap 10 x 200 mm,fittings and mounts,KitStrap2; KitStrap1,,,,HOLD • fit and material evidence; build engineer
+hardware,"FC grommet, lower",4,0.136,silicone,"grommet, lower",fittings and mounts,KitFcHardware016; KitFcHardware011; KitFcHardware006; KitFcHardware001,,,,HOLD • fit and material evidence; build engineer
+hardware,"FC grommet, upper",4,0.172,silicone,"grommet, upper",fittings and mounts,KitFcHardware017; KitFcHardware012; KitFcHardware007; KitFcHardware002,,,,HOLD • fit and material evidence; build engineer
+hardware,"FC screw M3 x 4 nylon, under the tray",4,0.328,nylon,"screw M3 x 4 nylon, under the tray",fittings and mounts,KitFcHardware019; KitFcHardware014; KitFcHardware009; KitFcHardware004,,,,HOLD • fit and material evidence; build engineer
+hardware,"FC screw M3 x 6 nylon, top",4,0.392,nylon,"screw M3 x 6 nylon, top",fittings and mounts,KitFcHardware018; KitFcHardware013; KitFcHardware008; KitFcHardware003,,,,HOLD • fit and material evidence; build engineer
+hardware,FC standoff M3 nylon F-F 8 mm,4,0.596,nylon,standoff M3 nylon F-F 8 mm,fittings and mounts,KitFcHardware015; KitFcHardware010; KitFcHardware005; KitFcHardware,,,,HOLD • fit and material evidence; build engineer
+hardware,"Flight controller, generic 30.5 mm board (36 x 36, 9 g)",1,0.0,PCB,30.5 x 30.5 mm flight controller (F405 class),fittings and mounts,KitFlightControllerBoard,,,,HOLD • fit and material evidence; build engineer
+hardware,"M2 x 10 button head, tray/brackets into standoffs",4,1.388,stainless A2,M2 ISO 7380,fittings and mounts,KitScrew013; KitScrew012; KitScrew011; KitScrew010,,,,"HOLD • fitted length, clamping and bottom clearance; mechanical lead"
+hardware,M2 x 3 brass heat-set insert,15,1.875,brass,"M2 x 3 mm heat-set insert for plastic, OD 3.2-3.5 mm (knurled brass)",fittings and mounts,KitInsert014; KitInsert013; KitInsert012; KitInsert011; KitInsert010; KitInsert009; KitInsert008; KitInsert007; KitInsert006; KitInsert005; KitInsert004; KitInsert003; KitInsert002; KitInsert001; KitInsert,,,,HOLD • fit and material evidence; build engineer
+hardware,"M2 x 4 button head, tray into inserts",8,1.584,stainless A2,M2 ISO 7380,fittings and mounts,KitScrew022; KitScrew021; KitScrew020; KitScrew019; KitScrew018; KitScrew017; KitScrew016; KitScrew015,,,,"HOLD • fitted length, clamping and bottom clearance; mechanical lead"
+hardware,M2 mid bracket • 4.8 mm CAD under head; 5 mm withdrawn,1,0.218,stainless A2,M2 ISO 7380,fittings and mounts,KitScrew014,,,,"HOLD • fitted length, clamping and bottom clearance; mechanical lead"
+hardware,M2 yoke countersunk • 4.85 mm CAD overall; 6 mm withdrawn,6,0.876,stainless A2,M2 ISO 10642,fittings and mounts,KitScrew009; KitScrew008; KitScrew007; KitScrew006; KitScrew005; KitScrew004,,,,"HOLD • fitted length, clamping and bottom clearance; mechanical lead"
+hardware,M2 anchor • 7 mm CAD under head; 8 mm withdrawn,2,0.546,stainless A2,M2 ISO 7380,fittings and mounts,KitScrew024; KitScrew023,,,,"HOLD • fitted length, clamping and bottom clearance; mechanical lead"
+hardware,"Servo L arm (single arm, hole at 7.1 mm)",1,0.0,part of the servo,"arm from the horn set of the HS-55, cut to one arm",fittings and mounts,KitServoHornL,,,,HOLD • fit and material evidence; build engineer
+hardware,"Servo R arm (single arm, hole at 7.1 mm)",1,0.0,part of the servo,"arm from the horn set of the HS-55, cut to one arm",fittings and mounts,KitServoHornR,,,,HOLD • fit and material evidence; build engineer
+cnc,Avionics tray 1.0 mm CFRP,1,7.12,CFRP plate 1.0 mm,cad/cnc/bird3_kit_tray_cfrp_1.0mm.dxf,frame CNC,KitTray,,,,HOLD • fit and material evidence; build engineer
+cnc,Dorsal fin 0.5 mm CFRP (54.6 cm^2),1,4.301,CFRP plate 0.5 mm,cad/cnc/bird3_kit_fin_cfrp_0.5mm.dxf,frame CNC,KitFin,,,,HOLD • fit and material evidence; build engineer
+rod,Fin keel rod d2 x 121.5 mm,1,0.592,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitFinKeel,,,,HOLD • fit and material evidence; build engineer
+rod,Rod AN_L-C71_B d2 x 30.8 mm,1,0.15,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_AN_L_C71_B,,,,HOLD • fit and material evidence; build engineer
+rod,Rod AN_L-TAIL d2 x 62.8 mm,1,0.306,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_AN_L_TAIL,,,,HOLD • fit and material evidence; build engineer
+rod,Rod AN_R-C71_B d2 x 30.8 mm,1,0.15,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_AN_R_C71_B,,,,HOLD • fit and material evidence; build engineer
+rod,Rod AN_R-TAIL d2 x 62.8 mm,1,0.306,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_AN_R_TAIL,,,,HOLD • fit and material evidence; build engineer
+rod,Rod C71_B-TAIL d2 x 69.4 mm,1,0.338,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_C71_B_TAIL,,,,HOLD • fit and material evidence; build engineer
+rod,Rod CF_L-NA_L d2 x 63.8 mm,1,0.311,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_L_NA_L,,,,HOLD • fit and material evidence; build engineer
+rod,Rod CF_L-TE_L d2 x 57.0 mm,1,0.278,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_L_TE_L,,,,HOLD • fit and material evidence; build engineer
+rod,Rod CF_R-NA_R d2 x 63.8 mm,1,0.311,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_R_NA_R,,,,HOLD • fit and material evidence; build engineer
+rod,Rod CF_R-TE_R d2 x 57.0 mm,1,0.278,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_R_TE_R,,,,HOLD • fit and material evidence; build engineer
+rod,Rod CF_T-CF_L d2 x 57.9 mm,1,0.282,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_T_CF_L,,,,HOLD • fit and material evidence; build engineer
+rod,Rod CF_T-CF_R d2 x 57.9 mm,1,0.282,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CF_T_CF_R,,,,HOLD • fit and material evidence; build engineer
+rod,Rod CR_L-CF_L d2 x 62.3 mm,1,0.303,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CR_L_CF_L,,,,HOLD • fit and material evidence; build engineer
+rod,Rod CR_L-ST_L d2 x 19.0 mm,1,0.092,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CR_L_ST_L,,,,HOLD • fit and material evidence; build engineer
+rod,Rod CR_R-CF_R d2 x 62.3 mm,1,0.303,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CR_R_CF_R,,,,HOLD • fit and material evidence; build engineer
+rod,Rod CR_R-ST_R d2 x 19.0 mm,1,0.092,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_CR_R_ST_R,,,,HOLD • fit and material evidence; build engineer
+rod,Rod FY_L-HG d2 x 23.6 mm,1,0.115,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_FY_L_HG,,,,HOLD • fit and material evidence; build engineer
+rod,Rod FY_L-NA_L d2 x 48.8 mm,1,0.238,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_FY_L_NA_L,,,,HOLD • fit and material evidence; build engineer
+rod,Rod FY_R-HG d2 x 23.6 mm,1,0.115,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_FY_R_HG,,,,HOLD • fit and material evidence; build engineer
+rod,Rod FY_R-NA_R d2 x 48.8 mm,1,0.238,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_FY_R_NA_R,,,,HOLD • fit and material evidence; build engineer
+rod,Rod LE_L-H2 d2 x 21.7 mm,1,0.106,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_LE_L_H2,,,,HOLD • fit and material evidence; build engineer
+rod,Rod LE_R-H2 d2 x 21.7 mm,1,0.106,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_LE_R_H2,,,,HOLD • fit and material evidence; build engineer
+rod,Rod NA_L-HD d3 x 22.6 mm,1,0.248,pultruded carbon rod,CFRP rod 3 mm,frame carbon,KitRod_NA_L_HD,,,,HOLD • fit and material evidence; build engineer
+rod,Rod NA_L-HG d2 x 23.6 mm,1,0.115,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_NA_L_HG,,,,HOLD • fit and material evidence; build engineer
+rod,Rod NA_L-NA_R d2 x 21.8 mm,1,0.106,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_NA_L_NA_R,,,,HOLD • fit and material evidence; build engineer
+rod,Rod NA_L-TE_L d2 x 37.2 mm,1,0.181,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_NA_L_TE_L,,,,HOLD • fit and material evidence; build engineer
+rod,Rod NA_R-HD d3 x 22.6 mm,1,0.248,pultruded carbon rod,CFRP rod 3 mm,frame carbon,KitRod_NA_R_HD,,,,HOLD • fit and material evidence; build engineer
+rod,Rod NA_R-HG d2 x 23.6 mm,1,0.115,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_NA_R_HG,,,,HOLD • fit and material evidence; build engineer
+rod,Rod NA_R-TE_R d2 x 37.2 mm,1,0.181,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_NA_R_TE_R,,,,HOLD • fit and material evidence; build engineer
+rod,Rod RB_T-CF_T d2 x 44.3 mm,1,0.216,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_RB_T_CF_T,,,,HOLD • fit and material evidence; build engineer
+rod,Rod RB_T-CR_L d2 x 60.4 mm,1,0.294,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_RB_T_CR_L,,,,HOLD • fit and material evidence; build engineer
+rod,Rod RB_T-CR_R d2 x 60.4 mm,1,0.294,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_RB_T_CR_R,,,,HOLD • fit and material evidence; build engineer
+rod,Rod S1_L-H1 d2 x 22.4 mm,1,0.109,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S1_L_H1,,,,HOLD • fit and material evidence; build engineer
+rod,Rod S1_R-H1 d2 x 22.4 mm,1,0.109,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S1_R_H1,,,,HOLD • fit and material evidence; build engineer
+rod,Rod S2_L-H1 d2 x 22.4 mm,1,0.109,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S2_L_H1,,,,HOLD • fit and material evidence; build engineer
+rod,Rod S2_L-H2 d2 x 21.7 mm,1,0.106,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S2_L_H2,,,,HOLD • fit and material evidence; build engineer
+rod,Rod S2_R-H1 d2 x 22.4 mm,1,0.109,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S2_R_H1,,,,HOLD • fit and material evidence; build engineer
+rod,Rod S2_R-H2 d2 x 21.7 mm,1,0.106,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_S2_R_H2,,,,HOLD • fit and material evidence; build engineer
+rod,Rod ST_L-AN_L d2 x 68.9 mm,1,0.336,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_ST_L_AN_L,,,,HOLD • fit and material evidence; build engineer
+rod,Rod ST_L-C71_B d2 x 62.1 mm,1,0.303,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_ST_L_C71_B,,,,HOLD • fit and material evidence; build engineer
+rod,Rod ST_R-AN_R d2 x 68.9 mm,1,0.336,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_ST_R_AN_R,,,,HOLD • fit and material evidence; build engineer
+rod,Rod ST_R-C71_B d2 x 62.1 mm,1,0.303,pultruded carbon rod,CFRP rod 2 mm,frame carbon,KitRod_ST_R_C71_B,,,,HOLD • fit and material evidence; build engineer
+rod,Rod TE_L-HD d3 x 27.5 mm,1,0.302,pultruded carbon rod,CFRP rod 3 mm,frame carbon,KitRod_TE_L_HD,,,,HOLD • fit and material evidence; build engineer
+rod,Rod TE_R-HD d3 x 27.5 mm,1,0.302,pultruded carbon rod,CFRP rod 3 mm,frame carbon,KitRod_TE_R_HD,,,,HOLD • fit and material evidence; build engineer
+tube,Longeron L carbon tube 6 x 4 x 107.8 mm,1,2.625,pultruded carbon tube,CFRP tube 6 x 4 mm,frame carbon,KitLongeronL,,,,HOLD • fit and material evidence; build engineer
+tube,Longeron R carbon tube 6 x 4 x 107.8 mm,1,2.625,pultruded carbon tube,CFRP tube 6 x 4 mm,frame carbon,KitLongeronR,,,,HOLD • fit and material evidence; build engineer
+printed,Connector AN_L (anchor connector with the longeron cup),1,1.163,PA12,cad/print/kit/Connector_AN_L__anchor_connector_with_the_longeron_cup.stl,frame printed,KitConnector_AN_L,,,,HOLD • fit and material evidence; build engineer
+printed,Connector AN_R (anchor connector with the longeron cup),1,1.163,PA12,cad/print/kit/Connector_AN_R__anchor_connector_with_the_longeron_cup.stl,frame printed,KitConnector_AN_R,,,,HOLD • fit and material evidence; build engineer
+printed,Connector C71_B (node),1,0.906,PA12,cad/print/kit/Connector_C71_B__node.stl,frame printed,KitConnector_C71_B,,,,HOLD • fit and material evidence; build engineer
+printed,Connector CF_L (node),1,0.679,PA12,cad/print/kit/Connector_CF_L__node.stl,frame printed,KitConnector_CF_L,,,,HOLD • fit and material evidence; build engineer
+printed,Connector CF_R (node),1,0.679,PA12,cad/print/kit/Connector_CF_R__node.stl,frame printed,KitConnector_CF_R,,,,HOLD • fit and material evidence; build engineer
+printed,"Connector CF_T (front yoke (bolted to the gearbox front face, arch lobes))",1,6.951,PA12,cad/print/kit/Connector_CF_T__front_yoke__bolted_to_the_gearbox_front_face__arch_lobes.stl,frame printed,KitConnector_CF_T,,,,HOLD • fit and material evidence; build engineer
+printed,Connector CR_L (node),1,0.46,PA12,cad/print/kit/Connector_CR_L__node.stl,frame printed,KitConnector_CR_L,,,,HOLD • fit and material evidence; build engineer
+printed,Connector CR_R (node),1,0.46,PA12,cad/print/kit/Connector_CR_R__node.stl,frame printed,KitConnector_CR_R,,,,HOLD • fit and material evidence; build engineer
+printed,Connector H1 (X hub),1,0.593,PA12,cad/print/kit/Connector_H1__X_hub.stl,frame printed,KitConnector_H1,,,,HOLD • fit and material evidence; build engineer
+printed,Connector H2 (X hub),1,0.593,PA12,cad/print/kit/Connector_H2__X_hub.stl,frame printed,KitConnector_H2,,,,HOLD • fit and material evidence; build engineer
+printed,"Connector HD (head frame (four sockets, plug of the TPU head))",1,4.115,PA12,cad/print/kit/Connector_HD__head_frame__four_sockets__plug_of_the_TPU_head.stl,frame printed,KitConnector_HD,,,,HOLD • fit and material evidence; build engineer
+printed,Connector HG (front-arch X hub and GPS cradle),1,2.166,PA12,cad/print/kit/Connector_HG__front_arch_X_hub_and_GPS_cradle.stl,frame printed,KitConnector_HG,,,,HOLD • fit and material evidence; build engineer
+printed,Connector NA_L (arch knee with a camera ear),1,1.393,PA12,cad/print/kit/Connector_NA_L__arch_knee_with_a_camera_ear.stl,frame printed,KitConnector_NA_L,,,,HOLD • fit and material evidence; build engineer
+printed,Connector NA_R (arch knee with a camera ear),1,1.393,PA12,cad/print/kit/Connector_NA_R__arch_knee_with_a_camera_ear.stl,frame printed,KitConnector_NA_R,,,,HOLD • fit and material evidence; build engineer
+printed,"Connector RB_T (rear yoke (bolted to the gearbox rear face, longeron cups))",1,5.189,PA12,cad/print/kit/Connector_RB_T__rear_yoke__bolted_to_the_gearbox_rear_face__longeron_cups.stl,frame printed,KitConnector_RB_T,,,,HOLD • fit and material evidence; build engineer
+printed,Connector S1_L (longeron collar),1,0.422,PA12,cad/print/kit/Connector_S1_L__longeron_collar.stl,frame printed,KitConnector_S1_L,,,,HOLD • fit and material evidence; build engineer
+printed,Connector S1_R (longeron collar),1,0.422,PA12,cad/print/kit/Connector_S1_R__longeron_collar.stl,frame printed,KitConnector_S1_R,,,,HOLD • fit and material evidence; build engineer
+printed,Connector S2_L (longeron collar),1,0.536,PA12,cad/print/kit/Connector_S2_L__longeron_collar.stl,frame printed,KitConnector_S2_L,,,,HOLD • fit and material evidence; build engineer
+printed,Connector S2_R (longeron collar),1,0.536,PA12,cad/print/kit/Connector_S2_R__longeron_collar.stl,frame printed,KitConnector_S2_R,,,,HOLD • fit and material evidence; build engineer
+printed,Connector TAIL (tail hub (elevon axle)),1,2.886,PA12,cad/print/kit/Connector_TAIL__tail_hub__elevon_axle.stl,frame printed,KitConnector_TAIL,,,,HOLD • fit and material evidence; build engineer
+printed,Connector TE_L (tray-edge foot),1,0.73,PA12,cad/print/kit/Connector_TE_L__tray_edge_foot.stl,frame printed,KitConnector_TE_L,,,,HOLD • fit and material evidence; build engineer
+printed,Connector TE_R (tray-edge foot),1,0.73,PA12,cad/print/kit/Connector_TE_R__tray_edge_foot.stl,frame printed,KitConnector_TE_R,,,,HOLD • fit and material evidence; build engineer
+printed,ESC clip (24 x 13.9 x 5.5 ESC),1,1.391,PA12,cad/print/kit/ESC_clip__24_x_13_9_x_5_5_ESC.stl,frame printed,KitEscClip,,,,HOLD • fit and material evidence; build engineer
+printed,"Head (bumper), TPU 95A",1,5.223,TPU 95A,cad/print/bird3_TPU_bumper_fit_only.stl,frame printed,KitHead,,,,"HOLD • TPU fit master only; verify retention, mass and balance; airframe lead"
+printed,Receiver clip (13 x 11 x 3),1,0.5,PA12,cad/print/kit/Receiver_clip__13_x_11_x_3.stl,frame printed,KitRxClip,,,,HOLD • fit and material evidence; build engineer
+printed,Servo tray (boom root),1,6.468,PA12,cad/print/kit/Servo_tray__boom_root.stl,frame printed,KitServoTray,,,,HOLD • fit and material evidence; build engineer
+printed,Steering L pushrod guide mid clip (snaps on the AN-C71_B rod),1,0.194,PA12,cad/print/kit/Steering_L_pushrod_guide_mid_clip__snaps_on_the_AN_C71_B_rod.stl,frame printed,SteerL_MidClip,,,,HOLD • fit and material evidence; build engineer
+printed,Steering R pushrod guide mid clip (snaps on the AN-C71_B rod),1,0.194,PA12,cad/print/kit/Steering_R_pushrod_guide_mid_clip__snaps_on_the_AN_C71_B_rod.stl,frame printed,SteerR_MidClip,,,,HOLD • fit and material evidence; build engineer
+printed,Tray bracket front L,1,0.68,PA12,cad/print/kit/Tray_bracket_front_L.stl,frame printed,KitBracketFrontL,,,,HOLD • fit and material evidence; build engineer
+printed,Tray bracket front R,1,0.673,PA12,cad/print/kit/Tray_bracket_front_R.stl,frame printed,KitBracketFrontR,,,,HOLD • fit and material evidence; build engineer
+printed,Tray bracket mid,1,0.507,PA12,cad/print/kit/Tray_bracket_mid.stl,frame printed,KitBracketMid,,,,HOLD • fit and material evidence; build engineer
+printed,"pushrod tail anchor clip (snaps on the C71_B-TAIL rod, holds both guides)",1,0.455,PA12,cad/print/kit/pushrod_tail_anchor_clip__snaps_on_the_C71_B_TAIL_rod__holds_both_guides.stl,frame printed,Steer_TailAnchorClip,,,,HOLD • fit and material evidence; build engineer
+mechanism,BarAnchor,1,4.131,7075,springs,gearbox,BarAnchor,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,BulkheadFront,1,2.903,CFRP,frame,gearbox,BulkheadFront,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,BulkheadMid,1,1.479,CFRP,frame,gearbox,BulkheadMid,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,BulkheadRear,1,2.759,CFRP,frame,gearbox,BulkheadRear,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,CrankL,1,1.114,7075,crank-rocker,gearbox,CrankL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,CrankR,1,1.114,7075,crank-rocker,gearbox,CrankR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,MotorPinion,1,0.283,brass,gear train,gearbox,MotorPinion,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,OutputGearL,1,3.093,7075,gear train,gearbox,OutputGearL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,OutputGearR,1,3.093,7075,gear train,gearbox,OutputGearR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,PinionShaft,1,1.755,steel,gear train,gearbox,PinionShaft,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,PushrodL,1,1.679,7075,crank-rocker,gearbox,PushrodL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,PushrodR,1,1.679,7075,crank-rocker,gearbox,PushrodR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,RockerL,1,7.584,Ti-6Al-4V,crank-rocker,gearbox,RockerL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,RockerR,1,7.584,Ti-6Al-4V,crank-rocker,gearbox,RockerR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,SparSocketL,1,2.847,7075,crank-rocker,gearbox,SparSocketL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,SparSocketR,1,2.847,7075,crank-rocker,gearbox,SparSocketR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,Stage1Gear,1,3.6,7075,gear train,gearbox,Stage1Gear,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,StandoffMidFrontL,1,0.611,Al standoff,frame,gearbox,StandoffMidFrontL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,StandoffMidFrontR,1,0.611,Al standoff,frame,gearbox,StandoffMidFrontR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,StandoffRearMidL,1,0.618,Al standoff,frame,gearbox,StandoffRearMidL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,StandoffRearMidR,1,0.618,Al standoff,frame,gearbox,StandoffRearMidR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,TorsionBarStepL,1,5.861,Ti-6Al-4V,springs,gearbox,TorsionBarStepL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,TorsionBarStepR,1,5.861,Ti-6Al-4V,springs,gearbox,TorsionBarStepR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,"motor Hacker A10-9L (kv 1700, 21 x 25 mm, catalogue mass)",1,20.0,bought,"bought (motor, adhesive)",gearbox,"motor Hacker A10-9L (kv 1700, 21 x 25 mm, catalogue mass)",,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism,"retaining compound, epoxy, grease",1,0.5,bought,"bought (motor, adhesive)",gearbox,"retaining compound, epoxy, grease",,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Crank bearing mid L MR104 (floating) • open 4/10/3 mm (not 4/10/4),1,1.081,bearing steel,crank-rocker,gearbox,HwCrankBearingMidL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Crank bearing mid R MR104 (floating) • open 4/10/3 mm (not 4/10/4),1,1.081,bearing steel,crank-rocker,gearbox,HwCrankBearingMidR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Crank bearing rear L MF104ZZ (locating) • flanged 4/10/4 mm,1,1.506,bearing steel,crank-rocker,gearbox,HwCrankBearingRearL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Crank bearing rear R MF104ZZ (locating) • flanged 4/10/4 mm,1,1.506,bearing steel,crank-rocker,gearbox,HwCrankBearingRearR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,"Crank journal L 4 h6 x 15.9 (D-flat 0.4, E-clip groove)",1,1.534,silver steel,crank-rocker,gearbox,HwShaftJournalL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,"Crank journal R 4 h6 x 7.3 (D-flat 0.4, E-clip groove)",1,0.686,silver steel,crank-rocker,gearbox,HwShaftJournalR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Crank pin L dowel 3 h6 x 7.6,1,0.422,steel,crank-rocker,gearbox,HwCrankPinL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Crank pin R dowel 3 h6 x 7.6,1,0.422,steel,crank-rocker,gearbox,HwCrankPinR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Crank shim R 4 x 7 x 0.4,1,0.081,steel,crank-rocker,gearbox,HwCrankSpacerR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Crank spacer L 4 x 6 x 9.0,1,1.11,steel,crank-rocker,gearbox,HwCrankSpacerL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,E-clip DIN 6799-2.3 pinion shaft,1,0.083,steel,gear train,gearbox,HwPinionClip,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,E-clip DIN 6799-3.2 crankshaft L,1,0.159,steel,crank-rocker,gearbox,HwCrankClipL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,E-clip DIN 6799-3.2 crankshaft R,1,0.159,steel,crank-rocker,gearbox,HwCrankClipR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,E-clip DIN 6799-3.2 output gear L,1,0.159,steel,gear train,gearbox,HwGearClipL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,E-clip DIN 6799-3.2 output gear R,1,0.159,steel,gear train,gearbox,HwGearClipR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,"HwOutputGearLTongue • fitted tongue, HOLD",1,0.016,7075,gear train,gearbox,HwOutputGearLTongue,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,"HwOutputGearRTongue • fitted tongue, HOLD",1,0.016,7075,gear train,gearbox,HwOutputGearRTongue,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,"HwStage1GearTongue • fitted tongue, HOLD",1,0.008,7075,gear train,gearbox,HwStage1GearTongue,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Idler gear shim PTFE 3 x 6 x 0.3,1,0.014,PTFE,gear train,gearbox,HwStage1Shim,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Idler gear spacer 3 x 5 x 4.9 (brass tube),1,0.523,brass,gear train,gearbox,HwStage1Spacer,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Lever pin L dowel 3 h6 x 6.6,1,0.366,steel,crank-rocker,gearbox,HwLeverPinL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Lever pin R dowel 3 h6 x 6.6,1,0.366,steel,crank-rocker,gearbox,HwLeverPinR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Motor screw 1 countersunk M2 x 4 (thread),1,0.122,steel,frame,gearbox,HwMotorScrew1,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Motor screw 2 countersunk M2 x 4 (thread),1,0.122,steel,frame,gearbox,HwMotorScrew2,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Output gear shim L 4 x 6 x 0.5,1,0.062,steel,gear train,gearbox,HwGearShimL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Output gear shim R 4 x 6 x 0.5,1,0.062,steel,gear train,gearbox,HwGearShimR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,"Output shaft L 4 h6 x 12.8 (two D-flats 0.4, E-clip groove)",1,1.196,silver steel,gear train,gearbox,HwShaftOutputL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,"Output shaft R 4 h6 x 21.4 (two D-flats 0.4, E-clip groove)",1,2.044,silver steel,gear train,gearbox,HwShaftOutputR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Pinion bearing mid MF63ZZ,1,0.33,bearing steel,gear train,gearbox,HwPinionBearingMid,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,"Pinion bush front, flanged sintered bronze 3 x 6 x 1.5",1,0.381,bronze,gear train,gearbox,HwPinionBushFront,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Pushrod bush crank end L DU 0303,1,0.186,PTFE-lined bronze,crank-rocker,gearbox,HwPushrodBushCrankL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Pushrod bush crank end R DU 0303,1,0.186,PTFE-lined bronze,crank-rocker,gearbox,HwPushrodBushCrankR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Pushrod bush lever end L DU 0303,1,0.186,PTFE-lined bronze,crank-rocker,gearbox,HwPushrodBushLeverL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Pushrod bush lever end R DU 0303,1,0.186,PTFE-lined bronze,crank-rocker,gearbox,HwPushrodBushLeverR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Rocker bearing front L MF106ZZ,1,0.889,bearing steel,crank-rocker,gearbox,HwRockerBearingFrontL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Rocker bearing front R MF106ZZ,1,0.889,bearing steel,crank-rocker,gearbox,HwRockerBearingFrontR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Rocker bearing rear L MF106ZZ,1,0.889,bearing steel,crank-rocker,gearbox,HwRockerBearingRearL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Rocker bearing rear R MF106ZZ,1,0.889,bearing steel,crank-rocker,gearbox,HwRockerBearingRearR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Rocker spacer front L POM 6 x 7.5 x 20.1,1,0.451,POM,crank-rocker,gearbox,HwRockerSpacerFrontL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Rocker spacer front R POM 6 x 7.5 x 28.7,1,0.644,POM,crank-rocker,gearbox,HwRockerSpacerFrontR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Rocker spacer rear L POM 6 x 7.5 x 9.2,1,0.206,POM,crank-rocker,gearbox,HwRockerSpacerRearL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Rocker spacer rear R POM 6 x 7.5 x 0.6,1,0.013,POM,crank-rocker,gearbox,HwRockerSpacerRearR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Standoff stud L M2 x 8 (thread),1,0.197,steel,frame,gearbox,HwStandoffStudL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Standoff stud R M2 x 8 (thread),1,0.197,steel,frame,gearbox,HwStandoffStudR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Thrust washer L1 PTFE 3 x 5.8 x 0.3 (crank pin),1,0.013,PTFE,crank-rocker,gearbox,HwCrankWasherL1,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Thrust washer L1 PTFE 3 x 5.8 x 0.3 (lever pin),1,0.013,PTFE,crank-rocker,gearbox,HwLeverWasherL1,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Thrust washer L2 PTFE 3 x 5.8 x 0.3 (crank pin),1,0.013,PTFE,crank-rocker,gearbox,HwCrankWasherL2,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Thrust washer L2 PTFE 3 x 5.8 x 0.3 (lever pin),1,0.013,PTFE,crank-rocker,gearbox,HwLeverWasherL2,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Thrust washer R1 PTFE 3 x 5.8 x 0.3 (crank pin),1,0.013,PTFE,crank-rocker,gearbox,HwCrankWasherR1,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Thrust washer R1 PTFE 3 x 5.8 x 0.3 (lever pin),1,0.013,PTFE,crank-rocker,gearbox,HwLeverWasherR1,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Thrust washer R2 PTFE 3 x 5.8 x 0.3 (crank pin),1,0.013,PTFE,crank-rocker,gearbox,HwCrankWasherR2,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Thrust washer R2 PTFE 3 x 5.8 x 0.3 (lever pin),1,0.013,PTFE,crank-rocker,gearbox,HwLeverWasherR2,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Torsion bar pin front L 1.2 x 8,1,0.071,steel,crank-rocker,gearbox,HwBarPinFrontL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Torsion bar pin front R 1.2 x 8,1,0.071,steel,crank-rocker,gearbox,HwBarPinFrontR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Torsion bar pin rear L 1.2 x 8,1,0.071,steel,springs,gearbox,HwBarPinRearL,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+mechanism hardware,Torsion bar pin rear R 1.2 x 8,1,0.071,steel,springs,gearbox,HwBarPinRearR,,,,"PRICE ONLY • profile, access, rating and retention review; drive engineer"
+harness,BEC input + 26 AWG: battery + from the ESC pad,1,0.062,silicone wire,Route 23.9 mm; nominal 24 mm; silicone wire 26 AWG,harness,Wire_LeadBecInPlus,23.9,24,silicone wire 26 AWG,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,BEC input - 26 AWG: battery - from the ESC pad,1,0.129,silicone wire,Route 49.7 mm; nominal 50 mm; silicone wire 26 AWG,harness,Wire_LeadBecInMinus,49.7,50,silicone wire 26 AWG,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,BEC output pair 2 x 26 AWG: 5 V and ground to the servo rail,1,0.338,silicone wire,"Route 65 mm; nominal 65 mm; silicone wire 26 AWG, twisted",harness,Wire_LeadBecOut,65.0,65,"silicone wire 26 AWG, twisted","HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,Balance lead of the battery 4 x 26 AWG (part of the pack),1,0.0,silicone wire,Route 10.3 mm; nominal retain ; balance lead of the battery pack,harness,Wire_LeadBalance,10.3,retain,balance lead of the battery pack,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,Balance plug JST-XH 4-pin (part of the pack),1,0.0,bought part,part of the battery pack,harness,Wire_PlugBalance,,,,HOLD • fit and material evidence; build engineer
+harness,Battery lead minus 14 AWG (part of the pack),1,0.0,silicone wire,Route 120 mm; nominal retain ; discharge lead of the battery pack,harness,Wire_LeadBatteryMinus,120.0,retain,discharge lead of the battery pack,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,Battery lead plus 14 AWG (part of the pack),1,0.0,silicone wire,Route 120 mm; nominal retain ; discharge lead of the battery pack,harness,Wire_LeadBatteryPlus,120.0,retain,discharge lead of the battery pack,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,"Cable tie 2.5 x 100 mm, trimmed",15,3.75,nylon,cable tie 2.5 x 100 mm,harness,Wire_TiePillar2; Wire_TiePillar1; Wire_TieAntenna; Wire_TieServoRailR3; Wire_TieServoRailL3; Wire_TieServoRailR2; Wire_TieServoRailL2; Wire_TieServoRailR1; Wire_TieServoRailL1; Wire_TieBecLead2; Wire_TieBecLead1; Wire_TieEscLead2; Wire_TieEscLead1; Wire_TiePowerLeads; Wire_TieBatteryLeads,,,,HOLD • fit and material evidence; build engineer
+harness,ESC lead minus 20 AWG,1,0.0,silicone wire,Route 80.5 mm; nominal 85 mm; lead of the ESC (100 mm supplied),harness,Wire_LeadEscMinus,80.5,85,lead of the ESC (100 mm supplied),"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,ESC lead plus 20 AWG,1,0.0,silicone wire,Route 80.1 mm; nominal 86 mm; lead of the ESC (100 mm supplied),harness,Wire_LeadEscPlus,80.1,86,lead of the ESC (100 mm supplied),"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,"GPS lead 6 x 30 AWG: 5 V, ground, TX, RX, SDA, SCL",1,0.426,silicone wire,Route 71.6 mm; nominal 72 mm; 6-pin SH lead,harness,Wire_LeadGps,71.6,72,6-pin SH lead,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,"GPS plug (6-pin, 1 mm pitch) on the flight controller",1,0.15,bought part,6-pin SH lead,harness,Wire_PlugGpsBoard,,,,HOLD • fit and material evidence; build engineer
+harness,"GPS plug (6-pin, 1 mm pitch) on the module",1,0.15,bought part,6-pin SH lead,harness,Wire_PlugGpsModule,,,,HOLD • fit and material evidence; build engineer
+harness,"Lead flight controller - ESC, 3 wires: motor signal, ground, battery +",1,0.505,silicone wire,"Route 77 mm; nominal 77 mm; silicone wire 2 x 28 AWG + 1 x 26 AWG, twisted",harness,Wire_LeadEscSignal,77.0,77,"silicone wire 2 x 28 AWG + 1 x 26 AWG, twisted","HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,Motor lead A 22 AWG,1,0.0,silicone wire,Route 30.2 mm; nominal 30 mm; lead of the motor,harness,Wire_LeadMotorA,30.2,30,lead of the motor,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,Motor lead B 22 AWG,1,0.0,silicone wire,Route 27.7 mm; nominal 28 mm; lead of the motor,harness,Wire_LeadMotorB,27.7,28,lead of the motor,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,Motor lead C 22 AWG,1,0.0,silicone wire,Route 30.2 mm; nominal 30 mm; lead of the motor,harness,Wire_LeadMotorC,30.2,30,lead of the motor,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,Receiver antenna coax 1.13 mm (65 mm as supplied),1,0.0,silicone wire,Route 62.3 mm; nominal retain ; part of the T antenna,harness,Wire_AntennaCoax,62.3,retain,part of the T antenna,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,Receiver antenna: T element 54 mm (2.4 GHz dipole),1,0.0,bought part,T antenna of the receiver (65 mm coax),harness,Wire_AntennaElement,,,,HOLD • fit and material evidence; build engineer
+harness,"Receiver jumper 4 x 30 AWG: 5 V, ground, TX, RX",1,0.071,silicone wire,Route 17.9 mm; nominal 18 mm; 4-pin SH lead,harness,Wire_JumperReceiver,17.9,18,4-pin SH lead,"HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,"Receiver plug (4-pin, 1 mm pitch) on the flight controller",1,0.1,bought part,4-pin SH lead,harness,Wire_PlugReceiver,,,,HOLD • fit and material evidence; build engineer
+harness,"Servo L lead 3 x 28 AWG as supplied (flat ribbon, drawn round)",1,0.0,silicone wire,"Route 250 mm; nominal retain ; lead of the Hitec HS-55, not cut",harness,Wire_LeadServoL,250.0,retain,"lead of the Hitec HS-55, not cut","HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,Servo L plug (3-pin) on its header,1,0.0,bought part,part of the servo,harness,Wire_PlugServoL,,,,HOLD • fit and material evidence; build engineer
+harness,"Servo R lead 3 x 28 AWG as supplied (flat ribbon, drawn round)",1,0.0,silicone wire,"Route 250 mm; nominal retain ; lead of the Hitec HS-55, not cut",harness,Wire_LeadServoR,250.0,retain,"lead of the Hitec HS-55, not cut","HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+harness,Servo R plug (3-pin) on its header,1,0.0,bought part,part of the servo,harness,Wire_PlugServoR,,,,HOLD • fit and material evidence; build engineer
+harness,U.FL plug of the antenna on the receiver,1,0.0,bought part,part of the T antenna,harness,Wire_PlugAntenna,,,,HOLD • fit and material evidence; build engineer
+harness,XT60 of the battery pack (female),1,0.0,bought part,XT60 female on the battery leads,harness,Wire_PlugBattery,,,,HOLD • fit and material evidence; build engineer
+harness,XT60 on the ESC leads (male),1,3.5,bought part,Amass XT60 male,harness,Wire_PlugEsc,,,,HOLD • fit and material evidence; build engineer
+printed,Antenna mount (clip on the right front pillar),1,0.218,PA12,cad/print/kit/Antenna_mount__clip_on_the_right_front_pillar.stl,harness,Wire_AntennaMount,,,,HOLD • fit and material evidence; build engineer
+hardware,"Steering L pushrod guide tube, aluminium 3 x 0.5, bent to the route (135 mm)",1,1.435,aluminium,aluminium tube 3 x 0.5 mm,tail steering and axle,SteerL_Guide,,,,HOLD • fit and material evidence; build engineer
+hardware,Steering L pushrod liner PTFE 2 x 1,1,0.702,PTFE,PTFE tube 2 x 1 mm,tail steering and axle,SteerL_Liner,,,,HOLD • fit and material evidence; build engineer
+hardware,Steering L pushrod wire 0.8 mm music wire (185 mm),1,0.735,steel,music wire 0.8 mm,tail steering and axle,SteerL_Wire,,,,HOLD • fit and material evidence; build engineer
+hardware,Steering L screw-lock pushrod connector on the servo arm,1,0.326,brass,"pushrod connector (EZ type) for 0.8 mm wire, 1.5 mm shank",tail steering and axle,SteerL_Connector,,,,HOLD • fit and material evidence; build engineer
+hardware,"Steering R pushrod guide tube, aluminium 3 x 0.5, bent to the route (135 mm)",1,1.435,aluminium,aluminium tube 3 x 0.5 mm,tail steering and axle,SteerR_Guide,,,,HOLD • fit and material evidence; build engineer
+hardware,Steering R pushrod liner PTFE 2 x 1,1,0.702,PTFE,PTFE tube 2 x 1 mm,tail steering and axle,SteerR_Liner,,,,HOLD • fit and material evidence; build engineer
+hardware,Steering R pushrod wire 0.8 mm music wire (185 mm),1,0.735,steel,music wire 0.8 mm,tail steering and axle,SteerR_Wire,,,,HOLD • fit and material evidence; build engineer
+hardware,Steering R screw-lock pushrod connector on the servo arm,1,0.326,brass,"pushrod connector (EZ type) for 0.8 mm wire, 1.5 mm shank",tail steering and axle,SteerR_Connector,,,,HOLD • fit and material evidence; build engineer
+hardware,elevon axle 2 x 32.6 mm,1,0.809,steel,silver steel / stainless rod 2 mm h6,tail steering and axle,Tail_TailAxle,,,,HOLD • fit and material evidence; build engineer
+hardware,elevon washer L (PTFE 2 x 5 x 0.3),1,0.011,PTFE,PTFE washer M2,tail steering and axle,Tail_WasherL,,,,HOLD • fit and material evidence; build engineer
+hardware,elevon washer R (PTFE 2 x 5 x 0.3),1,0.011,PTFE,PTFE washer M2,tail steering and axle,Tail_WasherR,,,,HOLD • fit and material evidence; build engineer
+hardware,"elevon wheel collar L (2 mm bore, M2 grub screw)",1,0.391,steel,wheel collar 2 mm,tail steering and axle,Tail_CollarL,,,,HOLD • fit and material evidence; build engineer
+hardware,"elevon wheel collar R (2 mm bore, M2 grub screw)",1,0.391,steel,wheel collar 2 mm,tail steering and axle,Tail_CollarR,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing L aerofoil rib 0 on the root rib rod (r 30.5 mm, chord 171 mm)",1,1.133,PA12,cad/print/kit/Wing_L_aerofoil_rib_0_on_the_root_rib_rod__r_30_5_mm__chord_171_mm.stl,wing_L,WingL_Rib0,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing L aerofoil rib 1 at r 135 mm (chord 166 mm, diagonal at 58 % chord)",1,1.054,PA12,cad/print/kit/Wing_L_aerofoil_rib_1_at_r_135_mm__chord_166_mm__diagonal_at_58___chord.stl,wing_L,WingL_Rib1,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing L aerofoil rib 2 at r 240 mm (chord 154 mm, diagonal at 31 % chord)",1,0.968,PA12,cad/print/kit/Wing_L_aerofoil_rib_2_at_r_240_mm__chord_154_mm__diagonal_at_31___chord.stl,wing_L,WingL_Rib2,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing L aerofoil rib 4 at r 445 mm (chord 98 mm, outer wing)",1,0.535,PA12,cad/print/kit/Wing_L_aerofoil_rib_4_at_r_445_mm__chord_98_mm__outer_wing.stl,wing_L,WingL_Rib4,,,,HOLD • fit and material evidence; build engineer
+printed,Wing L spar / diagonal junction fitting at r 340 mm with the junction rib (chord 133 mm),1,1.503,PA12,cad/print/kit/Wing_L_spar___diagonal_junction_fitting_at_r_340_mm_with_the_junction_rib__chord_133_mm.stl,wing_L,WingL_Junction,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing L wing rear knuckle (second hinge on the longeron, diagonal socket)",1,1.395,PA12,cad/print/kit/Wing_L_wing_rear_knuckle__second_hinge_on_the_longeron__diagonal_socket.stl,wing_L,WingL_Knuckle,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing L wing root fitting (collar, root rib socket, tack tab)",1,0.717,PA12,cad/print/kit/Wing_L_wing_root_fitting__collar__root_rib_socket__tack_tab.stl,wing_L,WingL_RootFitting,,,,HOLD • fit and material evidence; build engineer
+printed,Wing L wing tip cap with the tip nock,1,0.108,PA12,cad/print/kit/Wing_L_wing_tip_cap_with_the_tip_nock.stl,wing_L,WingL_TipCap,,,,HOLD • fit and material evidence; build engineer
+rod,Wing L diagonal spar 2 x 327.5 mm,1,1.595,pultruded carbon rod,CFRP rod 2 mm,wing_L,WingL_Diagonal,,,,HOLD • fit and material evidence; build engineer
+rod,Wing L root rib 3 x 162.4 mm,1,1.78,pultruded carbon rod,CFRP rod 3 mm,wing_L,WingL_RootRib,,,,HOLD • fit and material evidence; build engineer
+tube,Wing L spar tip tube 3 x 2 x 175.0 mm,1,1.065,pultruded carbon tube,CFRP tube 3 x 2 mm,wing_L,WingL_SparTipRod,,,,HOLD • fit and material evidence; build engineer
+tube,Wing L spar tube 5 x 3 x 395.0 mm,1,7.694,pultruded carbon tube,CFRP tube 5 x 3 mm,wing_L,WingL_SparTube,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing L finishing tape over rib 0 (12 mm adhesive ripstop),1,0.056,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_L,WingL_Tape0,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing L finishing tape over rib 1 (12 mm adhesive ripstop),1,0.124,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_L,WingL_Tape1,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing L finishing tape over rib 2 (12 mm adhesive ripstop),1,0.115,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_L,WingL_Tape2,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing L finishing tape over rib 3 (12 mm adhesive ripstop),1,0.098,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_L,WingL_Tape3,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing L finishing tape over rib 4 (12 mm adhesive ripstop),1,0.072,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_L,WingL_Tape4,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing L knuckle plain bearing 6 x 8 x 6 (polymer),1,0.193,polymer bearing,iglidur G300 GSM-0608-06 class,wing_L,WingL_KnuckleBush,,,,HOLD • fit and material evidence; build engineer
+wing/tail,"Wing L sail corner patch, clew (Dacron, two layers)",1,0.114,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_L,WingL_PatchClew,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing L sail corner patch, head (tip) (Dacron, two layers)",1,0.183,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_L,WingL_PatchHead,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing L sail corner patch, tack (Dacron, two layers)",1,0.11,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_L,WingL_PatchTack,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing L sail eyelet, clew (rear root corner) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_L,WingL_EyeletClew,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing L sail eyelet, head (tip) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_L,WingL_EyeletHead,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing L sail eyelet, tack (front root corner) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_L,WingL_EyeletTack,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing L wing sail (membrane on the rib flanges, leading-edge sleeve, hemmed trailing edge)",1,3.637,ripstop membrane 50 g/m2 (0.1 mm model),ripstop polyester 31 g/m2 (Icarex PC31 class),wing_L,WingL_Membrane,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+printed,"Wing R aerofoil rib 0 on the root rib rod (r 30.5 mm, chord 171 mm)",1,1.133,PA12,cad/print/kit/Wing_R_aerofoil_rib_0_on_the_root_rib_rod__r_30_5_mm__chord_171_mm.stl,wing_R,WingR_Rib0,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing R aerofoil rib 1 at r 135 mm (chord 166 mm, diagonal at 58 % chord)",1,1.054,PA12,cad/print/kit/Wing_R_aerofoil_rib_1_at_r_135_mm__chord_166_mm__diagonal_at_58___chord.stl,wing_R,WingR_Rib1,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing R aerofoil rib 2 at r 240 mm (chord 154 mm, diagonal at 31 % chord)",1,0.968,PA12,cad/print/kit/Wing_R_aerofoil_rib_2_at_r_240_mm__chord_154_mm__diagonal_at_31___chord.stl,wing_R,WingR_Rib2,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing R aerofoil rib 4 at r 445 mm (chord 98 mm, outer wing)",1,0.535,PA12,cad/print/kit/Wing_R_aerofoil_rib_4_at_r_445_mm__chord_98_mm__outer_wing.stl,wing_R,WingR_Rib4,,,,HOLD • fit and material evidence; build engineer
+printed,Wing R spar / diagonal junction fitting at r 340 mm with the junction rib (chord 133 mm),1,1.503,PA12,cad/print/kit/Wing_R_spar___diagonal_junction_fitting_at_r_340_mm_with_the_junction_rib__chord_133_mm.stl,wing_R,WingR_Junction,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing R wing rear knuckle (second hinge on the longeron, diagonal socket)",1,1.395,PA12,cad/print/kit/Wing_R_wing_rear_knuckle__second_hinge_on_the_longeron__diagonal_socket.stl,wing_R,WingR_Knuckle,,,,HOLD • fit and material evidence; build engineer
+printed,"Wing R wing root fitting (collar, root rib socket, tack tab)",1,0.717,PA12,cad/print/kit/Wing_R_wing_root_fitting__collar__root_rib_socket__tack_tab.stl,wing_R,WingR_RootFitting,,,,HOLD • fit and material evidence; build engineer
+printed,Wing R wing tip cap with the tip nock,1,0.108,PA12,cad/print/kit/Wing_R_wing_tip_cap_with_the_tip_nock.stl,wing_R,WingR_TipCap,,,,HOLD • fit and material evidence; build engineer
+rod,Wing R diagonal spar 2 x 327.5 mm,1,1.595,pultruded carbon rod,CFRP rod 2 mm,wing_R,WingR_Diagonal,,,,HOLD • fit and material evidence; build engineer
+rod,Wing R root rib 3 x 162.4 mm,1,1.78,pultruded carbon rod,CFRP rod 3 mm,wing_R,WingR_RootRib,,,,HOLD • fit and material evidence; build engineer
+tube,Wing R spar tip tube 3 x 2 x 175.0 mm,1,1.065,pultruded carbon tube,CFRP tube 3 x 2 mm,wing_R,WingR_SparTipRod,,,,HOLD • fit and material evidence; build engineer
+tube,Wing R spar tube 5 x 3 x 395.0 mm,1,7.694,pultruded carbon tube,CFRP tube 5 x 3 mm,wing_R,WingR_SparTube,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing R finishing tape over rib 0 (12 mm adhesive ripstop),1,0.056,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_R,WingR_Tape0,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing R finishing tape over rib 1 (12 mm adhesive ripstop),1,0.124,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_R,WingR_Tape1,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing R finishing tape over rib 2 (12 mm adhesive ripstop),1,0.115,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_R,WingR_Tape2,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing R finishing tape over rib 3 (12 mm adhesive ripstop),1,0.098,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_R,WingR_Tape3,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing R finishing tape over rib 4 (12 mm adhesive ripstop),1,0.072,adhesive ripstop tape 65 g/m2 (0.08 mm model),self-adhesive ripstop repair tape 12 mm,wing_R,WingR_Tape4,,,,HOLD • fit and material evidence; build engineer
+wing/tail,Wing R knuckle plain bearing 6 x 8 x 6 (polymer),1,0.193,polymer bearing,iglidur G300 GSM-0608-06 class,wing_R,WingR_KnuckleBush,,,,HOLD • fit and material evidence; build engineer
+wing/tail,"Wing R sail corner patch, clew (Dacron, two layers)",1,0.114,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_R,WingR_PatchClew,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing R sail corner patch, head (tip) (Dacron, two layers)",1,0.183,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_R,WingR_PatchHead,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing R sail corner patch, tack (Dacron, two layers)",1,0.11,Dacron 170 g/m2 (0.2 mm model),self-adhesive Dacron (insignia cloth) or 3.9 oz sailcloth,wing_R,WingR_PatchTack,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing R sail eyelet, clew (rear root corner) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_R,WingR_EyeletClew,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing R sail eyelet, head (tip) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_R,WingR_EyeletHead,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing R sail eyelet, tack (front root corner) (brass, 2 mm)",1,0.055,brass,brass eyelet 2 mm (sail / leather eyelet),wing_R,WingR_EyeletTack,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+wing/tail,"Wing R wing sail (membrane on the rib flanges, leading-edge sleeve, hemmed trailing edge)",1,3.637,ripstop membrane 50 g/m2 (0.1 mm model),ripstop polyester 31 g/m2 (Icarex PC31 class),wing_R,WingR_Membrane,,,,"PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"

@@ -1,0 +1,1182 @@
+[
+  {
+    "file": "cad/print/kit/Antenna_mount__clip_on_the_right_front_pillar.stl",
+    "sha256": "d7f1de04c4f5ffae3365b892ce646a6cac6d1b632dae0df79c197de9c78478dc",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 215.58633452086437,
+    "count": 924,
+    "span": [
+      6.2236175537109375,
+      12.451804161071777,
+      12.806746482849121
+    ],
+    "start": [
+      147.10488891601562,
+      -25.793947219848633,
+      14.01583194732666
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_AN_L__anchor_connector_with_the_longeron_cup.stl",
+    "sha256": "034b07b2343feb952bbc5e63ecaaa70b44d2006b8298c352502471ba5488fdc1",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1150.979769411992,
+    "count": 13730,
+    "span": [
+      24.325027465820312,
+      22.09918975830078,
+      22.542116165161133
+    ],
+    "start": [
+      -80.43478393554688,
+      4.5,
+      19.55788230895996
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_AN_R__anchor_connector_with_the_longeron_cup.stl",
+    "sha256": "1308922a925ceabf44a11907e59f8130eb9e43f956c284cdc3030f13a86592c6",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1150.9797711386866,
+    "count": 13730,
+    "span": [
+      24.325027465820312,
+      22.09918975830078,
+      22.542116165161133
+    ],
+    "start": [
+      -80.43478393554688,
+      -26.59918975830078,
+      19.55788230895996
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_C71_B__node.stl",
+    "sha256": "a5253ebcf9a1dd8455ffcdbbd2b13d0df40a53f240b519bf00daaf37ad4397b2",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 897.2636526894377,
+    "count": 12476,
+    "span": [
+      22.983760833740234,
+      11.967499732971191,
+      13.678566932678223
+    ],
+    "start": [
+      -80.4170150756836,
+      -5.983749866485596,
+      -9.600000381469727
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_CF_L__node.stl",
+    "sha256": "ba9c2730ebf1d2ece1aa50ceef84d079514eaf1d73e55bbe12757be227a47e8d",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 672.4425296677032,
+    "count": 15422,
+    "span": [
+      20.490318298339844,
+      10.110275268554688,
+      13.518097877502441
+    ],
+    "start": [
+      79.4000015258789,
+      26.088573455810547,
+      -7.3772358894348145
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_CF_R__node.stl",
+    "sha256": "aee09886a12f8cfb4f53a5bb6696eeff5cc764e91e6d4c740db8342a99bc6b9e",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 672.4425331998445,
+    "count": 15422,
+    "span": [
+      20.490318298339844,
+      10.110275268554688,
+      13.518097877502441
+    ],
+    "start": [
+      79.4000015258789,
+      -36.198848724365234,
+      -7.3772358894348145
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_CF_T__front_yoke__bolted_to_the_gearbox_front_face__arch_lobes.stl",
+    "sha256": "c3ac892e3a110fcb3da67096dc5cfec2a5b620d9cde294faee9212b3e8ff62f5",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 6881.347277936078,
+    "count": 19432,
+    "span": [
+      23.07122802734375,
+      57.99853515625,
+      26.599998474121094
+    ],
+    "start": [
+      79.4000015258789,
+      -28.999267578125,
+      28.0
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_CR_L__node.stl",
+    "sha256": "69a9da3f6f58e7fd4f12083f4d20790cecc6e08e5106aa63030a7f3552c3f5e9",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 455.47612938950607,
+    "count": 10296,
+    "span": [
+      17.42595863342285,
+      10.664291381835938,
+      11.57958459854126
+    ],
+    "start": [
+      11.674041748046875,
+      24.935707092285156,
+      -5.599999904632568
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_CR_R__node.stl",
+    "sha256": "dfdecd10dd2d6e3828b628f54fc76d3779c4daaf4d9f08c8e5c8130608d89760",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 455.47613009112774,
+    "count": 10296,
+    "span": [
+      17.42595863342285,
+      10.664291381835938,
+      11.57958459854126
+    ],
+    "start": [
+      11.674041748046875,
+      -35.599998474121094,
+      -5.599999904632568
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_H1__X_hub.stl",
+    "sha256": "f28055292976cedf979db1a97b244665e56b0eb05b2b96256562c027d0c44c4a",
+    "max_weld_mm": 2.3602235166100658e-06,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 587.0353721778536,
+    "count": 13364,
+    "span": [
+      16.54629898071289,
+      16.54629898071289,
+      5.1999969482421875
+    ],
+    "start": [
+      -10.273149490356445,
+      -8.273149490356445,
+      34.900001525878906
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_H2__X_hub.stl",
+    "sha256": "4c1cf8138112c66151efbcf2d60bbfc2913e60ebee86531d9498fb2cac652f36",
+    "max_weld_mm": 4.376783311530547e-06,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 586.9122588289761,
+    "count": 13194,
+    "span": [
+      16.328109741210938,
+      16.755544662475586,
+      5.1999969482421875
+    ],
+    "start": [
+      -53.16405487060547,
+      -8.377772331237793,
+      34.900001525878906
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_HD__head_frame__four_sockets__plug_of_the_TPU_head.stl",
+    "sha256": "2f4533aa53d1bdd42adb81e68ed3e2e78147ac0c20e51ebd389767db49c4fa7d",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 4071.8677967803574,
+    "count": 11686,
+    "span": [
+      19.623733520507812,
+      28.621009826660156,
+      31.60099744796753
+    ],
+    "start": [
+      163.3762664794922,
+      -14.310504913330078,
+      -3.400996685028076
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_HG__front_arch_X_hub_and_GPS_cradle.stl",
+    "sha256": "51de111f9059194def4a633942a5dcc95cf094cc88c57a6206d73a12e447e456",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 2144.5596734937603,
+    "count": 19754,
+    "span": [
+      28.0,
+      28.0,
+      16.303722381591797
+    ],
+    "start": [
+      105.5,
+      -14.0,
+      33.59627914428711
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_NA_L__arch_knee_with_a_camera_ear.stl",
+    "sha256": "b9b8deb1afecb268eb6c0000622e5d3c4e15c447a5c847b81b1630adbc12618c",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1378.8760676036866,
+    "count": 27838,
+    "span": [
+      26.005264282226562,
+      14.195214748382568,
+      28.370285034179688
+    ],
+    "start": [
+      136.5287628173828,
+      4.900000095367432,
+      20.629714965820312
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_NA_R__arch_knee_with_a_camera_ear.stl",
+    "sha256": "8394d0727414ecbd048420d4259592954fd2f8fa1358f91df1eeec265b0fc2f7",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1378.8760692149874,
+    "count": 27838,
+    "span": [
+      26.005264282226562,
+      14.195214748382568,
+      28.370285034179688
+    ],
+    "start": [
+      136.5287628173828,
+      -19.09521484375,
+      20.629714965820312
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_RB_T__rear_yoke__bolted_to_the_gearbox_rear_face__longeron_cups.stl",
+    "sha256": "1b37cbd374953db017cb0cf12629227ee7b870dfae4364b147b52e7565be24df",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 5135.705493604798,
+    "count": 15916,
+    "span": [
+      19.799999237060547,
+      58.400001525878906,
+      26.599998474121094
+    ],
+    "start": [
+      27.299999237060547,
+      -29.200000762939453,
+      28.0
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_S1_L__longeron_collar.stl",
+    "sha256": "137335bc924a325e55f6fb95f0de6d35ac3f32368682be5d53f4113ba0177a47",
+    "max_weld_mm": 9.5367431640625e-07,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 417.3827223820733,
+    "count": 4514,
+    "span": [
+      14.040916442871094,
+      14.639616012573242,
+      9.199996948242188
+    ],
+    "start": [
+      9.959083557128906,
+      11.959083557128906,
+      32.900001525878906
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_S1_R__longeron_collar.stl",
+    "sha256": "1df791815a1e3271a935fcd496eb870cb2d7d80ddc34551408cfd805edbbfbe2",
+    "max_weld_mm": 9.5367431640625e-07,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 417.382722174123,
+    "count": 4514,
+    "span": [
+      14.040916442871094,
+      14.639616012573242,
+      9.199996948242188
+    ],
+    "start": [
+      9.959083557128906,
+      -26.59869956970215,
+      32.900001525878906
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_S2_L__longeron_collar.stl",
+    "sha256": "19e3b558b5c3cdf7ef7237685981c396e8e2f323bee109e37592e4d0372ee355",
+    "max_weld_mm": 5.3947966093944364e-06,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 530.1837882797093,
+    "count": 8278,
+    "span": [
+      19.93115997314453,
+      14.785087585449219,
+      9.19998550415039
+    ],
+    "start": [
+      -33.89024353027344,
+      11.813838958740234,
+      32.9000129699707
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_S2_R__longeron_collar.stl",
+    "sha256": "6e9d4448f1ebcc0b2a875ad69db4971213b9b44c228835aef4b7bf8ca88c142f",
+    "max_weld_mm": 5.3947966093944364e-06,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 530.1837886600474,
+    "count": 8278,
+    "span": [
+      19.93115997314453,
+      14.785087585449219,
+      9.19998550415039
+    ],
+    "start": [
+      -33.89024353027344,
+      -26.598926544189453,
+      32.9000129699707
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_TAIL__tail_hub__elevon_axle.stl",
+    "sha256": "beb1fc069b5a4258900b736e8ec9a04a291757cdb66a7c1f214210b79b4cd230",
+    "max_weld_mm": 0.0009019262301796835,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 2857.5107527420246,
+    "count": 3494,
+    "span": [
+      24.043655395507812,
+      10.213202476501465,
+      26.101009368896484
+    ],
+    "start": [
+      -153.0,
+      -5.106601238250732,
+      14.198989868164062
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_TE_L__tray_edge_foot.stl",
+    "sha256": "259c4da9100f74bfc0d1a7241309c1d9a05afa0f0ab20847eb7b08e4af7bc7d4",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 723.1411711657273,
+    "count": 12222,
+    "span": [
+      20.7911376953125,
+      12.418012619018555,
+      15.331146240234375
+    ],
+    "start": [
+      141.53663635253906,
+      11.955009460449219,
+      -19.0
+    ]
+  },
+  {
+    "file": "cad/print/kit/Connector_TE_R__tray_edge_foot.stl",
+    "sha256": "199f0670358430210d648599b770daab2a20e90b036f7b590c8d1fca846ef748",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 723.1411796724633,
+    "count": 12222,
+    "span": [
+      20.7911376953125,
+      12.418012619018555,
+      15.331146240234375
+    ],
+    "start": [
+      141.53663635253906,
+      -24.373022079467773,
+      -19.0
+    ]
+  },
+  {
+    "file": "cad/print/kit/Elevon_L_elevon_corner_A__spine___leading_edge.stl",
+    "sha256": "ad0852f9451f054f61cb3fb84c5c3bd7d022da78faf41be06594efea9df22ebe",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 308.62751841986574,
+    "count": 2072,
+    "span": [
+      7.19976806640625,
+      12.38545846939087,
+      6.200000762939453
+    ],
+    "start": [
+      -223.69976806640625,
+      6.200963497161865,
+      23.399999618530273
+    ]
+  },
+  {
+    "file": "cad/print/kit/Elevon_L_elevon_corner_B__leading_edge_kink__batten.stl",
+    "sha256": "f6c55af02d7181489452718f39bad9a1e814ab917eb8d474be3f5f54e5c6c756",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 456.61880764834206,
+    "count": 5638,
+    "span": [
+      13.255752563476562,
+      15.588130950927734,
+      6.200000762939453
+    ],
+    "start": [
+      -232.53598022460938,
+      44.6142463684082,
+      23.399999618530273
+    ]
+  },
+  {
+    "file": "cad/print/kit/Elevon_L_elevon_root_fitting__hub__spine_socket__10_mm_horn.stl",
+    "sha256": "bde13b54675e3ee53152c3c53e27cf476676a78ba0047f470034c790f1e0ac58",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 646.3495882231764,
+    "count": 2922,
+    "span": [
+      18.799041748046875,
+      8.0,
+      15.999222755432129
+    ],
+    "start": [
+      -165.0,
+      5.300000190734863,
+      14.000777244567871
+    ]
+  },
+  {
+    "file": "cad/print/kit/Elevon_L_elevon_spine_end_cap_with_the_nock.stl",
+    "sha256": "904694aa48c2e095ebba179c795d269ac4c6bd645d9f4d8606b078a95f2df06c",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 103.4411638984872,
+    "count": 2012,
+    "span": [
+      8.5,
+      4.798508167266846,
+      4.799999237060547
+    ],
+    "start": [
+      -402.5,
+      6.900745868682861,
+      24.100000381469727
+    ]
+  },
+  {
+    "file": "cad/print/kit/Elevon_L_elevon_tip_cap_with_the_tip_nock.stl",
+    "sha256": "e375cb8ae79d7ba7e91e121f239777e841b261109d5952c81ec447b816a594a9",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 79.73199693481304,
+    "count": 2012,
+    "span": [
+      9.31072998046875,
+      6.9549713134765625,
+      3.7988204956054688
+    ],
+    "start": [
+      -356.85968017578125,
+      108.90396881103516,
+      25.350589752197266
+    ]
+  },
+  {
+    "file": "cad/print/kit/Elevon_R_elevon_corner_A__spine___leading_edge.stl",
+    "sha256": "1ddeb0d40422aeb3ca58dcb1481a6c397fb9e6bbd418d293f9a6536701af1a63",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 308.6275190611623,
+    "count": 2072,
+    "span": [
+      7.19976806640625,
+      12.38545846939087,
+      6.200000762939453
+    ],
+    "start": [
+      -223.69976806640625,
+      -18.586421966552734,
+      23.399999618530273
+    ]
+  },
+  {
+    "file": "cad/print/kit/Elevon_R_elevon_corner_B__leading_edge_kink__batten.stl",
+    "sha256": "313b9dc9324a2ba8f2bf8d28217a7f4b7b36a6e9b7aa2e4ca9ddbfb24e8dc7de",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 456.61880540639714,
+    "count": 5638,
+    "span": [
+      13.255752563476562,
+      15.588130950927734,
+      6.200000762939453
+    ],
+    "start": [
+      -232.53598022460938,
+      -60.20237731933594,
+      23.399999618530273
+    ]
+  },
+  {
+    "file": "cad/print/kit/Elevon_R_elevon_root_fitting__hub__spine_socket__10_mm_horn.stl",
+    "sha256": "15e0c32d465a0f29d864df71a04f813b1a046ba5e6e39d884ee63506a2cb4c7e",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 646.349588223176,
+    "count": 2922,
+    "span": [
+      18.799041748046875,
+      8.0,
+      15.999222755432129
+    ],
+    "start": [
+      -165.0,
+      -13.300000190734863,
+      14.000777244567871
+    ]
+  },
+  {
+    "file": "cad/print/kit/Elevon_R_elevon_spine_end_cap_with_the_nock.stl",
+    "sha256": "c63f0603f1c76407b2a1a4994dfcb5813a23a954bca75a6e74e066326903b3a3",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 103.4411638984875,
+    "count": 2012,
+    "span": [
+      8.5,
+      4.798508167266846,
+      4.799999237060547
+    ],
+    "start": [
+      -402.5,
+      -11.699254035949707,
+      24.100000381469727
+    ]
+  },
+  {
+    "file": "cad/print/kit/Elevon_R_elevon_tip_cap_with_the_tip_nock.stl",
+    "sha256": "363533cfd425554f1a7f6eb7ac0409dedc6e2231ae4bdbddd918f4cca65ed2cf",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 79.73201187694546,
+    "count": 2012,
+    "span": [
+      9.31072998046875,
+      6.9549713134765625,
+      3.7988204956054688
+    ],
+    "start": [
+      -356.85968017578125,
+      -115.85894012451172,
+      25.350589752197266
+    ]
+  },
+  {
+    "file": "cad/print/kit/ESC_clip__24_x_13_9_x_5_5_ESC.stl",
+    "sha256": "6db6398f28cd786e4e1f8fbfb3cd69eb8a857876ee024799e1287560174331d5",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1376.979282983568,
+    "count": 2084,
+    "span": [
+      34.69999694824219,
+      17.899999618530273,
+      7.5
+    ],
+    "start": [
+      80.4000015258789,
+      -8.949999809265137,
+      -18.0
+    ]
+  },
+  {
+    "file": "cad/print/kit/pushrod_tail_anchor_clip__snaps_on_the_C71_B_TAIL_rod__holds_both_guides.stl",
+    "sha256": "a5342c79f4f1a05790c58edc9f14a93e6f40a334b83ece53ccc07f5360d357ec",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 450.14441648711727,
+    "count": 6618,
+    "span": [
+      7.373542785644531,
+      22.0,
+      7.3813982009887695
+    ],
+    "start": [
+      -130.3625030517578,
+      -11.0,
+      11.818602561950684
+    ]
+  },
+  {
+    "file": "cad/print/kit/Receiver_clip__13_x_11_x_3.stl",
+    "sha256": "70c4443078132b92ba8537e76de3c04240ac99de3f2c48b34e5bf5454bcc7997",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 494.93212691337845,
+    "count": 1588,
+    "span": [
+      19.350006103515625,
+      15.0,
+      6.0
+    ],
+    "start": [
+      145.0,
+      -7.5,
+      -19.0
+    ]
+  },
+  {
+    "file": "cad/print/kit/Servo_tray__boom_root.stl",
+    "sha256": "d2d05f6d8aa20aa43ded4a874824c70ea0959688c772655d68618ed801eb3cfd",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 6403.288999175961,
+    "count": 17796,
+    "span": [
+      51.937724113464355,
+      48.12851333618164,
+      28.5
+    ],
+    "start": [
+      -10.637724876403809,
+      -24.06425666809082,
+      -9.0
+    ]
+  },
+  {
+    "file": "cad/print/kit/Steering_L_pushrod_guide_mid_clip__snaps_on_the_AN_C71_B_rod.stl",
+    "sha256": "a8c975a866f2b8d9bd2276ea747b375ae7706d41b68e7942eb39bbc9eb80e70c",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 192.48503904814893,
+    "count": 1824,
+    "span": [
+      5.962127685546875,
+      17.11385440826416,
+      6.356080055236816
+    ],
+    "start": [
+      -73.95156860351562,
+      5.409256935119629,
+      13.29976749420166
+    ]
+  },
+  {
+    "file": "cad/print/kit/Steering_R_pushrod_guide_mid_clip__snaps_on_the_AN_C71_B_rod.stl",
+    "sha256": "b173ac46d2bd9c10e3fc9a8313dfcd0e2dff1e8dd5e5ef8ec4287b6f6cc85b7c",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 192.48503904814888,
+    "count": 1824,
+    "span": [
+      5.962127685546875,
+      17.11385440826416,
+      6.356080055236816
+    ],
+    "start": [
+      -73.95156860351562,
+      -22.52311134338379,
+      13.29976749420166
+    ]
+  },
+  {
+    "file": "cad/print/kit/Tray_bracket_front_L.stl",
+    "sha256": "5814e73006ed595b4e8d13b9062e6b197a52af1feefd0ced49891100988b8db0",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 673.5263902598864,
+    "count": 1972,
+    "span": [
+      11.0,
+      10.0,
+      18.5
+    ],
+    "start": [
+      81.0,
+      10.0,
+      -19.0
+    ]
+  },
+  {
+    "file": "cad/print/kit/Tray_bracket_front_R.stl",
+    "sha256": "1217dc3774768f4079a525d7af7cbbb4b590f6bd00fe74ff395e4991ff4d019a",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 666.4523242442416,
+    "count": 1936,
+    "span": [
+      11.0,
+      10.0,
+      18.5
+    ],
+    "start": [
+      81.0,
+      -20.0,
+      -19.0
+    ]
+  },
+  {
+    "file": "cad/print/kit/Tray_bracket_mid.stl",
+    "sha256": "d539ad3023c6f9a9e5bc4166fc792fa13069ed4e65d84bd49161f19ca116b52a",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 501.62743685879855,
+    "count": 1956,
+    "span": [
+      8.5,
+      10.0,
+      13.0
+    ],
+    "start": [
+      58.5,
+      -5.0,
+      -19.0
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_L_aerofoil_rib_0_on_the_root_rib_rod__r_30_5_mm__chord_171_mm.stl",
+    "sha256": "008f71a64498fe7b34ad7a3672210e5b7efc1a6ca96a1034ba9e37f5be90a492",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1120.1306943224456,
+    "count": 6170,
+    "span": [
+      158.94544982910156,
+      6.229381561279297,
+      12.24306869506836
+    ],
+    "start": [
+      -67.94544982910156,
+      48.388702392578125,
+      41.11282730102539
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_L_aerofoil_rib_1_at_r_135_mm__chord_166_mm__diagonal_at_58___chord.stl",
+    "sha256": "033a7de78e36f63715dfc2461ee7b4224fcba4e02f890816d09df92f0e4962ac",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1042.4364588733927,
+    "count": 4008,
+    "span": [
+      166.58035278320312,
+      6.6668548583984375,
+      13.377796173095703
+    ],
+    "start": [
+      -62.781532287597656,
+      150.59593200683594,
+      61.74907302856445
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_L_aerofoil_rib_2_at_r_240_mm__chord_154_mm__diagonal_at_31___chord.stl",
+    "sha256": "1739c12d37676acbd357d287ba3ad7b99dec6903220b8dcfcb4c85729a18136e",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 956.8492082746525,
+    "count": 3908,
+    "span": [
+      154.48850631713867,
+      6.5639190673828125,
+      12.89910888671875
+    ],
+    "start": [
+      -50.6896858215332,
+      253.3517303466797,
+      83.82601928710938
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_L_aerofoil_rib_4_at_r_445_mm__chord_98_mm__outer_wing.stl",
+    "sha256": "9c90e01c572bd3c6ebfe1f97e80b63680de213f67033d1bd302dd6d777695398",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 529.0512997466043,
+    "count": 2132,
+    "span": [
+      98.11051273345947,
+      7.043304443359375,
+      8.992782592773438
+    ],
+    "start": [
+      4.688620567321777,
+      453.5309143066406,
+      127.69601440429688
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_L_spar___diagonal_junction_fitting_at_r_340_mm_with_the_junction_rib__chord_133_mm.stl",
+    "sha256": "bae08e6a4a2ecac278640443348e22f541d798210aa5258a754b53a250a9b2e7",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1487.584116828657,
+    "count": 3368,
+    "span": [
+      133.68217086791992,
+      26.2723388671875,
+      16.551589965820312
+    ],
+    "start": [
+      -29.883350372314453,
+      334.30340576171875,
+      101.12203216552734
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_L_wing_rear_knuckle__second_hinge_on_the_longeron__diagonal_socket.stl",
+    "sha256": "7393243b44a7dd1fa492711bbcc962025d4c62de5db3a4cafa97a10cedbad314",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1380.6982605781452,
+    "count": 2442,
+    "span": [
+      10.502815246582031,
+      47.334468841552734,
+      16.789993286132812
+    ],
+    "start": [
+      -47.0,
+      16.501384735107422,
+      32.00059127807617
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_L_wing_root_fitting__collar__root_rib_socket__tack_tab.stl",
+    "sha256": "c7e10e7d2f638297ad607d928d9c083a86ca9b3acb3f79b166f18d71bb440152",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 709.7642024925548,
+    "count": 2304,
+    "span": [
+      19.99860382080078,
+      10.959129333496094,
+      10.48086929321289
+    ],
+    "start": [
+      84.5,
+      46.96147155761719,
+      38.672393798828125
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_L_wing_tip_cap_with_the_tip_nock.stl",
+    "sha256": "5aa7abf5f30a386fc005c049512925fa069394d4e30880e5621498e76ba91c72",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 106.77010083527178,
+    "count": 2012,
+    "span": [
+      4.998443603515625,
+      9.36126708984375,
+      6.6753997802734375
+    ],
+    "start": [
+      97.50077819824219,
+      552.3362426757812,
+      149.22523498535156
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_R_aerofoil_rib_0_on_the_root_rib_rod__r_30_5_mm__chord_171_mm.stl",
+    "sha256": "6014d91df6820d28434958c47c4f63a5abb5c4930e2c28c6bc5ae52edd8dcfd9",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1120.1306943224465,
+    "count": 6170,
+    "span": [
+      158.94544982910156,
+      6.229381561279297,
+      12.24306869506836
+    ],
+    "start": [
+      -67.94544982910156,
+      -54.61808395385742,
+      41.11282730102539
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_R_aerofoil_rib_1_at_r_135_mm__chord_166_mm__diagonal_at_58___chord.stl",
+    "sha256": "917bd10567b1b597d1cebe800dc1b114cb1051ab2b1f20c127e71f84f26aae34",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1042.4364580947877,
+    "count": 4008,
+    "span": [
+      166.58035278320312,
+      6.6668548583984375,
+      13.377796173095703
+    ],
+    "start": [
+      -62.781532287597656,
+      -157.26278686523438,
+      61.74907302856445
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_R_aerofoil_rib_2_at_r_240_mm__chord_154_mm__diagonal_at_31___chord.stl",
+    "sha256": "2f49bf24dd03bf12c6d16baec4c80c5b00b64702eedef8006be58cdae5765a80",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 956.8490858511359,
+    "count": 3908,
+    "span": [
+      154.48850631713867,
+      6.5639190673828125,
+      12.89910888671875
+    ],
+    "start": [
+      -50.6896858215332,
+      -259.9156494140625,
+      83.82601928710938
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_R_aerofoil_rib_4_at_r_445_mm__chord_98_mm__outer_wing.stl",
+    "sha256": "e442993712d889e4655414f460537dcca321128d5030579fce59cc4b42395f76",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 529.0512570251012,
+    "count": 2132,
+    "span": [
+      98.11051273345947,
+      7.043304443359375,
+      8.992782592773438
+    ],
+    "start": [
+      4.688620567321777,
+      -460.57421875,
+      127.69601440429688
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_R_spar___diagonal_junction_fitting_at_r_340_mm_with_the_junction_rib__chord_133_mm.stl",
+    "sha256": "33a497d2ee261e5fb29ca6304d004cfdec8fe26c89c1be4af8f06abce0adefbe",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1487.58379200812,
+    "count": 3368,
+    "span": [
+      133.68217086791992,
+      26.2723388671875,
+      16.551589965820312
+    ],
+    "start": [
+      -29.883350372314453,
+      -360.57574462890625,
+      101.12203216552734
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_R_wing_rear_knuckle__second_hinge_on_the_longeron__diagonal_socket.stl",
+    "sha256": "c23b0cbac296e734020196362a46c2a9679ede412b462389350399b61a4e6ecb",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 1380.6982605639457,
+    "count": 2442,
+    "span": [
+      10.502815246582031,
+      47.334468841552734,
+      16.789993286132812
+    ],
+    "start": [
+      -47.0,
+      -63.835853576660156,
+      32.00059127807617
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_R_wing_root_fitting__collar__root_rib_socket__tack_tab.stl",
+    "sha256": "fdf04b189f367b687584bf1283366944f727173cc034fd6046a9c909780db58c",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 709.7642027054426,
+    "count": 2304,
+    "span": [
+      19.99860382080078,
+      10.959129333496094,
+      10.48086929321289
+    ],
+    "start": [
+      84.5,
+      -57.92060089111328,
+      38.672393798828125
+    ]
+  },
+  {
+    "file": "cad/print/kit/Wing_R_wing_tip_cap_with_the_tip_nock.stl",
+    "sha256": "fbdd65e133508955a2e9a52d5828912e73906aa1ab5461a420dbb8b05e9f3c15",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 106.76998300004318,
+    "count": 2012,
+    "span": [
+      4.998443603515625,
+      9.36126708984375,
+      6.6753997802734375
+    ],
+    "start": [
+      97.50077819824219,
+      -561.697509765625,
+      149.22523498535156
+    ]
+  },
+  {
+    "file": "cad/print/bird3_TPU_bumper_fit_only.stl",
+    "sha256": "b992c0d5d6937d9a2811d3ae742650d7c9743b709087a4a826cfeff483571fc5",
+    "max_weld_mm": 0,
+    "bad": 0,
+    "orientation": 0,
+    "tiny": 0,
+    "vol": 4294.156029778183,
+    "count": 12120,
+    "span": [
+      41.00001525878906,
+      25.799999237060547,
+      28.164078891277313
+    ],
+    "start": [
+      175.0,
+      -12.899999618530273,
+      0.800000011920929
+    ]
+  }
+]

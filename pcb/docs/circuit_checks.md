@@ -1,3 +1,45 @@
+# B4 • v4 power, installation and electrical review
+
+**HOLD — no manufacture or power authorization.** This page takes precedence over the historical calculations below. Active schematic 0.1 and prototype B4 have identical logical pin assignments. The archived PCBx score applies to neither this layout nor its power topology. Board SHA-256: `e9ba5e1cc65daf671836ee08adf0c5a164c667fe2414e891829bfd41b127e29e`. KiCad 9 reports no errors or warnings in schematic ERC or refilled board DRC and zero unconnected items. Six filled copper zones; 175 vias. Compare the saved netlist and the live project before any subsequent revision.
+
+- R19 pad envelope now clears H3 by 4.284 mm radially, versus the required 4.00 mm. A 0.20 mm assumed solder extension leaves only 0.084 mm. Recheck all four mounting areas on both sides with real grommets and lead fillets, especially H1/J4.1, H2/J3.1, H4/J5.
+- J4 marked B+!, G, SV+5; B+ is **live, no wire**. JB/JP1 remains open. Retain only the board load for J3, 0.35 A estimate; do not route BEC input through J4. See [continuity schedule](../../ornithopter-v3/docs/wiring.md).
+- U2 and U3 exclude front pours over the full cases with separate core track exclusions. The U2 supply jog clears the package and In1 remains solid. Pin 1 and quarter-turn checks use board.h and actual pad coordinates, not a bottom-view renumbering. **Land pattern release withheld:** confirm BMI270 §8.3 (review calls for 0.475 by 0.250 mm instead of 0.675 by 0.250), ICM-42688-P DS-000347 and AN-000393 independently with the assembler. Do not infer a land from a component terminal. Confirm stencil, mask, reflow stress, bias before/after mounting and axis response.
+- At 35 µm and a 10 K rise, the IPC-2221 outer-layer screen asks about 1.06 mm for 2.5 A, vs 1.46 mm installed. J4.3 to J2.2 is 9.1 mΩ nominal, 22.8 mV at 2.5 A. The VBAT trunk is 1.15 mm and 14.1 mΩ. Neither number includes the ground return, solder, connectors or source impedance.
+- D+ and D− from U1 to the respective J5 A pins measure 14.43 and 14.18 mm by path, 0.25 mm mismatch, not an impedance qualification. No In1 track cuts detected. Some surface returns remain segmented. GPS TX U1.16–J7.3 is still 77.25 mm vs 22.84 mm straight with four vias around the packed control, power and connector regions. Relocate the fan-out in the next power revision and verify noise coupling. Individual unaffected routes were not independently redrawn or all checked against device drawings.
+- Nearest identified small bypass paths: U1 logic 1.09 mm, VDDA 1.13, U2 1.06, U3 0.89, U4 3.14, U5 1.59, U6 input 1.91, U7 input 1.24, U8 input 1.93. U6 output, U7 output and U8 output have bulk/local stability requirements; the small-cap paths of 47.34, 7.60 and 6.83 mm are **not** local bypass evidence. Verify derated effective capacitance, ESR, loop stability, return and hot duty. U9 is a protection device.
+
+## Load and clearance calculations
+
+Historical drive cases only; illustrative 11.1 V bus, 90% ESC, 85% converters, 0.30 A logic load and listed servo currents. Not synchronized peaks. The current screen is \(I=P_{drive}/(0.9V)+5(0.30+I_s)/(0.85V)\). Drops use 30 mΩ pack plus 7.66 mΩ lead resistance, excluding contacts.
+
+| Case | Drive W | Servos A | Pack A | Drop V |
+|---|---:|---:|---:|---:|
+| Level | 14.93 | 0.30 | 1.81 | 0.068 |
+| Climb average | 35.59 | 0.30 | 3.88 | 0.146 |
+| Peak screen | 79.64 | 1.60 | 8.98 | 0.338 |
+
+A 1.60 A pair would exceed the provisional 1.50 A continuous BEC. A 2.50 A transient allowance for 5 s per minute is not a steady rating. Assuming 20 °C copper, shared output loop 17.2 mΩ, 9.1 mΩ board and a branch at 0.80 A on 107.8 mΩ cable, the far actuator could see **4.872 V** even before connector, regulation and return drops. The board ADC does not establish this voltage. The 4.8 V software threshold is not a safety guarantee. At 9 A a 37.66 mΩ pack and wire model loses 0.339 V. Phase RMS, pack current and motor estimates are different. Never interpret transmitted zero current/charge as measurements.
+
+The measured-in-CAD gap 3.126 mm was sampled at 72 angles using a 2.2 mm trunk. A 2.66 mm rotating envelope at the same centreline gives \(3.126-(2.66-2.20)/2=2.896\,\mathrm{mm}\), already below the 3 mm requirement. Reroute and repeat with actual termination, deflection, twist and pack stops. **Old clearance PASS withdrawn.**
+
+## Qualification matrix • all rows blocked pending measured evidence
+
+| Owner / condition | Required evidence | Stop or redesign if |
+|---|---|---|
+| Electrical / branch short, polarity | Segregated supported split, coordinated branch protection and prospective fault vs wire/contact limits. D2 is not trunk protection. | Any unprotected thin wire or common-loss path |
+| Power / ESC transients | Installed ESC capacitance, ripple, return inductance and worst step/regen bus overshoot vs all device limits. | Unknown limits, back-feed, excessive ripple or temperature |
+| Controls / reset and unpowered peripherals | Verify actuator-side inactive bias and a fail-off output gate independently of firmware. Scope reset, boot, watchdog, rail sequence and disconnect. | Spurious edges, floating input, injection or unknown stopped response |
+| Power / USB | Separate source selection with reverse blocking and qualified inrush/current limits. USB reaches the 44 µF converter rail and external connectors. No unqualified simultaneous sources. | More than allowed before enumeration, uncontrolled backdrive or buck reverse bias |
+| Power / both servos | Isolated dummy load first. Record both horn-end voltages, J3 ground bounce, alternate return via ESC and bulk capacitor response vs actual pulses. | Droop below actuator spec, resets or overheating |
+| Sensors / mixed signals | Bound shared I²C pull-up, cable capacitance, data ready, supply sequence, VDDA error, ADC minima, DShot/USB noise, flash and timing contention. | Missing data, rail sequencing outside specification, bias, receiver errors or corrupted logs |
+| Energy / pack | Cell-level loaded minima and capacity vs temperature, age and state of charge; independent upstream current integration, warnings and landing reserve. | Any cell near its limit, no reserve or no reliable indication |
+| Reliability / endurance | Solder and cable strain, vibration, reflow, antenna shadowing, oscillator margin and regulator temperature at actual duty. | Unverified lock, fretting, clock loss, poor link quality or thermal violation |
+
+---
+
+# Historical layout B calculations — superseded, not B4 ratings
+
 # bird3 flight controller: checks of the circuit
 
 Schematic `pcb\bird3_fc.kicad_sch`, 107 parts, 94 nets; KiCad's electrical rules check: 0 findings.

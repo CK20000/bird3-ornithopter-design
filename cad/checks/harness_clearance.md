@@ -1,3 +1,5 @@
+> **V4 / HOLD**: 2.2 mm bundle clearance and 17 N load margins are superseded screens. At Ø2.66 mm, estimated harness clearance is only 2.896 mm vs 3 mm required. No manufacture, power or motion release.
+
 # Clearance of the harness and of the bought parts to the moving parts, through the flap cycle
 
 Written by `tools/freecad/harness_clearance.py`.  43 parts of the harness, 8 bought parts, 52 moving parts at 72 crank angles (the rotor of the motor as a body of revolution); exact point-to-triangle distances, sample spacing 0.5 mm.  Required for a cable: 3.0 mm.  Only what comes within 15 mm is measured.

@@ -14,6 +14,7 @@ Nothing is written outside the firmware folder.
 """
 import argparse
 import hashlib
+import json
 import os
 from pathlib import Path
 import shutil
@@ -29,10 +30,8 @@ sys.dont_write_bytecode = True
 import pcb_check  # noqa: E402  (beside this file)
 
 HERE = Path(__file__).resolve().parent
-# Simulator repository (core/ and airframes/): github.com/CK20000/Gazebo-simulation-of-a-flapping-wing-robot
-# Set ORNITHOPTER_SIM to its path, or clone it next to this repository.
-ROOT = Path(os.environ.get('ORNITHOPTER_SIM', HERE.parent.parent / 'Gazebo-simulation-of-a-flapping-wing-robot'))
-PCB = HERE.parent / 'pcb'              # KiCad project of the board (in this repository)
+ROOT = HERE.parent / 'ornithopter-v3'  # read-only simulator and airframe
+PCB = HERE.parent / 'bird3-fc-pcb'     # read-only KiCad project of the board
 OUTPUT = HERE / 'build'
 SHARED = ['control.c', 'wire.c', 'storage.c']
 VENDOR_SHA256 = '52b8b782c83669dab0d683f78dd01d2c3f6a9baab051f30a068ce4a6ec09d8dc'
@@ -140,7 +139,7 @@ def board(args, tmp):
     own = [HERE / name for name in SHARED + ['board.c', 'sensors.c', 'main.c']]
     objs = parallel_compile(own, tool('gcc'), options + WARN, tmp, args.jobs)
     objs += parallel_compile(sorted(usb.rglob('*.c')), tool('gcc'), options, tmp, args.jobs)
-    name = 'bird3-commissioned' if args.commissioned else 'bird3-locked'
+    name = 'A3-v4-' + hashlib.sha256((PCB/'bird3_fc-routed.kicad_pcb').read_bytes()).hexdigest()[:8] + '-' + hashlib.sha256(AIRFRAME.read_bytes()).hexdigest()[:8] + '-locked'
     elf = tmp / (name + '.elf')
     binary = tmp / (name + '.bin')
     run(tool('gcc'), *arch, '-nostartfiles', '--specs=nano.specs', '--specs=nosys.specs',
@@ -183,7 +182,7 @@ def test(args, tmp):
     executable = tmp / ('tests.exe' if os.name == 'nt' else 'tests')
     static = ['-static'] if os.name == 'nt' else []
     run(cxx, *includes, *WARN, HERE / 'tests.cpp', *objects, *static, '-o', executable)
-    trace = tmp / 'bird3-flights.csv'
+    trace = tmp / 'A3-v4-SIL.csv'
     opts = ['-v'] if args.verbose else []
     if args.trace:
         opts += ['--trace', trace]
@@ -199,6 +198,32 @@ def pcb(args, tmp):
     kicad_cli = args.kicad_cli or shutil.which('kicad-cli')
     if pcb_check.compare(HERE, args.pcb.resolve(), tmp, kicad_cli=kicad_cli, accept=args.accept):
         raise SystemExit('board.h and the KiCad project disagree: nothing was built')
+
+
+def check_baseline(args):
+    """Block drift even when an individual target is built directly."""
+    if args.commissioned:
+        raise SystemExit('HOLD: the A3 v4 controller is for isolated bench validation only.')
+    if args.pcb.resolve() != PCB.resolve() or not PCB.is_dir():
+        raise SystemExit('Expected the sibling v4 KiCad project.')
+    paths = [AIRFRAME, ROOT/'ros2/models/bird3/airframe.json', HERE/'airframe_reference.json', args.airframe]
+    if len({p.read_bytes() for p in paths}) != 1:
+        raise SystemExit('Model mismatch: rebuild/review model, ROS and controller together.')
+    air = json.loads(AIRFRAME.read_bytes())
+    mechanism = json.loads((ROOT/'cad/bird3_mechanism.json').read_bytes())
+    master = ROOT/'cad/bird3_flapping_mechanism.FCStd'
+    if (mechanism.get('format') != 'ornithopter-mechanism/2'
+            or mechanism['master_sha256'] != hashlib.sha256(master.read_bytes()).hexdigest()
+            or mechanism['four_bar'] != air['drive']['four_bar']
+            or round(mechanism['exact_ratio'], 4) != air['drive']['motor']['gear_ratio']):
+        raise SystemExit('A3 mechanism mismatch. Do not mix the historical and active exports.')
+    if args.target != 'pcb' or not args.accept:
+        identity = json.loads((HERE/'pcb_reference.json').read_bytes())
+        if set(identity['sha256']) != set(pcb_check.SOURCES):
+            raise SystemExit('Incomplete board reference.')
+        for name, checksum in identity['sha256'].items():
+            if hashlib.sha256((PCB/name).read_bytes()).hexdigest() != checksum:
+                raise SystemExit('Board changed: recheck and review ' + name + ' before renewing the reference.')
 
 
 def main():
@@ -218,13 +243,16 @@ def main():
     parser.add_argument('--trace', action='store_true', help='save 50 Hz SIL traces after all tests pass')
     parser.add_argument('-v', '--verbose', action='store_true')
     args = parser.parse_args()
+    if args.accept and args.target != 'pcb':
+        parser.error('--accept only applies to an explicit board comparison')
+    check_baseline(args)
     args.out = args.out.resolve()
     if not args.out.is_relative_to(HERE) or not ARM_CACHE.resolve().is_relative_to(HERE):
         parser.error('Build files must stay in the firmware directory.')
     args.out.mkdir(parents=True, exist_ok=True)
     steps = {'pcb': pcb, 'test': test, 'board': board}
     for target, action in steps.items():
-        if args.target not in (target, 'all'):
+        if args.target not in (target, 'all') and args.target != 'board':
             continue
         if target == 'pcb' and args.target == 'all' and not args.pcb.is_dir():
             print('KiCad project not found at', args.pcb, '- board.h was not compared with it')

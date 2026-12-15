@@ -15,7 +15,7 @@
 // layout of the board, or for an older list, is not loaded, and nobody has to
 // remember to count anything up when the board moves an IMU.
 // Version 4: 421 g drive and tuning. Never reuse a 364 g ESC/trim calibration.
-#define LIST_VERSION 4u
+#define LIST_VERSION 5u
 #define MIX(hash, word) (((hash) ^ (uint32_t)(word))*16777619u)
 #define CONFIG_SCHEMA MIX(MIX(MIX(MIX(MIX(MIX(MIX(MIX(MIX(2166136261u, LIST_VERSION), \
     B3_IMU1_X_UM), B3_IMU1_Y_UM), B3_IMU1_Z_UM), B3_IMU1_QUARTERS), \
@@ -39,7 +39,7 @@ static struct {
     uint32_t started, next, address, last_log_ms;
     uint32_t slot, generation;
     ArmState previous;
-    bool final_pending, loaded;
+    bool final_pending, loaded, recovery;
     Settings pending;
     LogRecord record;
 } store;
@@ -98,9 +98,17 @@ void store_open(Config *cfg) {
         !nor_io(0x9f, NO_ADDR, NULL, id, sizeof(id)) || id[0] != 0xef ||
         (id[1] != 0x40 && id[1] != 0x70) || id[2] != 0x18) return;
     bool found = false;
+    unsigned valid_count = 0;
+    uint32_t first_generation = 0;
     for (unsigned j = 0; j < 2; ++j) {
         Settings s;
         if (!read_flash(j*SECTOR, &s, sizeof(s))) return;
+        if (valid_slot(&s)) {
+            if (!valid_count) first_generation = s.generation;
+            else if (s.generation - first_generation != 1u && first_generation - s.generation != 1u)
+                store.recovery = true;
+            ++valid_count;
+        }
         if (valid_slot(&s) && (!found || (int32_t)(s.generation - store.generation) > 0)) {
             store.generation = s.generation;
             store.slot = j;
@@ -119,6 +127,8 @@ void store_open(Config *cfg) {
         else first = middle + 1;
     }
     store.loaded = found;
+    // A readable older slot is suitable for inspection, not an arming approval.
+    store.recovery |= valid_count != 2;
     store.next = first;
     store.job = IDLE;
 }
@@ -142,6 +152,10 @@ bool store_read(uint32_t index, LogRecord *r) {
 }
 
 bool store_loaded(void) { return store.loaded; }
+bool store_recovery(void) { return store.recovery; }
+// No approved physical v4 profile exists. A future gate must match the approved
+// generation, board and entire profile, never just the CRC of a readable slot.
+bool store_approved(void) { return false; }
 bool store_fault(void) { return store.job == BROKEN; }
 bool store_busy(void) { return store.job != IDLE && store.job != BROKEN; }
 bool store_full(void) { return store.next >= CAPACITY; }

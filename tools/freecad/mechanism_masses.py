@@ -1,6 +1,6 @@
 # FreeCAD macro: mass budget of the bird3 flapping mechanism (cad/bird3_flapping_mechanism.FCStd) from its CAD volumes
 #
-#     exec(open(r"tools/freecad/mechanism_masses.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/mechanism_masses.py").read())
 #     summary = write_masses(App.getDocument("bird3_flapping_mechanism"))
 #
 # Writes cad/bird3_mechanism_masses.json, read by tools/make_bird3_airframes.py (fuselage mass, centre of mass, rocker
@@ -11,7 +11,7 @@ import json
 
 import FreeCAD as App
 
-ROOT = "C:/bird3-ornithopter-design"
+ROOT = "D:/vector/ornithopter-v4/ornithopter-v3"
 DENSITY_G_CM3 = {"CFRP": 1.55, "PA66-GF30": 1.36, "7075": 2.81, "steel": 7.85, "silver steel": 7.85,
                  "Ti-6Al-4V": 4.43, "Al standoff": 2.7, "bearing steel": 7.8, "POM": 1.41, "PTFE": 2.2,
                  "PTFE-lined bronze": 7.0, "bronze": 6.6, "brass": 8.5}

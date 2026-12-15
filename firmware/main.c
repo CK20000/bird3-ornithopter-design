@@ -153,14 +153,14 @@ static void command(char *s, const Flight *f, const Compass *mag) {
             "cal=%u imu_age=%u,%u rc=%u,%u,%u,%u,%u,%u lq=%u\r\n"
             "bat_mv=%d bec_mv=%d pitch_mrad=%d roll_mrad=%d height_mm=%ld fix=%u sats=%u "
             "lat_e7=%ld lon_e7=%ld mag=%d,%d,%d valid=%u\r\n"
-            "loaded=%u records=%lu full=%u busy=%u fault=%u max_tick_us=%lu late=%lu\r\n"
+            "loaded=%u recovery=%u approved=%u records=%lu full=%u busy=%u fault=%u max_tick_us=%lu late=%lu\r\n"
             "board=" B3_BOARD_NAME " drdy_hz=%u,%u drdy_ok=%u\r\n",
             BIRD3_COMMISSIONED, sensors_present(), f->state, f->flags, f->trip, f->calibrated,
             f->imu[0].age, f->imu[1].age, f->rc.ch[0], f->rc.ch[1], f->rc.ch[2], f->rc.ch[3],
             f->rc.ch[4], f->rc.ch[5], f->rc.quality, (int)(1000*f->battery_v), (int)(1000*f->rail_v),
             (int)(1000*f->pitch), (int)(1000*f->roll), (long)(1000*f->baro.height), f->nav.fix,
             f->nav.sats, (long)f->nav.lat_e7, (long)f->nav.lon_e7, mag->x, mag->y, mag->z, mag->valid,
-            store_loaded(), (unsigned long)store_count(), store_full(), store_busy(), store_fault(),
+            store_loaded(), store_recovery(), store_approved(), (unsigned long)store_count(), store_full(), store_busy(), store_fault(),
             (unsigned long)peak_us, (unsigned long)late_ticks, drdy_hz[0], drdy_hz[1], drdy_ok);
     } else if (!strcmp(s, "config")) {
         show_settings();
@@ -276,18 +276,33 @@ int main(void) {
         usb_seen |= cable_present();
         drdy_ok = drdy_poll(drdy_hz);
         // Linking a flight build does not bypass USB or commissioning interlocks.
-        input.permit = BIRD3_COMMISSIONED && store_loaded() && !usb_seen && !deadline_fault();
+        input.permit = BIRD3_COMMISSIONED && drdy_ok && store_loaded() && store_approved() && !usb_seen && !deadline_fault();
         read_radios(&flight, now);
+        uint32_t edge[2] = {drdy_time(0), drdy_time(1)};
         sensors_read(&input, &mag, now);
+        for (unsigned unit = 0; unit < 2; ++unit) {
+            Imu *s = &input.imu[unit];
+            s->timed = true;
+            s->sample_us = edge[unit];
+            if (drdy_time(unit) != edge[unit] || micros() - edge[unit] > 2000u)
+                s->fresh = false; // read straddled a new conversion or has no recent DRDY
+        }
         read_supply(&input, &flight.cfg);
         flight_tick(&flight, &input, now);
-        apply_outputs(&flight.out);
+        if (!apply_outputs(&flight.out, now)) {
+            ++late_ticks;
+            flight.flags |= OVERRUN;
+            flight.trip |= OVERRUN;
+            flight.state = FAILSAFE;
+            flight.out.esc_us = B3_MIN_PWM;
+            flight.out.hz = 0;
+        }
         store_service(&flight, &mag);
         send_status(&flight);
         indicate(&flight);
         if (usb_seen) console_task(&flight, &mag);
         uint32_t elapsed = micros() - begin;
         if (elapsed > peak_us) peak_us = elapsed;
-        kick_watchdog();
+        kick_watchdog(now);
     }
 }

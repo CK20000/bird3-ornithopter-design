@@ -1,6 +1,6 @@
 # FreeCAD macro: checks and mass budget of concept B (cad/bird3b_inplane_mechanism.FCStd)
 #
-#     exec(open(r"tools/freecad/mechanism_b.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/mechanism_b.py").read())
 #     doc = App.getDocument("bird3b_inplane_mechanism")
 #     build_motor_b(doc)                   # the motor as the bought part (tools/freecad/hacker_a10.py)
 #     collisions(doc, 0.0)                 # one crank angle per call (a recompute and ~200 boolean commons)
@@ -13,7 +13,7 @@ import json
 
 import FreeCAD as App
 
-ROOT = "C:/bird3-ornithopter-design"
+ROOT = "D:/vector/ornithopter-v4/ornithopter-v3"
 DENSITY_B = {"CFRP": 1.55, "7075": 2.81, "steel": 7.85, "Ti-6Al-4V": 4.43, "brass": 8.5, "PETG": 1.27}
 MATERIAL_B = {
     "OutputGear": "7075", "Intermediate": "steel", "Stage1Gear": "7075", "MotorPinion": "brass",

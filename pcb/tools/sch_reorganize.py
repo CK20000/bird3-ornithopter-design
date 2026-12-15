@@ -11,6 +11,7 @@ Only positions change. A group of items that are joined by wires (an "island") m
 multiples of 2.54 mm, so every wire stays on its pins. Every symbol, wire, label and junction keeps its UUID, so
 the board's links to the symbols stay valid. Nothing is added but frames and titles.
 """
+raise SystemExit('Retired helper: obsolete connector numbering. Use the v4 wiring schedule.')
 from uuid import uuid4
 
 STEP = 2.54

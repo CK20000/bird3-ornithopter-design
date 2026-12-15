@@ -1,6 +1,6 @@
 # FreeCAD macro: build the bird3 frame kit in cad/bird3_airframe.FCStd from results/generative/frame_kit/frame_kit.json
 #
-#     exec(open(r"tools/freecad/build_frame_kit.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/build_frame_kit.py").read())
 #     build_kit(App.getDocument("bird3_airframe"))
 #
 # Every part is a separate, manufacturable object in the group "FrameKit" (layout frame, mm), with the properties
@@ -50,7 +50,7 @@ import sys
 import FreeCAD as App
 import Part
 
-ROOT = "C:/bird3-ornithopter-design"
+ROOT = "D:/vector/ornithopter-v4/ornithopter-v3"
 if ROOT + "/tools/freecad" not in sys.path:
     sys.path.insert(0, ROOT + "/tools/freecad")
 import avionics  # noqa: E402
@@ -110,7 +110,7 @@ ESC_X = 97.75                               # ESC centre: between the two screw 
 # 3 mm from the foot of the mid bracket and from the edge of the tray, 2.4 mm under the lower edge of the mid
 # bulkhead.  The input pair goes forward over the strap to the battery pads at the rear of the ESC (25 mm), the
 # output pair along the left edge of the tray to the servo-rail pads of the flight controller.  (Beside the ESC,
-# where it was, it overlapped the foot of the front-left tray bracket: development log 56.)
+# where it was, it overlapped the foot of the front-left tray bracket: FAILURES.md 56.)
 BEC_XY = (60.5, 13.0)
 BEC_TAPE = 1.0
 RX_CLIP_X = (145.0, 163.5)
@@ -344,7 +344,7 @@ def bleed_holes(shape, bleeds, name, lift=0.0):
 def dangling_faces(shape, step=0.06, least_area=1.0e-3):
     """Faces of a solid that have the solid on both sides or on neither: [(face number, area)].  The kernel can
     leave one behind - the end cap of a bleed-hole cutter stayed in the bore of the cage corner as a disc with air
-    on both sides; the part passes isValid() and check(), prints, and cannot be meshed (development log 54).
+    on both sides; the part passes isValid() and check(), prints, and cannot be meshed (FAILURES.md 54).
     step: how far off the face the two test points lie (at 0.02 mm the kernel still called one of them inside)."""
     found = []
     for index, face in enumerate(shape.Faces):
@@ -368,7 +368,7 @@ def internal_edges(shape):
 
 def without_imprints(shape, name):
     """The part without the hair-thin inner wires that near-tangent cuts leave on its faces (a closed lens of
-    0.65 x 0.003 mm on the triple socket of C71_B, development log 31): they do not show in a print, but a mesher
+    0.65 x 0.003 mm on the triple socket of C71_B, FAILURES.md 31): they do not show in a print, but a mesher
     stumbles over them.  Kept only when the part is the same solid afterwards."""
     before = internal_edges(shape)
     trial = shape.copy()
@@ -507,7 +507,7 @@ CONNECTOR_REVISION = 6               # raise when the code that shapes a connect
 
 
 # What shapes one kind of connector only: a change there rebuilds that kind, not the whole kit (a rebuild of all
-# parts takes minutes and the kernel does not finish every part the same way twice; development log 42).
+# parts takes minutes and the kernel does not finish every part the same way twice; FAILURES.md 42).
 KIND_SETTINGS = {
     "yoke_front": lambda: [YOKE_FRONT_T, YOKE_BAND, YOKE_BAND_CHAMFER_HALF, YOKE_FRONT_TOP, YOKE_ROD_CHANNEL],
     "head": lambda: [HEAD_WALL, HEAD_SLEEVE_ROOT, HEAD_BLEED_LENGTH],
@@ -783,6 +783,9 @@ def connector_attempt(c, extra, ball_extras):
     elif kind == "tail_hub":
         ax, ay, az = c["mount"]["axle"]
         parts.append(box(-153.0, -141.0, -5.0, 5.0, 18.0, 30.5))
+        # V4 bilateral horn-end clearance, provisional 7.7 mm central web.
+        for side in (-1.0,1.0):
+            holes.append(cyl((-145.15, side*3.85, 17.9), (0,side,0), 2.1, 3.0))
         holes.append(cyl((ax, -6.0, az), (0, 1, 0), 2.0 / 2.0, 12.0))           # tail axle (2 mm steel, press fit)
         # socket of the dorsal fin on top of the hub: 0.6 mm slot, 5 mm deep, the fin tab is glued in
         x0, x1, z0, z1 = FIN_SOCKET
@@ -1202,7 +1205,7 @@ def build_kit(doc, report=print):
               "tail_hub": "tail hub (elevon axle)", "head": "head frame (four sockets, plug of the TPU head)"}
     # A right-hand connector is the mirror image of its left-hand twin.  The kernel does not always finish both
     # hands of a part the same way (CF_L could not be finished cleanly with any ball, its mirror image CF_R at the
-    # first attempt; development log 42): the hand that comes out clean is the master, the other one its mirror image.
+    # first attempt; FAILURES.md 42): the hand that comes out clean is the master, the other one its mirror image.
     built, part_inserts, kinds = {}, {}, {}
 
     def mirror_y(shape):
@@ -1398,12 +1401,12 @@ def build_kit(doc, report=print):
         Part.makeCylinder(1.0, 3.9, V(41.85, 0.0, 42.5), V(-1, 0, 0)))
     countersunk_front = Part.makeCone(0.95, 1.9, 0.95, V(81.45, 0.0, 42.5), V(-1, 0, 0)).fuse(
         Part.makeCylinder(1.0, 3.9, V(81.45, 0.0, 42.5), V(1, 0, 0)))
-    screws = [("RB_T connector to the rear bulkhead (countersunk M2 x 6, head flush in the bulkhead)", countersunk),
-              ("CF_T connector to the front bulkhead (countersunk M2 x 6, head flush in the bulkhead)", countersunk_front)]
+    screws = [("RB_T connector to the rear bulkhead (countersunk M2 CAD 4.85 overall, HOLD, head flush in the bulkhead)", countersunk),
+              ("CF_T connector to the front bulkhead (countersunk M2 CAD 4.85 overall, HOLD, head flush in the bulkhead)", countersunk_front)]
     for by, bz in YOKE_BOLTS:                  # yokes: countersunk from inside the gearbox into the yoke inserts
-        screws.append((f"rear yoke y{by:+.0f} (countersunk M2 x 6, head flush in the rear bulkhead)",
+        screws.append((f"rear yoke y{by:+.0f} (countersunk M2 CAD 4.85 overall, HOLD, head flush in the rear bulkhead)",
                        countersunk.copy().translated(V(0.0, by, bz - 42.5))))
-        screws.append((f"front yoke y{by:+.0f} (countersunk M2 x 6, head flush in the front bulkhead)",
+        screws.append((f"front yoke y{by:+.0f} (countersunk M2 CAD 4.85 overall, HOLD, head flush in the front bulkhead)",
                        countersunk_front.copy().translated(V(0.0, by, bz - 42.5))))
     for y in (15.0, -15.0):    # M2 x 10 replace the gearbox standoff screws: kit flange + bulkhead + 4.5 mm thread
         screws.append((f"servo tray + rear bulkhead into standoff y{y:+.0f} (M2 x 10)", screw((37.3, y, -4.5), (1, 0, 0), 10.0)))

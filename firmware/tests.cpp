@@ -159,7 +159,8 @@ static void flight_checks() {
         CHECK(r.f.mode == MANUAL && r.f.out.hz <= 0.601f);
         CHECK(r.f.out.left_rad < r.f.out.right_rad);
         r.wait(1900);
-        CHECK(r.f.out.esc_us > 1550 && r.f.out.hz > 10.4f);
+        CHECK(r.f.out.esc_us > 1550 && r.f.limited && r.f.requested_hz > 10.4f);
+        CHECK(r.f.out.hz <= r.f.achievable_hz && r.f.out.hz < B3_NOLOAD_CAP_HZ);
         r.channels[2] = 172;
         r.wait(5);
         CHECK(r.f.out.esc_us == B3_MIN_PWM);
@@ -205,7 +206,8 @@ static void flight_checks() {
             for (Imu &imu : r.in.imu) imu.accel.z = B3_G + 4*std::sin(2*B3_PI*11.5f*i/1000);
             r.tick();
         }
-        CHECK(r.f.state == FAILSAFE && (r.f.trip & FAST_BEAT));
+        CHECK(r.f.state == ARMED && (r.f.flags & FAST_BEAT));
+        CHECK(r.f.beat.hz == 0); // harmonics are advisory, not a reliable speed trip
     }
     {
         // Body-axis servo slew and crank slew have different units and values.
@@ -300,6 +302,7 @@ static void flight_checks() {
         CHECK(r.f.mode == STABILIZE && r.f.hold_blocked && (r.f.flags & NO_HEIGHT));
         for (int i = 0; i < 1000; ++i) {
             r.in.new_pressure = i%31 == 0;
+            r.in.pressure_pa = 101325 + std::sin(i*0.03f);
             r.tick();
         }
         CHECK(r.f.baro.fresh && r.f.mode == STABILIZE);
@@ -471,6 +474,7 @@ static void storage_checks() {
     CHECK(store_fault());
     store_open(&c);
     CHECK(c.left_us == 1512 && store_loaded());
+    CHECK(store_recovery() && !store_approved());
     c.left_us = 1522;
     CHECK(store_save(&c, f.now));
     advance(10);
@@ -986,9 +990,118 @@ static void simulate(const char *path, bool verbose, Case scenario, std::ofstrea
     }
 }
 
+static void fault_regressions() {
+    for (float rate : {-0.20f, 30.0f}) {
+        Rig r;
+        r.arm();
+        r.channels[2] = trim_channel();
+        r.wait(1600);
+        r.in.imu[0].gyro.y += rate;
+        r.wait(rate > 1 ? 24 : 120);
+        CHECK(r.f.state == FAILSAFE && (r.f.trip & IMU_MISMATCH));
+        CHECK(!r.f.calibrated && std::abs(r.f.pitch) < 0.03f);
+    }
+    for (float roll : {0.7854f, 1.5708f, 3.14159f}) {
+        for (bool saturated : {false,true}) {
+            Rig r;
+            r.wait(2200);
+            CHECK(r.f.arm_ready);
+            for (auto &u : r.in.imu) {
+                u.fresh = saturated;
+                u.accel.z = 200;
+            }
+            r.wait(1000);
+            CHECK(!r.f.arm_ready && !r.f.calibrated);
+            for (int j = 0; j < 2; ++j) {
+                r.in.imu[j].fresh = true;
+                r.in.imu[j].accel = chip_axes(j,{0,B3_G*std::sin(roll),B3_G*std::cos(roll)});
+            }
+            r.wait(2200);
+            r.channels[4] = 1811;
+            r.wait(10);
+            CHECK(!r.f.calibrated && !r.f.arm_ready && r.f.state != ARMED);
+            r.channels[4] = 172;
+            for (auto &u : r.in.imu) u.accel = {0,0,B3_G};
+            r.wait(1800);
+            CHECK(!r.f.arm_ready);
+            r.wait(350);
+            CHECK(r.f.arm_ready);
+        }
+    }
+    {
+        Rig r;
+        r.arm();
+        // Known 600 us relative phase. Equal angular motion sampled at different times.
+        for (int k = 0; k < 800; ++k) {
+            for (int j = 0; j < 2; ++j) {
+                auto &imu = r.in.imu[j];
+                imu.timed = true;
+                imu.sample_us = r.ms*1000u - 600u*j;
+                double phase = std::max(0.0, k*0.001-0.0006*j);
+                double rate = 2.0*std::sin(2*sim::kPi*65*phase);
+                imu.gyro = chip_axes(j,as_vec(kGyroBias[j]+sim::Vec3{rate,0,0}));
+            }
+            r.tick();
+        }
+        CHECK(r.f.state == ARMED && r.f.mismatch_ms < 3);
+    }
+    for (double pitch : {0.0, 0.174533}) {
+        Rig r(pitch);
+        r.arm();
+        r.wait(10000);
+        CHECK(!r.f.running && r.f.pitch_i == 0 && std::abs(r.f.out.left_rad - B3_ELEVATOR_TRIM) < 1e-5f);
+        r.channels[2] = trim_channel();
+        r.wait(100);
+        CHECK(r.f.running && r.ms-r.f.release_ms <= 101);
+        r.channels[2] = 172;
+        r.wait(10);
+        CHECK(r.f.running && r.f.out.esc_us == B3_MIN_PWM);
+    }
+    for (uint16_t pilot : {uint16_t(270),uint16_t(1811)}) {
+        Rig r;
+        r.arm();
+        r.channels[2] = trim_channel();
+        for (int k=0;k<2300;++k) {
+            r.in.new_pressure = k%31==0;
+            r.in.pressure_pa = 101325 + 1.0f*std::sin(k*0.03f);
+            r.tick();
+        }
+        r.channels[5]=1811;
+        r.wait(15);
+        CHECK(r.f.mode==ALTITUDE);
+        float previous = r.f.out.hz;
+        r.channels[2]=pilot;
+        r.in.pressure_pa = 101295;
+        r.in.new_pressure = true;
+        r.wait(10);
+        CHECK(!r.f.baro.fresh && r.f.takeover && r.f.hold_blocked && r.f.mode==STABILIZE);
+        CHECK(std::abs(previous-r.f.out.hz) <= 0.061f);
+        r.channels[2] = 172;
+        r.wait(5);
+        CHECK(r.f.out.esc_us == B3_MIN_PWM);
+    }
+    {
+        Rig r;
+        CHECK(!config_set(&r.f.cfg,"gps_assist",1));
+        r.f.cfg.esc_max_us=1200;
+        r.arm();
+        r.channels[2]=1811;
+        r.in.new_pressure = true;
+        r.in.pressure_pa=101325;
+        r.wait(1500);
+        r.channels[5]=1811;
+        r.wait(30);
+        CHECK(r.f.limited && r.f.mode!=ALTITUDE && r.f.out.hz<=r.f.achievable_hz);
+        r.wait(1600);
+        CHECK(!r.f.baro.fresh); // repeated identical pressure cannot support hold
+    }
+    std::puts("PASS v4 bias / gyro spike / dropout / inverted return / timing skew / prelaunch / pressure step / ESC cap");
+}
+
 int main(int argc, char **argv) {
     try {
         CHECK(argc >= 2);
+        fault_regressions();
         flight_checks();
         wire_checks();
         storage_checks();

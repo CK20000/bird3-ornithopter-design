@@ -1,7 +1,7 @@
 # FreeCAD macro: build the generative wireframe frame of bird3 from results/generative/wireframe/<variant>/frame.json
 #
 # Run inside FreeCAD (Macro > Macros..., or from the Python console):
-#     exec(open(r"tools/freecad/build_wireframe_frame.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/build_wireframe_frame.py").read())
 #     build_frame(doc=App.getDocument("bird3_airframe"))
 #
 # The frame is a generated result: its source is tools/wireframe_frame.py (truss layout optimisation) and the
@@ -15,7 +15,7 @@ import time
 import FreeCAD as App
 import Part
 
-ROOT = "C:/bird3-ornithopter-design"
+ROOT = "D:/vector/ornithopter-v4/ornithopter-v3"
 
 
 def _strut(a, b, d):

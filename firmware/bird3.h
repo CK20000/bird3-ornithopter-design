@@ -16,13 +16,13 @@ extern "C" {
 #define B3_PI 3.14159265358979323846f
 // bird3 A3, iteration 5 (421 g). SI unless stated; the host tests compare
 // these constants against the simulator model before running any flights.
-#define B3_MASS_KG 0.421046
-#define B3_CG_X_MM 57.510583f
-#define B3_CG_Y_MM 22.875014f
-#define B3_CG_Z_MM 8.111047f
-#define B3_TRIM_HZ 5.925f
-#define B3_PITCH_TRIM 0.035929697047f
-#define B3_ELEVATOR_TRIM (-0.011519173063f)
+#define B3_MASS_KG 0.421627
+#define B3_CG_X_MM 57.379170f
+#define B3_CG_Y_MM 22.872614f
+#define B3_CG_Z_MM 5.868984f
+#define B3_TRIM_HZ 6.5650000f
+#define B3_PITCH_TRIM 0.062657320147f
+#define B3_ELEVATOR_TRIM (0.165282680164f)
 #define B3_DESIGN_MPS 9.5f
 #define B3_MAX_HZ 10.5f
 #define B3_MIN_RUN_HZ 4.0f
@@ -65,12 +65,12 @@ extern "C" {
     X(vbat_permille,1000,  900, 1100) \
     X(bec_permille, 1000,  900, 1100) \
     X(esc_max_us,   1750, 1100, 1800) \
-    X(load_mv,       495,    0, 1200) \
+    X(load_mv,       550,    0, 1200) \
     X(pitch_pct,     110,   40,  150) \
     X(roll_pct,      135,   40,  150) \
     X(height_pct,     80,   40,  150) \
     X(trim_mrad,       0,  -75,   75) \
-    X(gps_assist,      0,    0,    1) \
+    X(gps_assist,      0,    0,    0) \
     X(qmc5883l,        0,    0,    1)
 
 typedef struct {
@@ -87,7 +87,7 @@ typedef struct { float x, y, z; } V3;
 typedef struct { float w, x, y, z; } Quat;
 // Chip axes as read from each sensor, SI units. imuN_quarters turns them into board
 // axes (forward, left, up); a level, stationary board then reads +g on z.
-typedef struct { V3 accel, gyro; bool fresh; } Imu;
+typedef struct { V3 accel, gyro; bool fresh; uint32_t sample_us; bool timed; } Imu;
 typedef struct {
     Imu imu[2];
     float battery_v, rail_v, pressure_pa;
@@ -132,6 +132,8 @@ typedef struct {
 
 typedef struct {
     V3 acc, gyro, previous, alpha, bias;
+    V3 prior_w, prior_a;
+    uint32_t sample_us, interval_us;
     V3 sum_g, sum_a;
     float sum_g2, sum_a2;
     uint16_t age, count;
@@ -140,6 +142,9 @@ typedef struct {
 
 typedef struct {
     float p0, stage, height, climb;
+    float raw_height, previous_pa, inertial_dv, checkpoint_height, checkpoint_climb;
+    uint32_t check_ms;
+    unsigned unchanged, inconsistent;
     uint32_t last_ms;
     unsigned samples;
     bool fresh;
@@ -166,7 +171,10 @@ typedef struct {
     uint16_t still_ms, ready_ms, mismatch_ms, rail_bad_ms, bat_bad_ms;
     ImuState imu[2];
     Quat q;
-    V3 rate, acc, mean_acc, last_rate;
+    V3 rate, acc, mean_acc, last_rate, last_acc, rate_residual, disputed_angle;
+    bool running, limited, takeover, beat_warning;
+    uint32_t release_ms;
+    float requested_hz, achievable_hz;
     float pitch, roll, yaw, pitch_rate, roll_rate, pitch_filtered, roll_filtered;
     float pitch_ref, roll_ref, pitch_i, roll_i, speed_trim;
     Baro baro;

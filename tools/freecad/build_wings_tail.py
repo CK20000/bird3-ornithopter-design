@@ -1,7 +1,7 @@
 # FreeCAD macro: wings, tail (split elevons) and the tail steering of bird3 in cad/bird3_airframe.FCStd
 #
-#     exec(open(r"tools/freecad/build_frame_kit.py").read())    # helpers + FrameKit
-#     exec(open(r"tools/freecad/build_wings_tail.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/build_frame_kit.py").read())    # helpers + FrameKit
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/build_wings_tail.py").read())
 #     build_wings_tail(App.getDocument("bird3_airframe"))
 #
 # Everything is built in the layout frame (mm) at the pose of the CAD (crank angle 0: spar 12.1 deg above the
@@ -9,7 +9,7 @@
 # Manufacturing properties (Material, Process, Supplier_or_stock, Notes) that tools/kit_bom.py reads.
 #
 # Wing (per side): planform = the simulated planform (airframes/bird3/airframe.json, bird2's wing); section = the
-#   simulator's wing section, a 4 % cambered plate.  The structure is the designer's sketch of 13 Dec - leading-edge
+#   simulator's wing section, a 4 % cambered plate.  The structure is the owner's sketch of 13 Dec - leading-edge
 #   spar, root rib and ONE diagonal form a triangle - with a few printed aerofoil ribs threaded on that truss; the
 #   fabric lies on the ribs and is sewn to them.  Nothing is laminated over a mould and nothing floats.
 #   spar         5 x 3 mm pultruded carbon tube glued into the spar socket of the mechanism (bore 5 mm), to r 400 mm,
@@ -55,7 +55,7 @@ import math
 import FreeCAD as App
 import Part
 
-WT_ROOT = "C:/bird3-ornithopter-design"
+WT_ROOT = "D:/vector/ornithopter-v4/ornithopter-v3"
 V = App.Vector
 
 SPAR_OD, SPAR_ID = 5.0, 3.0
@@ -539,7 +539,7 @@ def build_wing(frame, stations):
                   "print", "slides on the spar 1.5 mm outboard of the socket, glued; root rib glued 11 mm deep; the "
                   "tack eyelet of the sail is lashed to the 1.5 mm hole of the tab (0.5 mm cord, three turns)", pa12))
     parts.append(("RootRib", rib, f"root rib 3 x {rib_end - rib_start:.1f} mm", "pultruded carbon rod",
-                  "cut; from behind through the nock sleeve of rib 0, the knuckle eye and the three sleeves of rib 0 "
+                  "trial from forward through open sleeves and knuckle eye into the closed nock; slide loose fitting "
                   "into the root fitting, glued in all of them", "CFRP rod 3 mm", "carries rib 0", carbon))
 
     # ---- diagonal: from the rear knuckle (on the root rib, in the middle of the knuckle) to the spar at JUNCTION_R
@@ -564,7 +564,7 @@ def build_wing(frame, stations):
     # eye around the root rib and the socket of the diagonal
     axis = V(KNUCKLE_X - KNUCKLE_LEN / 2.0, frame["hinge_y"], frame["hinge_z"])
     hub = Part.makeCylinder(5.5, KNUCKLE_LEN, axis, V(1, 0, 0))
-    arm = oriented_box(axis, V(1, 0, 0), u, (KNUCKLE_LEN, ROOT_BATTEN_R - 2.0 - 4.5, 4.0), (0.0, 4.5, -2.0))
+    arm = oriented_box(axis, V(1, 0, 0), u, (KNUCKLE_LEN, ROOT_BATTEN_R - 2.0 - 4.5, 6.0), (0.0, 4.5, -3.0))
     eye_centre = local_point(frame, ROOT_BATTEN_R, H.x - (KNUCKLE_X + KNUCKLE_LEN / 2.0), 0.0)
     eye = Part.makeCylinder(3.0, KNUCKLE_LEN, eye_centre, V(-1, 0, 0))
     knuckle = fuse_list([hub, arm, eye, rear_sleeve]).cut(
@@ -1317,7 +1317,7 @@ def mass_properties(doc, density, out_path=WT_ROOT + "/results/generative/wings_
             I_total += I + m * (np.dot(d, d) * np.eye(3) - np.outer(d, d))
         com_link = R.T @ (com - origin) / 1000.0
         I_link = R.T @ I_total @ R * 1e-9
-        out[link_name] = {"group": group_name, "mass": round(total_m / 1000.0, 6), "com": [round(v, 6) for v in com_link],
+        out[link_name] = {"group": group_name, "zero_pose_elevation_deg": planform_elev.get(link_name, 0.0), "mass": round(total_m / 1000.0, 6), "com": [round(v, 6) for v in com_link],
                           "inertia": {"ixx": float(f"{I_link[0, 0]:.6g}"), "iyy": float(f"{I_link[1, 1]:.6g}"),
                                       "izz": float(f"{I_link[2, 2]:.6g}"), "ixy": float(f"{I_link[0, 1]:.6g}"),
                                       "ixz": float(f"{I_link[0, 2]:.6g}"), "iyz": float(f"{I_link[1, 2]:.6g}")},

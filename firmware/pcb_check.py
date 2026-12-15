@@ -15,7 +15,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 PROJECT = 'bird3_fc'
-SOURCES = (PROJECT + '.kicad_sch', PROJECT + '.net', PROJECT + '.kicad_pcb')
+SOURCES = (PROJECT + '.kicad_sch', PROJECT + '.net', PROJECT + '-routed.kicad_pcb')
 REFERENCE = 'pcb_reference.json'
 
 # Data-sheet facts of the two IMUs.  pin1: the corner of pin 1 in the chip's own

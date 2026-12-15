@@ -50,7 +50,8 @@ def kit_item(p: dict) -> tuple[str, str, str]:
     label = p["label"]
     stock = p["stock"]
     if p["material"] in ("PA12", "TPU 95A"):
-        target = f"cad/print/kit/{safe(label)}.stl"
+        target = ("cad/print/bird3_TPU_bumper_fit_only.stl" if p["name"] == "KitHead"
+                  else f"cad/print/kit/{safe(label)}.stl")
         return "printed", label, target if (ROOT / target).is_file() else f"Print export pending: {p['process']}"
     if p["name"] in CNC:
         return "cnc", label, f"cad/cnc/{CNC[p['name']]}.dxf"
@@ -82,6 +83,48 @@ def kit_item(p: dict) -> tuple[str, str, str]:
     return "hardware", label, stock
 
 
+def annotate(rows: list[dict]) -> None:
+    """Keep CAD IDs, procurement holds and the wire ledger on a single data path."""
+    harness = json.loads((KIT / "harness.json").read_text(encoding="utf-8"))
+    wires = {"Wire_"+p["name"]: p for p in harness["parts"] if p["length_mm"]}
+    matched = set()
+    for row in rows:
+        ids = row["source_ids"]
+        block = "HOLD • fit and material evidence; build engineer"
+        route = nominal = stock = ""
+        if row["assembly"] == "gearbox":
+            block = "PRICE ONLY • profile, access, rating and retention review; drive engineer"
+        if "Membrane" in ids or "sail" in row["item"].lower():
+            block = "PAPER TRIAL ONLY • closed path, folded coupons and signed pattern; sail lead"
+        if "KitScrew" in ids:
+            block = "HOLD • fitted length, clamping and bottom clearance; mechanical lead"
+        if "Bumper" in ids or "bumper" in row["item"].lower():
+            block = "HOLD • TPU fit master only; verify retention, mass and balance; airframe lead"
+        if "HwCrankBearingMid" in ids:
+            row["item"] += " • open 4/10/3 mm (not 4/10/4)"
+        if "HwCrankBearingRear" in ids:
+            row["item"] += " • flanged 4/10/4 mm"
+        if "KitScrew009" in ids or "KitScrew004" in ids:
+            row["item"] = "M2 yoke countersunk • 4.85 mm CAD overall; 6 mm withdrawn"
+        if "KitScrew014" in ids:
+            row["item"] = "M2 mid bracket • 4.8 mm CAD under head; 5 mm withdrawn"
+        if "KitScrew023" in ids:
+            row["item"] = "M2 anchor • 7 mm CAD under head; 8 mm withdrawn"
+        if ids in wires:
+            p = wires[ids]
+            matched.add(ids)
+            stock = p["stock"].replace(", cut to length", "").replace(", cut", "")
+            route = p["length_mm"]
+            supplied = any(t in ids for t in ("Battery", "Servo", "Balance", "Antenna"))
+            nominal = "retain" if supplied else round(p.get("cut_length_mm", route))
+            row["item"] = p["what"]
+            row["file_or_note"] = f"Route {route:g} mm; nominal {nominal} {'mm' if not supplied else ''}; {stock}"
+            block = "HOLD • not for cutting; qualify termination, sweep and strain relief; electrical lead"
+        row.update(route_mm=route, nominal_mm=nominal, stock=stock, disposition=block)
+    if matched != set(wires):
+        raise ValueError("Unmatched wire IDs: " + str(set(wires) - matched))
+
+
 def register(parts: list[dict], mechanism: dict) -> list[dict]:
     items = defaultdict(list)
     for part in parts:
@@ -102,18 +145,19 @@ def register(parts: list[dict], mechanism: dict) -> list[dict]:
                          source_ids="; ".join(m[0] for m in members)))
     if sum(r["count"] for r in rows) != len(parts) + len(mk.KIT_BOUGHT) + len(mechanism["parts"]):
         raise ValueError("The BOM is missing items")
+    annotate(rows)
     return rows
 
 
 def table(lines: list[str], title: str, rows: list[dict]) -> None:
-    lines.extend(["", f"## {title}", "", "| Item | Qty | Line mass [g] | Material / system | Stock or reference |",
-                  "|---|---:|---:|---|---|"])
+    lines.extend(["", f"## {title}", "", "| Item | Qty | Line mass [g] | Material / system | Stock or reference | Disposition / sign-off |",
+                  "|---|---:|---:|---|---|---|"])
     for row in rows:
         note = row["file_or_note"]
         if note.startswith("cad/"):
             note = f"`{note}`"
         mass = f"{row['mass_g']:.3f}" if row["mass_g"] else "included"
-        lines.append(f"| {row['item']} | {row['count']} | {mass} | {row['material_or_process']} | {note} |")
+        lines.append(f"| {row['item']} | {row['count']} | {mass} | {row['material_or_process']} | {note} | {row['disposition']} |")
 
 
 def main() -> int:
@@ -143,7 +187,8 @@ def main() -> int:
         raise ValueError(f"BOM {all_up:.3f} g but airframe {model_g:.3f} g. Regenerate the airframes first.")
     stationary = sum(p["mass_g"] for p in parts if not p["moving"])
     lines = ["# bird3 • frame kit and complete aircraft bill of materials", "",
-             f"**{all_up:.1f} g modelled all-up mass** without a camera. Battery setting x {aircraft['_layout']['battery_x_mm']:.1f} mm; "
+             "> HOLD: pricing and unpowered fit review only. No cutting or purchasing from this register. See the [continuity schedule](../../../docs/wiring.md).", "",
+             f"**{all_up:.3f} g modelled all-up mass** without a camera. Battery setting x {aircraft['_layout']['battery_x_mm']:.1f} mm; "
              f"whole-aircraft CG x {aircraft['_layout']['cg_x_mm']:.2f} mm. "
              "CAD volume estimates and catalogue masses, not a weighed assembly.", "",
              "Generated by `tools/kit_bom.py` from the kit, mechanism and moving-link exports. "

@@ -1,3 +1,5 @@
+> **A3 v4 override • HOLD** — [connection schedule and stop conditions](wiring.md). J4.1 is live battery copper: leave insulated and unwired. J4.2 ground, J4.3 regulated 5 V servo supply only; JP1 open. Prior cut lengths below are study values.
+
 # bird3 flight controller board: specification for the PCB design
 
 Status: specification, version 0.2 (2026-12-13).  Nothing here has been built or tested; the pin map is a proposal

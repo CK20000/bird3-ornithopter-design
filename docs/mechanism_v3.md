@@ -1,7 +1,6 @@
-# bird3: the v3 flapping mechanism, airframe and build
+> **Historical study only.** Do not fabricate, procure or commission from this document. See the [v4 project and acceptance record](../../README.md), the [current purchasing holds](bird3_cost_LK.xlsx) and [loom corrections](wiring.md).
 
-> **Note:** some figures in this record (mass 364 g, 11.9 W, -37 %) are from an earlier iteration. The current
-> aircraft is 421 g and flies level at 14.9 W (-20.5 % against bird2); see the [README](../README.md).
+# bird3: the v3 flapping mechanism, airframe and build
 
 This is the design record of the v3 ornithopter **bird3** (and its sister **bird3b**): why the mechanism looks the
 way it does, what every part is, how it is built, what was checked and what was not.  The numbers come from the
@@ -97,7 +96,7 @@ and bearing PV (`results/linkage/bird3_a3/report.md`, final bird3 airframe):
   every eye has a bush and nothing relies on a press fit alone.
 * **The climb at the frequency limit is the governing case**: +145 / -284 N, with a drive oscillation on top of the
   wingbeat (8-9 force reversals per beat, 55-65 N/ms, wing jerk $5.6\cdot10^6$ rad/s^3) - exactly the "high jerks"
-  the designer warned about.  Without the wake model the same climb gives +123 / -96 N with 6 reversals, and one run at
+  the owner warned about.  Without the wake model the same climb gives +123 / -96 N with 6 reversals, and one run at
   a slightly different flight condition gave +200 / -100 N with 2 reversals, so the oscillation is real in the model
   but its size depends on the condition; it needs a closer look (drive compliance, pushrod stiffness).
 * Factors in that case (strength / stress, targets 1.5 static, 1.3 fatigue): **rocker bearings 1.02 static**
@@ -120,7 +119,7 @@ detailed in CAD and the frame kit was designed around concept A.  bird3 (A) is t
 
 ## 3. Frame kit (revision 2: hinge-line frame)
 
-The designer's layout (`tools/hinge_frame.py`, `results/generative/frame_kit/report.md`): two carbon tubes (6 x 4 mm)
+The owner's layout (`tools/hinge_frame.py`, `results/generative/frame_kit/report.md`): two carbon tubes (6 x 4 mm)
 run **on the wing hinge lines** from the rear yoke to the torsion-bar anchor, with the torsion bars running free inside
 them; X bracing between them; a front arch with X bracing over the nose; 35 carbon rods (2 mm) in printed PA12
 connectors, all members sized with stock sections.

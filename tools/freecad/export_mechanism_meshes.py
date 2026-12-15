@@ -1,6 +1,6 @@
 # FreeCAD macro: clearance meshes of the bird3 flapping mechanism for tools/clearance_check.py
 #
-#     exec(open(r"tools/freecad/export_mechanism_meshes.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/export_mechanism_meshes.py").read())
 #     export_mechanism_meshes(App.getDocument("bird3_flapping_mechanism"), App.getDocument("bird3_airframe"))
 #
 # Each pose needs a recompute of the mechanism (~10 s), so the sweep can be split over several calls:
@@ -18,7 +18,7 @@ import os
 
 import FreeCAD as App
 
-ROOT = "C:/bird3-ornithopter-design"
+ROOT = "D:/vector/ornithopter-v4/ornithopter-v3"
 MOVING = ("CrankL", "CrankR", "MotorPinion", "OutputGearL", "OutputGearR", "PinionShaft", "PushrodL", "PushrodR",
           "RockerL", "RockerR", "SparSocketL", "SparSocketR", "Stage1Gear",
           "HwShaftJournalL", "HwShaftJournalR", "HwShaftOutputL", "HwShaftOutputR", "HwCrankPinL", "HwCrankPinR",

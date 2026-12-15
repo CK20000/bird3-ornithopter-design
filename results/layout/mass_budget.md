@@ -26,53 +26,18 @@ The battery x setting is the CAD pack datum in the straps. The x column lists ma
 | tail servo L Hitec HS-55 with lead and arm | controls | 8.0 | 20.5 | 7.2 | -2.8 |
 | tail servo R Hitec HS-55 with lead and arm | controls | 8.0 | 20.5 | -7.2 | -2.8 |
 | frame kit: carbon rods and tubes (cut to length) | structure | 15.1 | 15.7 | 0.0 | 25.0 |
-| frame kit: printed PA12 connectors, yokes and head frame | structure | 34.2 | 54.9 | 0.0 | 28.3 |
+| frame kit: printed PA12 connectors, yokes and head frame | structure | 34.2 | 55.0 | 0.0 | 28.3 |
 | frame kit: carbon tray, servo tray, brackets, clips, fin, TPU head | structure | 26.9 | 49.9 | 0.1 | 6.5 |
 | frame kit: screws, inserts, pins, pad and straps | structure | 11.1 | 80.1 | 0.3 | -5.3 |
 | tail axle, tail steering (pushrods, liners, guides, clips) | controls | 8.9 | -75.8 | -0.0 | 18.2 |
-| wiring harness: wires, plugs, XT60, ties, antenna mount (CAD lengths) | power | 9.4 | 76.1 | -6.6 | -15.3 |
-| **fuselage link total** | | **362.8** | 66.7 | -0.1 | 0.8 |
-| link_4 (wing / elevon link, CAD mass properties) | moving | 24.12 | 55.5 | 219.3 | 59.1 |
-| link_6 (wing / elevon link, CAD mass properties) | moving | 24.12 | 55.5 | -219.3 | 59.1 |
+| wiring harness: wires, plugs, XT60, ties, antenna mount (CAD lengths) | power | 9.4 | 76.1 | -6.7 | -15.3 |
+| **fuselage link total** | | **362.9** | 66.7 | -0.1 | 0.8 |
+| link_4 (wing / elevon link, CAD mass properties) | moving | 24.41 | 54.3 | 218.4 | 39.1 |
+| link_6 (wing / elevon link, CAD mass properties) | moving | 24.41 | 54.3 | -218.4 | 39.1 |
 | link_8 (wing / elevon link, CAD mass properties) | moving | 4.98 | -266.0 | 32.4 | 26.8 |
 | link_10 (wing / elevon link, CAD mass properties) | moving | 4.98 | -266.0 | -32.4 | 26.8 |
 
-Aircraft: **421.0 g**, centre of gravity **x = 57.51 mm** (target 57.5 mm: on target; bird2 flies at 54 mm), battery setting x = 92.2 mm.  Mechanism (CAD, with bearings, shafts, clips and pins): 106.4 g.
-
-Pack slide limits: 88.0 to 106.0 mm. The flight checks are for this setting, not for the entire slide range.
-
-## bird3b (concept B iteration 4 (central crank, gears parallel to the body, plane crank; the same motor and pinion))
-
-| part | group | mass [g] | x | y | z |
-|---|---|---:|---:|---:|---:|
-| motor Hacker A10-9L (kv 1700, 21 x 25 mm) | drive | 20.0 | 86.0 | 0.8 | 3.5 |
-| rocker shaft + spar socket L | mechanism | 9.8 | 59.2 | 25.0 | 37.5 |
-| Ti torsion bar L (3 mm x 170 mm active, 4 mm ends) | mechanism | 5.6 | 16.0 | 25.0 | 37.5 |
-| rocker shaft + spar socket R | mechanism | 9.8 | 59.2 | -25.0 | 37.5 |
-| Ti torsion bar R (3 mm x 170 mm active, 4 mm ends) | mechanism | 5.6 | 16.0 | -25.0 | 37.5 |
-| torsion-bar anchor | mechanism | 4.9 | -71.0 | 0.0 | 37.5 |
-| gearbox core (gears, cranks, pushrods, bulkheads, bearings, shafts, clips, pins) | mechanism | 42.0 | 74.4 | 0.0 | 16.9 |
-| battery Gens ace 3S 1300 mAh 25C (72 x 35 x 24 mm) with leads and XT60 | power | 108.0 | 92.1 | 0.0 | -34.0 |
-| ESC Hobbywing XRotor Micro 20A (24 x 13.9 x 5.5 mm) with its leads | power | 7.0 | 97.8 | -0.0 | -14.1 |
-| BEC Matek Micro BEC 6-30 V to 5 V / 1.5 A (supply of the two servos) | power | 1.0 | 60.0 | 13.0 | -16.2 |
-| flight controller, 30.5 mm F405-class board on grommets | avionics | 9.0 | 128.9 | -1.1 | -7.7 |
-| receiver RadioMaster RP1 V2 ExpressLRS with its T antenna | avionics | 2.2 | 152.6 | 0.1 | -15.9 |
-| GPS + compass, M10 module 22 x 22 mm, on the cradle of the arch hub | avionics | 7.8 | 119.7 | 0.0 | 50.5 |
-| tail servo L Hitec HS-55 with lead and arm | controls | 8.0 | 20.5 | 7.2 | -2.8 |
-| tail servo R Hitec HS-55 with lead and arm | controls | 8.0 | 20.5 | -7.2 | -2.8 |
-| frame kit: carbon rods and tubes (cut to length) | structure | 15.1 | 15.7 | 0.0 | 25.0 |
-| frame kit: printed PA12 connectors, yokes and head frame | structure | 34.2 | 54.9 | 0.0 | 28.3 |
-| frame kit: carbon tray, servo tray, brackets, clips, fin, TPU head | structure | 26.9 | 49.9 | 0.1 | 6.5 |
-| frame kit: screws, inserts, pins, pad and straps | structure | 11.1 | 80.1 | 0.3 | -5.3 |
-| tail axle, tail steering (pushrods, liners, guides, clips) | controls | 8.9 | -75.8 | -0.0 | 18.2 |
-| wiring harness: wires, plugs, XT60, ties, antenna mount (CAD lengths) | power | 9.4 | 76.1 | -6.6 | -15.3 |
-| **fuselage link total** | | **354.1** | 66.9 | -0.1 | 0.1 |
-| link_4 (wing / elevon link, CAD mass properties) | moving | 24.12 | 55.5 | 222.3 | 59.1 |
-| link_6 (wing / elevon link, CAD mass properties) | moving | 24.12 | 55.5 | -222.3 | 59.1 |
-| link_8 (wing / elevon link, CAD mass properties) | moving | 4.98 | -266.0 | 32.4 | 26.8 |
-| link_10 (wing / elevon link, CAD mass properties) | moving | 4.98 | -266.0 | -32.4 | 26.8 |
-
-Aircraft: **412.3 g**, centre of gravity **x = 57.49 mm** (target 57.5 mm: on target; bird2 flies at 54 mm), battery setting x = 92.0 mm.  Mechanism (CAD, with bearings, shafts, clips and pins): 97.7 g.
+Aircraft: **421.6 g**, centre of gravity **x = 57.38 mm** (target 57.5 mm: on target; bird2 flies at 54 mm), battery setting x = 92.2 mm.  Mechanism (CAD, with bearings, shafts, clips and pins): 106.4 g.
 
 Pack slide limits: 88.0 to 106.0 mm. The flight checks are for this setting, not for the entire slide range.
 

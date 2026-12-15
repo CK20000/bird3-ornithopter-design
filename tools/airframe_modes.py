@@ -52,8 +52,9 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 
 G_TO_T = 1.0e-6                                  # gram -> tonne (N s^2 / mm)
+ROD_DATA = json.loads((ROOT / "tools/rod_properties.json").read_text(encoding="utf-8"))
 MATERIAL = {                                     # E, G [MPa], density [t/mm^3]
-    "cfrp_rod": (110000.0, 5000.0, 1.55e-9),     # pultruded carbon rod / tube (unidirectional: low shear modulus)
+    "cfrp_rod": (ROD_DATA["E_MPa"], ROD_DATA["G_MPa"], ROD_DATA["density_g_per_mm3"]*1e-6),     # pultruded carbon rod / tube (unidirectional: low shear modulus)
     "cfrp_plate": (55000.0, 4000.0, 1.55e-9),    # woven carbon plate, quasi-isotropic in its plane
     "pa12": (1700.0, 600.0, 1.01e-9),
     "al7075": (71000.0, 26900.0, 2.81e-9),
@@ -211,7 +212,7 @@ class Model:
         # Shift and invert about a small negative value: only the lowest modes are wanted, the matrix stays
         # positive definite with the six rigid-body modes of the free aircraft, and the huge eigenvalues of the
         # rigid links and of the nearly massless rotations do not swamp the small ones (a full decomposition did:
-        # development log 38).
+        # FAILURES.md 38).
         from scipy.sparse import csc_matrix
         from scipy.sparse.linalg import eigsh
         shift = -(2.0 * math.pi * 0.5) ** 2
@@ -508,7 +509,7 @@ def build(spar=(5.0, 3.0), tip=(3.0, 2.0), servo_stiffness=4000.0, report=print,
         for a, b in zip(rod_nodes, rod_nodes[1:]):
             model.beam(a, b, round_section(3.0), "cfrp_rod", group)
         knuckle = model.node(f"W{side}_KA", (-44.0, s * HINGE_Y, HINGE_Z), group)
-        model.beam(knuckle, f"W{side}_R-44", strip_section(8.0, 6.0), "pa12_massless", group)
+        model.beam(knuckle, f"W{side}_R-44", strip_section(6.0, 6.0), "pa12_massless", group)
         model.spring(knuckle, f"K_{side}", [0.0, 2.0e4, 2.0e4, 0.0, 0.0, 0.0])    # plain bearing on the longeron
         start, end = np.array(at(30.5, -44.0)), np.array(at(340.0))
         diagonal = [f"W{side}_R-44"]

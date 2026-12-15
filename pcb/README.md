@@ -1,3 +1,9 @@
+# Active v4 prototype: B4 • HOLD
+
+Use [the B4 board](bird3_fc-routed.kicad_pcb), [B4 rules](bird3_fc-routed.kicad_pro) and the shared [0.1 schematic](bird3_fc.kicad_sch). [Updated board and power checks](docs/circuit_checks.md). B4 SHA-256 `e9ba5e1cc65daf671836ee08adf0c5a164c667fe2414e891829bfd41b127e29e`. No transfer of PCBx, B pricing, or release status. All original B instructions and statistics below are archival. J4.1 is a LIVE unwired spare. Use only the updated harness.
+
+> **A3 v4 override • HOLD** — [connection schedule and stop conditions](../ornithopter-v3/docs/wiring.md). J4.1 is live battery copper: leave insulated and unwired. J4.2 ground, J4.3 regulated 5 V servo supply only; JP1 open. Prior cut lengths below are study values.
+
 # bird3 • F405 flight controller   |   B engineering prototype
 
 **Layout B · pin map frozen · original circuit. The schematic sheet was re-arranged into framed blocks (drawing only).**

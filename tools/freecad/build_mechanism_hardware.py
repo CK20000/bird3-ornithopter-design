@@ -1,7 +1,7 @@
 # FreeCAD macro: the bearings, retaining rings, pins, bushes, spacers and screws of the bird3 flapping mechanism
 # (cad/bird3_flapping_mechanism.FCStd, concept A iteration 5), and the part changes they need.
 #
-#     exec(open(r"tools/freecad/build_mechanism_hardware.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/build_mechanism_hardware.py").read())
 #     build_hardware(App.getDocument("bird3_flapping_mechanism"), App.getDocument("bird3_airframe"))
 #
 # Until now every joint of the gearbox was a shaft in a plain hole.  The strength analysis
@@ -134,6 +134,8 @@ def _ensure_param(params, alias, value):
 
 
 def modify_parts(doc):
+    if doc.getObject("DriveKeys") is not None:
+        raise RuntimeError("V4 detachable keys: do not reinstall the obsolete trapped D bores. Edit the existing native Params.")
     """Part changes the hardware needs (each is a native feature or expression, kept parametric)."""
     params = doc.getObject("Params")
     for alias, value in (("motor_bolt_circle", "14 mm"), ("motor_bolt_angle", "135 deg"), ("face1_gear", "4.5 mm"),
@@ -312,7 +314,7 @@ def build_motor(doc):
     follow the sheets by their placement: the stator is turned so that its two M2 threads meet the bulkhead holes
     (Params.motor_bolt_angle), the rotor turns with the pinion (Kin.pinion_angle)."""
     if "hacker_a10_shapes" not in globals():
-        exec(open("tools/freecad/hacker_a10.py", encoding="utf-8").read(), globals())
+        exec(open("D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/hacker_a10.py", encoding="utf-8").read(), globals())
     params = doc.getObject("Params")
     stator, rotor = hacker_a10_shapes(shaft_free=_p(params, "motor_shaft_free"),
                                       cable_angle_deg=-90.0 - _p(params, "motor_bolt_angle"))     # cable downwards

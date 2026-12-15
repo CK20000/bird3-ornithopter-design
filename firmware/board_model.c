@@ -269,6 +269,33 @@ int main(void) {
         for (int j = 0; j < 3; ++j) CHECK((model_spi[j].DR != 0) == (i == j));
         CHECK(out(select_port[i], select_pin[i]) == 1);
     }
+    f = (Flight){0};
+    f.rc.valid = true;
+    f.rc.last_rc_ms = 14;
+    ms_count = 16;
+    USART1->SR = USART_SR_NE | USART_SR_RXNE;
+    receiver_irq();
+    read_radios(&f,16);
+    CHECK(f.rc.valid && f.rc.last_rc_ms == 14 && receiver.errors == 1);
+    receiver_irq();
+    receiver_irq();
+    read_radios(&f,17);
+    CHECK(!f.rc.valid);
+    Outputs sample = {.esc_us = 1555, .left_us = 1360, .right_us = 1650};
+    TIM6->SR = 0;
+    TIM6->CNT = 810;
+    CHECK(apply_outputs(&sample,16));
+    CHECK(TIM3->CCR3 == 1555 && TIM8->CCR1 == 1360 && TIM8->CCR2 == 1650);
+    TIM6->CNT = 960;
+    CHECK(!apply_outputs(&sample,16) && stalled && TIM3->CCR3 == B3_MIN_PWM);
+    stalled = false;
+    TIM6->CNT = 0;
+    TIM6->SR = TIM_SR_UIF;
+    CHECK(!apply_outputs(&sample,16));
+    stalled = false;
+    tick_irq();
+    CHECK(!apply_outputs(&sample,16));
+    puts("PASS v4 isolated UART error, burst rejection and late commit interlock");
     puts("PASS board layer on a PC: 49 pin states against the netlist, SWD kept, PWM pins, LED and buzzer levels, "
          "VBUS pin, data-ready routing, supply scaling, bus selects");
     return 0;

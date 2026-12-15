@@ -1,6 +1,6 @@
 # FreeCAD macro (headless): finite-element tests of the printed connectors of the bird3 frame kit.
 #
-#     FreeCADCmd tools\freecad\connector_fea.py
+#     D:\FreeCAD\bin\FreeCADCmd.exe tools\freecad\connector_fea.py
 #
 # Environment (all optional):
 #     FEA_PARTS   comma-separated part names (KitConnector_C71_B, plain_C71_B, ...); default: every part in
@@ -47,7 +47,7 @@ import Fem
 import ObjectsFem
 import Part
 
-ROOT = "C:/bird3-ornithopter-design"
+ROOT = "D:/vector/ornithopter-v4/ornithopter-v3"
 CCX = "D:/FreeCAD/bin/ccx.exe"
 PA12 = {"E_MPa": 1700.0, "nu": 0.40, "rho_kg_m3": 1010.0}
 ALLOWABLE = {"flight": 12.0, "rare": 24.0, "abnormal": 32.0}       # as in tools/frame_kit.py (fatigue / rare / abnormal)
@@ -55,11 +55,11 @@ V = App.Vector
 LOG = ROOT + "/build/fea/connector_fea.log"
 FREE_BORES = (2.2,)            # radii of holes nothing bears on: the passage of the torsion bar behind a tube seat
 GMSH_SECONDS = 150             # a mesher run that takes longer is stopped (gmsh can hang on a face it cannot mesh)
-# How the part is cut before meshing, tried in this order (development log 27, 40, 44): by two planes through its node
+# How the part is cut before meshing, tried in this order (FAILURES.md 27, 40, 44): by two planes through its node
 # point, not at all, by two planes beside the node point.
 SPLITS = (("node", V(0, 0, 0)), ("none", None), ("offset", V(0.0, 0.37, 0.23)))
 # element size factor, Netgen optimiser, 2D algorithm of gmsh ("Automatic" hangs on a few faces of the blended
-# knees that "Frontal" meshes in seconds: tools/mesh_probe.py, development log 44)
+# knees that "Frontal" meshes in seconds: tools/mesh_probe.py, FAILURES.md 44)
 MESH_SETTINGS = ((1.0, True, "Automatic"), (1.0, True, "Frontal"), (0.93, False, "Frontal"))
 MESH_VOLUME_TOLERANCE = 0.01   # the mesh must have the volume of the part: gmsh can skip pieces of a cut part
 
@@ -216,11 +216,11 @@ def drop_collapsed_elements(inp_path):
     """Check a CalculiX input file before the solver runs.  Removes the tetrahedra the solver would stop at:
     elements of zero volume (two corners on one point, where two vertices of the part are micrometres apart) and
     slivers whose Jacobian is not positive at an integration point (edges of 0.0002 mm on which the mid-side node
-    is not in the middle: seven of 60 928 on the front yoke, each below 5e-6 mm^3; development log 32, 46).  What is
+    is not in the middle: seven of 60 928 on the front yoke, each below 5e-6 mm^3; FAILURES.md 32, 46).  What is
     removed is a film thinner than a micrometre whose corner nodes stay shared by its neighbours.
     Returns {"removed": their number, "volume": the volume of the remaining mesh [mm^3], "loose": {node set: number
     of its nodes that belong to no element}} - gmsh can leave whole pieces of a cut part without tetrahedra and
-    still write a mesh; a support or a load on such nodes holds nothing (development log 51)."""
+    still write a mesh; a support or a load on such nodes holds nothing (FAILURES.md 51)."""
     import numpy as np
     a_, b_ = 0.58541020, 0.13819660
     gauss = [(b_, b_, b_), (a_, b_, b_), (b_, a_, b_), (b_, b_, a_)]
@@ -336,11 +336,11 @@ def analyse(doc, part_name, shape, node_sockets, loads, case_class, size, tag=""
     mesh.CharacteristicLengthMax = size
     mesh.CharacteristicLengthMin = min(0.15, size / 3.0)
     mesh.ElementOrder = "2nd"
-    mesh.SecondOrderLinear = True                # straight-sided: curved tetrahedra came out inverted (development log 28)
+    mesh.SecondOrderLinear = True                # straight-sided: curved tetrahedra came out inverted (FAILURES.md 28)
     if "MeshSizeFromCurvature" in mesh.PropertiesList:
         mesh.MeshSizeFromCurvature = 14
     if "OptimizeNetgen" in mesh.PropertiesList:
-        mesh.OptimizeNetgen = netgen             # removes slivers; on some parts gmsh dies in it (development log 30, 40)
+        mesh.OptimizeNetgen = netgen             # removes slivers; on some parts gmsh dies in it (FAILURES.md 30, 40)
     if "Algorithm2D" in mesh.PropertiesList:
         mesh.Algorithm2D = algorithm
     analysis.addObject(mesh)

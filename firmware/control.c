@@ -87,10 +87,20 @@ static void update_unit(Flight *f, unsigned i, const Imu *s) {
         const int angle = i ? f->cfg.imu2_quarters : f->cfg.imu1_quarters;
         V3 a = rotate(s->accel, angle);
         V3 w = sub(rotate(s->gyro, angle), u->bias);
+        uint32_t stamp = s->timed ? s->sample_us : f->now*1000u;
+        uint32_t span = stamp - u->sample_us;
+        if (u->usable && (span < 200u || span > 4200u)) {
+            if (u->age >= 4) u->usable = false;
+            return;
+        }
+        u->prior_w = u->gyro;
+        u->prior_a = u->acc;
+        u->interval_us = u->usable ? span : 0;
+        u->sample_us = stamp;
         if (u->usable && f->calibrated) {
             // Differentiate the bias-corrected gyro, low-pass the derivative at ~25 Hz.
-            V3 derivative = mul(sub(w, u->previous), 1000.0f / u->age);
-            u->alpha = add(u->alpha, mul(sub(derivative, u->alpha), u->age/(6.0f + u->age)));
+            V3 derivative = mul(sub(w, u->previous), 1000000.0f / span);
+            u->alpha = add(u->alpha, mul(sub(derivative, u->alpha), span/(6000.0f + span)));
         } else {
             u->alpha = (V3){0};
         }
@@ -116,7 +126,7 @@ static void calibrate(Flight *f) {
     for (int i = 0; i < 2; ++i) {
         ImuState *u = &f->imu[i];
         float a2 = mag2(u->acc);
-        if (!u->usable || mag2(u->gyro) > 0.01f || a2 < 85 || a2 > 109 || u->acc.z < 6) {
+        if (!u->usable || mag2(u->gyro) > 0.01f || a2 < 85 || a2 > 109 || u->acc.z < 8.3f || u->acc.x*u->acc.x + u->acc.y*u->acc.y > 21.0f) {
             reset_still(f);
             return;
         }
@@ -161,24 +171,72 @@ static void calibrate(Flight *f) {
     f->q = (Quat){0.5f*d, up.y/d, -up.x/d, 0};
     f->pitch_filtered = asinf(clamp(up.x, -1, 1));
     f->roll_filtered = atan2f(up.y, up.z);
+    f->last_rate = f->rate_residual = f->disputed_angle = (V3){0};
+    f->mismatch_ms = 0;
     f->calibrated = true;
     f->state = DISARMED;
+}
+
+// Interpolate the newer observation back to the earlier sample. Never extrapolate.
+// DRDY is a conversion timestamp, not a measurement of the internal group delay.
+static bool at_epoch(const ImuState *unit, uint32_t epoch, V3 *w, V3 *a) {
+    uint32_t dt = unit->sample_us - epoch;
+    if (dt > unit->interval_us || dt > 1500u) return false;
+    float fraction = dt ? (float)dt / unit->interval_us : 0.0f;
+    *w = add(unit->gyro, mul(sub(unit->prior_w,unit->gyro),fraction));
+    *a = add(unit->acc, mul(sub(unit->prior_a,unit->acc),fraction));
+    return true;
+}
+
+static void forget_attitude(Flight *f) {
+    f->calibrated = false;
+    f->arm_ready = false;
+    f->ready_ms = 0;
+    f->rate = f->last_rate = f->rate_residual = f->disputed_angle = (V3){0};
+    for (unsigned i = 0; i < 2; ++i) f->imu[i] = (ImuState){0};
+    reset_still(f);
 }
 
 static uint16_t sense(Flight *f, const Inputs *in) {
     update_unit(f, 0, &in->imu[0]);
     update_unit(f, 1, &in->imu[1]);
-    if (!f->calibrated) calibrate(f);
+    if (!f->calibrated && f->state != ARMED) calibrate(f);
     const ImuState *a = &f->imu[0], *b = &f->imu[1];
-    if (!a->usable && !b->usable) return BAD_IMU;
+    if (!a->usable && !b->usable) {
+        if (f->calibrated) forget_attitude(f);
+        return BAD_IMU;
+    }
     if (a->usable && b->usable) {
-        f->rate = mul(add(a->gyro, b->gyro), 0.5f);
-        f->acc = mul(add(a->acc, b->acc), 0.5f);
-        // Two disagreeing sensors do not form a majority. Tolerate short vibration transients.
-        bool mismatch = mag2(sub(a->gyro,b->gyro)) > 0.16f || mag2(sub(a->acc,b->acc)) > 100;
-        if (mismatch && f->mismatch_ms < 100) ++f->mismatch_ms;
-        if (!mismatch && f->mismatch_ms) --f->mismatch_ms;
-        return f->mismatch_ms >= 40 ? IMU_MISMATCH : 0;
+        uint32_t epoch = (int32_t)(a->sample_us - b->sample_us) < 0 ? a->sample_us : b->sample_us;
+        V3 wa, wb, aa, ab;
+        bool aligned = at_epoch(a,epoch,&wa,&aa) && at_epoch(b,epoch,&wb,&ab);
+        if (!aligned) {
+            if (f->mismatch_ms < 100) ++f->mismatch_ms;
+            if (f->mismatch_ms >= 4) {
+                forget_attitude(f);
+                return IMU_MISMATCH;
+            }
+            return DEGRADED;
+        }
+        V3 delta = sub(wa,wb);
+        if (f->calibrated) {
+            f->rate_residual = add(f->rate_residual,mul(sub(delta,f->rate_residual),0.02f));
+            // Bound signed angle error, not just the number of consecutive bad samples.
+            f->disputed_angle = add(mul(f->disputed_angle,0.999f),mul(delta,0.0005f));
+            bool spike = mag2(delta) > 0.36f;
+            bool mismatch = spike || mag2(sub(aa,ab)) > 100.0f;
+            if (mismatch && f->mismatch_ms < 100) ++f->mismatch_ms;
+            if (!mismatch && f->mismatch_ms) --f->mismatch_ms;
+            if (mag2(delta) > 16 || mag2(f->rate_residual) > 0.0144f ||
+                mag2(f->disputed_angle) > 0.000625f || f->mismatch_ms >= 35) {
+                forget_attitude(f);
+                return IMU_MISMATCH;
+            }
+            if (mismatch) return DEGRADED; // never integrate a disputed spike
+        }
+        f->rate = mul(add(wa,wb),0.5f);
+        f->acc = mul(add(aa,ab),0.5f);
+        return 0;
     }
     const ImuState *u = a->usable ? a : b;
     f->rate = u->gyro;
@@ -201,7 +259,7 @@ static bool orientation(Flight *f, V3 gyro) {
     f->mean_acc = add(f->mean_acc, mul(sub(specific, f->mean_acc), CTRL_DT/0.24f));
     float len = sqrtf(mag2(f->mean_acc));
     bool flying = f->state == ARMED;
-    if (len > 8.2f && len < 11.4f && (!flying || f->now - f->armed_ms > 1800)) {
+    if (len > 8.2f && len < 11.4f && (!flying || (f->running && f->now - f->release_ms > 1800))) {
         V3 correction = cross(mul(f->mean_acc, 1.0f/len), vertical(q));
         if (!flying || mag2(correction) < 0.10f)
             gyro = add(gyro, mul(correction, flying ? 0.25f : 2.0f));
@@ -227,17 +285,56 @@ static void barometer(Flight *f, const Inputs *in) {
     const float p = in->pressure_pa;
     uint32_t gap = f->now - h->last_ms;
     if (gap > B3_BARO_TIMEOUT) h->fresh = false;
+    if (h->samples && f->calibrated) {
+        V3 up = vertical(f->q);
+        float dv = f->acc.x*up.x + f->acc.y*up.y + f->acc.z*up.z - B3_G;
+        h->inertial_dv += 0.001f * clamp(dv,-30,30);
+    }
     if (!in->new_pressure || !(p > 30000 && p < 120000)) return;
+    // A timed-out but still frozen pressure stream cannot start another acquisition.
+    if (h->unchanged >= 48 && p == h->previous_pa) {
+        h->fresh = false;
+        return;
+    }
     if (!h->samples || gap > B3_BARO_TIMEOUT) {
         // Pressure at the launch site, NOT terrain clearance. Capture a new datum
         // on start/reacquisition only, never while a hold is active.
-        *h = (Baro){.p0 = p, .last_ms = f->now, .samples = 1};
+        *h = (Baro){.p0 = p, .previous_pa = p, .check_ms = f->now,
+                    .last_ms = f->now, .samples = 1};
         return;
     }
     if (gap < 10) return;
     float dt = 0.001f * gap;
     float z = 44330.0f * (1.0f - powf(p / h->p0, 0.190295f));
-    if (fabsf(z - h->height) > 5.0f) return;
+    if (p == h->previous_pa) {
+        if (h->unchanged < 1000) ++h->unchanged;
+    } else h->unchanged = 0;
+    h->previous_pa = p;
+    // Allow the characterized synthetic beat ripple separately from plausible motion.
+    // No barometric-only gate can distinguish all slow port bias from true climb.
+    float residual = z - h->raw_height - h->climb*dt;
+    if (h->unchanged >= 48 || fabsf(residual) > 1.20f + 5.0f*dt ||
+        fabsf(z-h->height) > 2.3f + 4.0f*dt) {
+        h->fresh = false;
+        h->samples = 0;
+        return;
+    }
+    h->raw_height = z;
+    if (f->now - h->check_ms >= 500u) {
+        float span = (f->now - h->check_ms)*0.001f;
+        float predicted = h->checkpoint_height + span*(h->checkpoint_climb + 0.5f*h->inertial_dv);
+        bool suspect = fabsf(h->height - predicted) > 0.80f;
+        h->inconsistent = suspect ? h->inconsistent + 1 : 0;
+        h->checkpoint_height = h->height;
+        h->checkpoint_climb = h->climb;
+        h->check_ms = f->now;
+        h->inertial_dv = 0;
+        if (h->inconsistent >= 2) {
+            h->fresh = false;
+            h->samples = 0;
+            return;
+        }
+    }
     // Two real poles below the slowest wingbeat. Differentiating *after* filtering
     // keeps the 32 Hz sampler's pressure pulses out of the climb feedback.
     h->stage = lowpass(h->stage, z, 0.10f, dt);
@@ -250,11 +347,12 @@ static void barometer(Flight *f, const Inputs *in) {
 }
 
 // Hysteretic cycle detector on vertical specific force. This is NOT a tachometer.
-// It can request a protective stop, never an increase in throttle.
+// Advisory only. A second harmonic cannot safely be used as a tachometer.
 static void measure_beat(Flight *f) {
     Wingbeat *b = &f->beat;
     if (f->out.hz < 3.5f) {
         *b = (Wingbeat){0};
+        f->beat_warning = false;
         return;
     }
     b->filtered = lowpass(b->filtered, f->acc.z - f->mean_acc.z, 0.016f, CTRL_DT);
@@ -268,13 +366,14 @@ static void measure_beat(Flight *f) {
         b->negative = false;
         b->last_ms = f->now;
         float hz = 1000.0f/period;
-        // Ignore isolated short cycles and likely second harmonics at cruise.
-        // Independent of the notch estimate; still requires external RPM checks.
-        if (f->out.hz >= 7.5f && hz > B3_MAX_HZ) {
-            if (++b->fast_cycles >= 4) f->flags |= FAST_BEAT;
+        // Reject harmonics and subharmonics instead of publishing a held speed.
+        if (hz > B3_MAX_HZ) {
+            if (b->fast_cycles < 255) ++b->fast_cycles;
+            if (b->fast_cycles >= 4) f->beat_warning = true;
         } else b->fast_cycles = 0;
-        if (hz >= 3.0f && hz <= 13.0f && fabsf(hz - f->out.hz) < 2.5f)
+        if (hz >= 3.0f && hz <= B3_MAX_HZ && fabsf(hz - f->out.hz) < 1.25f)
             b->hz = b->hz > 0 ? b->hz + 0.35f*(hz - b->hz) : hz;
+        else b->hz = 0;
     }
 }
 
@@ -330,7 +429,7 @@ static float height_loop(Flight *f, float pitch_stick) {
     float feed = 2.7f*f->climb_ref;
     return B3_TRIM_HZ + pid(feed, 1.5f*g, 0.15f*g, 2.0f*g, f->height_ref - b->height,
                              b->climb - f->climb_ref, &f->height_i, 3, B3_MIN_RUN_HZ - B3_TRIM_HZ,
-                             fminf(3 + feed, B3_MAX_HZ - B3_TRIM_HZ));
+                             fminf(3 + feed, f->achievable_hz - B3_TRIM_HZ));
 }
 
 uint16_t servo_pulse(const Config *c, unsigned side, float deflection) {
@@ -341,8 +440,7 @@ uint16_t servo_pulse(const Config *c, unsigned side, float deflection) {
     return (uint16_t)(center + (reverse ? -span : span)*ratio + 0.5f);
 }
 
-static uint16_t motor_pulse(const Flight *f, float hz) {
-    if (hz <= 0 || !(f->battery_v >= 9.0f)) return B3_MIN_PWM;
+static float motor_volts(const Flight *f, float hz) {
     // Model the mean winding voltage as back-EMF + friction + load. Ramp the
     // friction term in from zero; load_mv is extra IR drop at trim. Quadratic
     // load is a local fit, not a current or RPM measurement. Keep the previous
@@ -350,7 +448,25 @@ static uint16_t motor_pulse(const Flight *f, float hz) {
     const float ratio = hz / B3_TRIM_HZ;
     const float friction = B3_MOTOR_OHM * B3_MOTOR_IDLE_A * fminf(hz / B3_MIN_RUN_HZ, 1.0f);
     const float drop = friction + f->cfg.load_mv * 0.001f * ratio * ratio;
-    const float volts = B3_V_PER_HZ * hz + fminf(drop, B3_MOTOR_OHM * B3_MOTOR_LIMIT_A);
+    return B3_V_PER_HZ * hz + fminf(drop, B3_MOTOR_OHM * B3_MOTOR_LIMIT_A);
+}
+
+static float achievable(const Flight *f) {
+    // Monotone inversion of the same map used for PWM. Not a measured speed.
+    float available = fminf(B3_V_PER_HZ*B3_NOLOAD_CAP_HZ,
+                            f->battery_v*(f->cfg.esc_max_us - B3_MIN_PWM)*0.001f);
+    float lo = 0, hi = B3_MAX_HZ;
+    for (unsigned j = 0; j < 14; ++j) {
+        float mid = 0.5f*(hi+lo);
+        if (motor_volts(f,mid) <= available) lo = mid;
+        else hi = mid;
+    }
+    return lo;
+}
+
+static uint16_t motor_pulse(const Flight *f, float hz) {
+    if (hz <= 0 || !(f->battery_v >= 9.0f)) return B3_MIN_PWM;
+    const float volts = motor_volts(f,hz);
     const float limited = fminf(volts, B3_V_PER_HZ * B3_NOLOAD_CAP_HZ);
     const float demand = B3_MIN_PWM + 1000.0f * limited / f->battery_v;
     return (uint16_t)clamp(demand, B3_MIN_PWM, f->cfg.esc_max_us);
@@ -361,9 +477,15 @@ static void control(Flight *f) {
     const float roll_s = stick(ch[0]), pitch_s = stick(ch[1]);
     float throttle = clamp((ch[2] - 250.0f)/1562.0f, 0, 1);
     Mode requested = ch[5] < 600 ? MANUAL : ch[5] < 1400 ? STABILIZE : ALTITUDE;
+    if (!f->running && throttle > 0) {
+        // First demand is the only available launch proxy; it is NOT a release sensor.
+        f->running = true;
+        f->release_ms = f->now;
+    }
+    f->achievable_hz = achievable(f);
     if (requested != ALTITUDE) f->hold_blocked = false;
     if (requested == ALTITUDE &&
-        (!f->baro.fresh || throttle <= 0 || f->out.hz < B3_MIN_RUN_HZ || f->hold_blocked)) {
+        (!f->baro.fresh || f->achievable_hz < B3_TRIM_HZ + 0.25f || throttle <= 0 || f->out.hz < B3_MIN_RUN_HZ || f->hold_blocked)) {
         f->hold_blocked = true; // require a new switch edge after loss, even if pressure returns
         requested = STABILIZE;
     }
@@ -371,6 +493,8 @@ static void control(Flight *f) {
         f->height_ref = f->baro.height;
         f->height_i = clamp(f->out.hz - B3_TRIM_HZ, -1.0f, 1.0f);
     }
+    // The slew limiter below starts from last achievable output, not the uncapped request.
+    f->takeover = requested == STABILIZE && f->hold_blocked && throttle > 0;
     f->mode = requested;
     float hz = 0;
     if (f->mode == ALTITUDE) {
@@ -388,11 +512,8 @@ static void control(Flight *f) {
         elevator = clamp(trim + pitch_s*0.35f, -0.35f, 0.35f);
         roll = roll_s*0.17f;
     } else {
-        // There is no airspeed sensor. GPS assist is off by default; if selected,
-        // use only a limited trim offset, not the simulator's perfect airspeed.
+        // Ground speed cannot substitute for airspeed in wind. GPS trim is disabled.
         float correction = 0;
-        if (f->cfg.gps_assist && f->nav.fix && f->nav.speed_ms > 0.5f*B3_DESIGN_MPS)
-            correction = clamp((f->nav.speed_ms - B3_DESIGN_MPS)*0.05f, -0.065f, 0.065f);
         // Share the climb transient with pitch. A thrust-only hold and an
         // absolute pitch target can accelerate into a dive on this airframe.
         if (f->mode == ALTITUDE) {
@@ -414,6 +535,11 @@ static void control(Flight *f) {
         roll = pid(0, r, 0.13f*r, 0.1f*r, f->roll_ref - f->roll_filtered,
                    f->roll_rate, &f->roll_i, 0.1f, -0.17f, 0.17f);
     }
+    if (!f->running && f->mode != MANUAL) {
+        f->pitch_i = f->roll_i = 0;
+        elevator = trim;
+        roll = 0;
+    }
     if (!isfinite(elevator) || !isfinite(roll) || !isfinite(hz)) {
         f->flags |= BAD_MATH;
         return;
@@ -424,7 +550,9 @@ static void control(Flight *f) {
     out->right_rad = slew(out->right_rad, clamp(elevator + roll, -B3_THROW, B3_THROW), B3_SERVO_SLEW*CTRL_DT);
     out->left_us = servo_pulse(&f->cfg, 0, out->left_rad);
     out->right_us = servo_pulse(&f->cfg, 1, out->right_rad);
-    out->hz = hz > 0 ? slew(out->hz, clamp(hz, 0, B3_MAX_HZ), B3_BEAT_SLEW*CTRL_DT) : 0;
+    f->requested_hz = hz;
+    f->limited = hz > f->achievable_hz;
+    out->hz = hz > 0 ? fminf(f->achievable_hz, slew(out->hz, hz, B3_BEAT_SLEW*CTRL_DT)) : 0;
     out->esc_us = motor_pulse(f, out->hz);
 }
 
@@ -434,6 +562,8 @@ static void parked(Flight *f) {
     f->pitch_i = f->roll_i = f->height_i = f->climb_ref = f->speed_trim = 0;
     f->mode = STABILIZE;
     f->hold_blocked = f->climbing = false;
+    f->running = f->limited = f->takeover = f->beat_warning = false;
+    f->requested_hz = f->achievable_hz = 0;
 }
 
 void flight_init(Flight *f, const Config *config) {
@@ -457,13 +587,14 @@ static uint16_t health(Flight *f, const Inputs *in) {
     if (f->now - f->nav.fix_ms > B3_NAV_TIMEOUT) f->nav.fix = false;
     if (f->now - f->nav.height_ms > B3_NAV_TIMEOUT) f->nav.has_height = false;
     if (!f->nav.fix) flags |= NO_FIX;
+    if (f->beat_warning) flags |= FAST_BEAT;
     if (!f->baro.fresh) flags |= NO_HEIGHT;
     if (!(bat >= 9.0f && bat <= 12.9f)) flags |= BAD_BAT;
     if (!(rail >= 4.0f && rail <= 5.6f)) flags |= BAD_RAIL;
     if (bat < 9.9f) {
         if (f->bat_bad_ms < 200) ++f->bat_bad_ms;
     } else f->bat_bad_ms = 0;
-    if (rail < 4.55f) {
+    if (rail < 4.80f) {
         if (f->rail_bad_ms < 30) ++f->rail_bad_ms;
     } else f->rail_bad_ms = 0;
     if (f->bat_bad_ms >= 200) flags |= BAD_BAT;
@@ -484,7 +615,7 @@ static void trip(Flight *f) {
 
 static void arm_logic(Flight *f) {
     const uint16_t fatal = BAD_RC | BAD_BAT | BAD_RAIL | BAD_IMU | IMU_MISMATCH |
-                           OVERRUN | LOCKED | BAD_MATH | FAST_BEAT;
+                           OVERRUN | LOCKED | BAD_MATH;
     bool low = f->rc.ch[4] < 600, high = f->rc.ch[4] > 1400;
     if (f->state == ARMED) {
         if (f->flags & fatal) {
@@ -496,8 +627,10 @@ static void arm_logic(Flight *f) {
         return;
     }
     // No automatic re-arm after USB removal, reboot, link recovery or sensor recovery.
-    bool good = f->calibrated && !(f->flags & (fatal | DEGRADED | LOW_BAT)) &&
-                f->mismatch_ms == 0 && f->rail_v >= 4.75f && f->rail_v <= 5.4f &&
+    V3 up = vertical(f->q);
+    bool upright = f->acc.z > 8.3f && mag2(sub(f->acc,mul(up,B3_G))) < 2.25f;
+    bool good = upright && f->calibrated && !(f->flags & (fatal | DEGRADED | LOW_BAT)) &&
+                f->mismatch_ms == 0 && f->rail_v >= 4.80f && f->rail_v <= 5.4f &&
                 f->rc.ch[2] < 230 && f->rc.ch[5] < 1400 && mag2(f->rate) < 0.25f &&
                 fabsf(f->pitch) < 0.60f && fabsf(f->roll) < 0.60f;
     if (good && low) {
@@ -524,12 +657,15 @@ void flight_tick(Flight *f, const Inputs *in, uint32_t ms) {
     f->flags |= sense(f, in);
     f->started = true;
     f->prev_ms = ms;
+    V3 sample_acc = f->acc;
     f->phase = !f->phase;
     if (!f->phase && f->calibrated && !(f->flags & BAD_IMU)) {
         V3 rate = mul(add(f->last_rate, f->rate), 0.5f);
+        f->acc = mul(add(f->last_acc,sample_acc),0.5f);
         if (!orientation(f, rate)) f->flags |= BAD_MATH;
         else measurements(f, rate);
     }
+    f->last_acc = f->acc = sample_acc;
     f->last_rate = f->rate;
     arm_logic(f);
     if (f->state == ARMED) {

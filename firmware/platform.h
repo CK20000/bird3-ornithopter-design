@@ -33,6 +33,8 @@ bool store_erase_logs(uint32_t now);
 bool store_read(uint32_t index, LogRecord *record);
 bool store_fault(void);
 bool store_loaded(void);
+bool store_recovery(void);
+bool store_approved(void);
 bool store_busy(void);
 bool store_full(void);
 uint32_t store_count(void);
@@ -43,15 +45,16 @@ uint32_t millis(void);
 void delay_us(uint32_t us);
 void platform_init(void);
 void start_clock(const Config *cfg);
-void apply_outputs(const Outputs *out);
+bool apply_outputs(const Outputs *out, uint32_t release);
 bool deadline_fault(void);
+uint32_t drdy_time(unsigned unit);
 bool usb_power(void);
 bool drdy_poll(uint16_t hz[2]);
 void read_supply(Inputs *in, const Config *cfg);
 void read_radios(Flight *f, uint32_t now);
 void send_status(const Flight *f);
 void indicate(const Flight *f);
-void kick_watchdog(void);
+void kick_watchdog(uint32_t release);
 
 typedef enum { CHIP_ICM, CHIP_BMI, CHIP_NOR } Chip;
 bool spi_io(Chip chip, const uint8_t *prefix, unsigned prefix_size,

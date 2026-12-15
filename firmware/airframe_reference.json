@@ -1,23 +1,23 @@
 {
  "format": "ornithopter-airframe/1",
  "name": "bird3",
- "description": "v3 ornithopter: bird2's wing and tail planforms (CAD wings: carbon spar, root rib and one diagonal, five printed 4 % aerofoil ribs, sewn ripstop sail, two-point root; CAD elevons) on the v3 mechanism concept A iteration 5 (dual crank, transverse gearbox, four-bar per wing; bought motor and pinion, wire-EDM gears, bearings and built-up cranks) (cad/bird3_flapping_mechanism.FCStd), motor Hacker A10-9L, shoulders at y = +-22 mm, centric crank-rocker (stroke -16..+24 deg, equal down/up time), gear ratio 20.1167, Ti torsion-bar hinge springs 2.06 N m/rad relaxed at -16 deg, frame kit: carbon longerons, carbon rods and tubes, PA12 connectors, TPU head and harness (front arch, tail boom), a carbon avionics tray under the gearbox (tools/hinge_frame.py, cad/bird3_airframe.FCStd group FrameKit), uncovered, 3S 1300 mAh battery at x = 92.2 mm.  Mass 421.0 g, centre of gravity x = 57.5 mm.  Built by tools/make_bird3_airframes.py; trims by tools/compare_v2_v3.py --write-trims (design speed 9.5 m/s).",
+ "description": "V4 A3 / open frame, keyway fit study, relieved tail hub, 4% mean-line couple and absolute spar datum. HOLD: numerical model only. No onboard calibration or physical release.",
  "links": [
   {
    "name": "dummy",
-   "mass": 0.362842,
+   "mass": 0.362851,
    "com": [
-    0.066655,
-    0.022855,
-    0.000823
+    0.066662,
+    0.022852,
+    0.00082
    ],
    "inertia": {
-    "ixx": 0.000364391,
-    "iyy": 0.00187414,
-    "izz": 0.0016185,
-    "ixy": 1.81449e-06,
-    "ixz": 0.000263311,
-    "iyz": -7.27655e-07
+    "ixx": 0.000364392,
+    "iyy": 0.00187349,
+    "izz": 0.00161783,
+    "ixy": 1.82329e-06,
+    "ixz": 0.000263261,
+    "iyz": -7.42909e-07
    }
   },
   {
@@ -47,19 +47,19 @@
     "velocity": 80,
     "damping": 0.001
    },
-   "mass": 0.024125,
+   "mass": 0.024411,
    "com": [
-    0.055484,
-    0.021561,
-    -0.197333
+    0.054319149292360425,
+    0.0016245384043599325,
+    -0.19637166617559457
    ],
    "inertia": {
-    "ixx": 0.000532406,
-    "iyy": 0.000596674,
-    "izz": 7.55914e-05,
-    "ixy": -6.37281e-06,
-    "ixz": 7.50416e-05,
-    "iyz": 5.34479e-05
+    "ixx": 0.0005417602596991986,
+    "ixy": 1.1458683797026713e-06,
+    "ixz": 8.041182737406417e-05,
+    "iyy": 0.0006142477425971931,
+    "iyz": 4.1307887304375394e-07,
+    "izz": 7.296503542539781e-05
    },
    "_mass_source": "CAD WT_WingL (results/generative/wings_tail/mass_properties.json)"
   },
@@ -90,19 +90,19 @@
     "velocity": 80,
     "damping": 0.001
    },
-   "mass": 0.024125,
+   "mass": 0.024411,
    "com": [
-    -0.053518,
-    0.02156,
-    0.197333
+    -0.05468269895501638,
+    0.001624946160022036,
+    0.19637157779031889
    ],
    "inertia": {
-    "ixx": 0.000532407,
-    "iyy": 0.000596674,
-    "izz": 7.55904e-05,
-    "ixy": -6.37289e-06,
-    "ixz": -7.50381e-05,
-    "iyz": -5.34485e-05
+    "ixx": 0.0005417612608589503,
+    "ixy": 1.1447948811523747e-06,
+    "ixz": -8.040860789426332e-05,
+    "iyy": 0.0006142478529234825,
+    "iyz": -4.1760211231713874e-07,
+    "izz": 7.296393381230431e-05
    },
    "_mass_source": "CAD WT_WingR (results/generative/wings_tail/mass_properties.json)"
   },
@@ -202,25 +202,25 @@
    "partner": "right_wing",
    "planform": {
     "root": [
-     0,
-     9.4e-05,
-     0
+     0.0,
+     9.352522094427938e-05,
+     -9.435732474149695e-06
     ],
     "span_axis": [
-     0,
-     0.10037647805071487,
-     -0.9949495276917992
+     0.0,
+     -3.673205103129627e-06,
+     -0.9999999999932536
     ],
     "span_length": 0.550101271237089,
     "chord_axis": [
-     1,
-     0,
-     0
+     1.0,
+     0.0,
+     0.0
     ],
     "normal_axis": [
-     0,
-     0.9949495276917992,
-     0.10037647805071487
+     0.0,
+     0.9999999999932536,
+     -3.673205103132199e-06
     ],
     "stations": [
      [
@@ -407,7 +407,8 @@
     "cd0": 0.022,
     "cn_separated": 1.8,
     "suction_efficiency": 0.6,
-    "_source": "4 % cambered ribs (CAD wing), tools/wing_study.py 'cambered plate 4 %'"
+    "_source": "4 % cambered ribs (CAD wing), tools/wing_study.py 'cambered plate 4 %'",
+    "built_in_camber": 0.04
    },
    "aspect_ratio": 8.7,
    "twist": {
@@ -429,7 +430,8 @@
     "rate_1": 0.27
    },
    "added_mass_factor": 1,
-   "legacy_downwash": false
+   "legacy_downwash": false,
+   "_datum": "Four-bar output is absolute: horizontal spar at joint zero"
   },
   {
    "name": "right_wing",
@@ -439,25 +441,25 @@
    "partner": "left_wing",
    "planform": {
     "root": [
-     0,
-     9.4e-05,
-     0
+     -6.272209481407773e-11,
+     9.352529026053559e-05,
+     9.435045398864464e-06
     ],
     "span_axis": [
-     0,
-     0.10037647805071487,
-     0.9949495276917992
+     6.672590384727281e-07,
+     3.6732097743828105e-06,
+     0.9999999999930312
     ],
     "span_length": 0.550101271237089,
     "chord_axis": [
-     1,
-     0,
-     0
+     0.9999999999995053,
+     7.379580380660098e-07,
+     -6.672617491517268e-07
     ],
     "normal_axis": [
-     0,
-     0.9949495276917992,
-     -0.10037647805071487
+     -7.379604890532463e-07,
+     0.9999999999929815,
+     -3.673209281974244e-06
     ],
     "stations": [
      [
@@ -644,7 +646,8 @@
     "cd0": 0.022,
     "cn_separated": 1.8,
     "suction_efficiency": 0.6,
-    "_source": "4 % cambered ribs (CAD wing), tools/wing_study.py 'cambered plate 4 %'"
+    "_source": "4 % cambered ribs (CAD wing), tools/wing_study.py 'cambered plate 4 %'",
+    "built_in_camber": 0.04
    },
    "aspect_ratio": 8.7,
    "twist": {
@@ -666,7 +669,8 @@
     "rate_1": 0.27
    },
    "added_mass_factor": 1,
-   "legacy_downwash": false
+   "legacy_downwash": false,
+   "_datum": "Four-bar output is absolute: horizontal spar at joint zero"
   },
   {
    "name": "left_tail",
@@ -1185,7 +1189,7 @@
    "gear_ratio": 20.1167,
    "gear_efficiency": 0.85,
    "current_limit": 7.5,
-   "_source": "Hacker A10-9L (97100009); gears: docs/mechanism_v3.md"
+   "_source": "Hacker A10-9L (97100009); gears: cad/bird3_mechanism.json"
   },
   "linkage": {
    "coupling_stiffness": 150,
@@ -1258,7 +1262,7 @@
    "correction_min": -5,
    "correction_max": 3,
    "integral_limit": 3,
-   "trim_frequency": 5.925,
+   "trim_frequency": 6.565,
    "filter_time": 0.15,
    "climb_rate_up": 0.8,
    "climb_rate_down": 0.8,
@@ -1273,8 +1277,8 @@
    "kd": 0.06,
    "max_deflection": 0.35,
    "integral_limit": 0.3,
-   "trim_setpoint": 0.03592969704740566,
-   "trim_deflection": -0.011519173063162575,
+   "trim_setpoint": 0.06265732014659643,
+   "trim_deflection": 0.16528268016386302,
    "speed_reference": 9.5,
    "speed_gain": 0.05,
    "speed_range": 0.25,
@@ -1301,7 +1305,7 @@
    0,
    2
   ],
-  "start_pitch_up": 0.03592969704740566,
+  "start_pitch_up": 0.06265732014659643,
   "start_heading": 0,
   "launch_speed": 9.5,
   "launch_duration": 1,
@@ -1323,7 +1327,10 @@
   "wake": {
    "enabled": true,
    "wake_core_chord_fraction": 0.3,
-   "max_induced_speed": 3.0
+   "max_induced_speed": 3.0,
+   "merge_root_distance": 0.001,
+   "newton_iterations": 6,
+   "far_update_sheddings": 1
   },
   "dynamic_stall": true,
   "pitch_rate_effects": true
@@ -1335,8 +1342,9 @@
    106.0
   ],
   "target_cg_x_mm": 57.5,
-  "cg_x_mm": 57.51,
-  "mass_g": 421.046,
+  "cg_x_mm": 57.38,
+  "mass_g": 421.627,
   "camera_g": 0.0
- }
+ },
+ "_trim_status": "v4 A3 simulation candidate after 30 s check. Not hardware calibration. See v4 assessment for sensitivity."
 }

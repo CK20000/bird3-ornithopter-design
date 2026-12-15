@@ -32,6 +32,8 @@ and an illustrated manufacturing and assembly guide.
 - [Cost workbook](docs/bird3_cost_LK.xlsx): quantities, prices, sources and dates behind the estimates.
 - [Design record](docs/mechanism_v3.md): why the mechanism looks the way it does, every part, what was checked.
 - [Structure report](docs/structure_report.md): connector FEA, frame load paths and vibration modes.
+- [Engineering report (PDF)](docs/bird3_engineering_report.pdf) · [web edition](docs/bird3_engineering_report.html): the full design review, including the fixes made after the 17-part expert review.
+- [Wiring](docs/wiring.md): harness routes and connections.
 - [Flight-controller specification](docs/flight_controller_spec.md) · [PCB](pcb/README.md) · [firmware](firmware/README.md).
 
 ## What was checked (in software)

@@ -1,6 +1,6 @@
 # Patent pre-screen (not legal advice)
 
-The designer asked whether the wing-tilt mechanisms near the wing root seen on Festo's birds are covered by patents,
+The owner asked whether the wing-tilt mechanisms near the wing root seen on Festo's birds are covered by patents,
 because v3 is to be published as open source.  This is an engineer's first look at the public record, made to steer
 the design away from obvious conflicts.  **It is not a freedom-to-operate opinion.**  Before selling kits or
 hardware, have a patent attorney check the countries concerned.

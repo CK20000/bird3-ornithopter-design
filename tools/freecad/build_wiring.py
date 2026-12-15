@@ -1,6 +1,6 @@
 # FreeCAD macro: the wiring harness of bird3 in cad/bird3_airframe.FCStd (group "Wiring").
 #
-#     exec(open(r"tools/freecad/build_wiring.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/build_wiring.py").read())
 #     build_wiring(App.getDocument("bird3_airframe"))
 #
 # Run after tools/freecad/build_frame_kit.py (it writes results/generative/frame_kit/ports.json: where the wires
@@ -47,7 +47,7 @@ import sys
 import FreeCAD as App
 import Part
 
-ROOT = "C:/bird3-ornithopter-design"
+ROOT = "D:/vector/ornithopter-v4/ornithopter-v3"
 if ROOT + "/tools/freecad" not in sys.path:
     sys.path.insert(0, ROOT + "/tools/freecad")
 import avionics  # noqa: E402
@@ -590,7 +590,7 @@ def harness(doc, strict=True, battery_x=None):
                 points.append(V(x + sense * half_width * math.sin(t), rail.y + lift * math.cos(angle),
                                 rail.z + lift * math.sin(angle)))
             curve = Part.BSplineCurve()
-            curve.interpolate(Points=points)             # end tangents as constraints make it wiggle (development log 21)
+            curve.interpolate(Points=points)             # end tangents as constraints make it wiggle (FAILURES.md 21)
             return curve.toShape()
 
         edges.append(turn(x_rear_turn, lanes[0], lanes[1], -1.0))                                          # turn, aft end
@@ -830,6 +830,7 @@ def remove_wiring(doc):
 
 
 def build_wiring(doc, report=print):
+    raise RuntimeError("V4 loom HOLD: old 2.2 mm signal path is an invalid fit reference, not a cable to regenerate")
     h = harness(doc)                             # first: nothing is removed when a centreline is refused
     remove_wiring(doc)
     group = doc.addObject("App::DocumentObjectGroup", "Wiring")

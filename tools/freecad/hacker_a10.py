@@ -1,6 +1,6 @@
 # FreeCAD macro: the flapping motor of bird3 and bird3b as the bought part it is - Hacker A10-9L (part 97100009).
 #
-#     exec(open(r"tools/freecad/hacker_a10.py").read())
+#     exec(open(r"D:/vector/ornithopter-v4/ornithopter-v3/tools/freecad/hacker_a10.py").read())
 #     stator, rotor = hacker_a10_shapes(shaft_free=7.5)
 #
 # Outrunner, 12 poles, kv 1700 rpm/V, 20 g, 2-3 LiPo cells, 75 W for 15 s.  Two solids in the motor's own frame:

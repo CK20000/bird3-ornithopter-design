@@ -1,18 +1,36 @@
+# Bird3 A3 v4 • locked bench source only
+
+**HOLD.** No physical commissioning, flashing or connected propulsion. The image still drives PWM at minimum and centred outputs. Treat every signal as live; remove motor energy physically and unload the linkages. Never infer a safe state from a disconnected USB cable or a stationary crank.
+
+Use this tree only. The historical simulator-bundled build deliberately refuses compilation. The source targets the layout-B4 board, schematic 0.1 and the current 421.627 g A3 simulation candidate. Its approved-profile gate returns false; a readable fallback and a matching checksum are not flight approval. The console distinguishes recovery from approval. The first motor request is a launch proxy, not an independent separation detector. Before that request the stabilized integrators do not accumulate. Groundspeed trim is disabled. Overspeed from vibration is advisory, never a safety tachometer.
+
+| Snapshot | SHA-256 |
+|---|---|
+| [Airframe](airframe_reference.json) | `d1893f566d2b461b5f1301b47e22a584be07c65f3cc5d0bdfc970105aaa00106` |
+| [Active B4](../bird3-fc-pcb/bird3_fc-routed.kicad_pcb) | `e9ba5e1cc65daf671836ee08adf0c5a164c667fe2414e891829bfd41b127e29e` |
+| [Locked binary](build/A3-v4-e9ba5e1c-d1893f56-locked.bin) | `5648fc6dcb6a4f58b741c1b58893f25bb9b1a48e681a239aa282c7b0e3d4234d` |
+| [SIL record](build/A3-v4-SIL.csv) | `c4841bdda478633805ed28a224cd462f408a9756decda5a24f3b703b3ee640e3` |
+
+Run `python -B build.py pcb` and `python -B build.py test --trace` in this folder for host checks. The explicit `board` target checks PCB, model and host tests before building. No programming or provisioning is part of this workflow. Individual files in this folder are not a portable release without their sibling projects. See [verification](../verification/acceptance.md) and [gates](../HOLD.md).
+
+The previous controller documentation below is kept as a record only. Its tuning, commands, release permissions, binaries, pinout descriptions, nominal thresholds and claims cannot override the v4 sources or the hold.
+
+---
+
 # bird3 | STM32F405 flight controller
 
 **Prototype firmware. No physical board, actuators or aircraft have been tested.** The supplied image is for bench inspection: it cannot enter `ARMED`. It still sends minimum ESC pulses and servo center pulses. Disconnect the motor and unload the linkages before powering hardware.
 
 **Target:** bird3 concept A, iteration 5, 421.046 g with no camera, 3S pack at the 92.2 mm setting. Schematic 0.1 and PCB layout B (`bird3_fc-0.1-B`); aircraft wiring specification 0.2. The original 364 g tune is superseded.
 
-The default tests load `<simulator repository>/airframes\bird3\airframe.json`. This release was derived from SHA-256 `f01ab743587dc5ff97c470aab471a4210906184223085924a6c454f187cb10c9`. The firmware reference is a byte-for-byte snapshot of that same file, not a fallback selected by the build. Model checks compare the mass, trim, drive, servo limits and CG against the compiled parameters before any simulated flight.
+The default tests load `<simulator repo>\airframes\bird3\airframe.json`. This release was derived from SHA-256 `f01ab743587dc5ff97c470aab471a4210906184223085924a6c454f187cb10c9`. The firmware reference is a byte-for-byte snapshot of that same file, not a fallback selected by the build. Model checks compare the mass, trim, drive, servo limits and CG against the compiled parameters before any simulated flight.
 
 **Upgrade:** settings saved with the previous 364 g tune are not loaded. Record any measured calibration values before updating. Verify the new defaults with the motor disconnected, re-enter only applicable measured values, save and restart. The supplied bench image stays arming-locked even after that procedure.
 
 ## Deliverables and build
 
-- Bench binary: `firmware\build\bird3-locked.bin`, linked at `0x08000000`. No resident bootloader offset. SHA-256: `73890f7aada30b705f22c16bd450ab0cd8878fbd844e1c19298f232cd6b3e4ed`. `status` on its console answers `board=bird3_fc-0.1-B`.
-- Debug image with symbols: `firmware\build\bird3-locked.elf`.
-- Failure history: `firmware\development log`.
+- Bench binary: `firmware\build\A3-v4-e9ba5e1c-d1893f56-locked.bin`, linked at `0x08000000`. No resident bootloader offset. SHA-256: `5648fc6dcb6a4f58b741c1b58893f25bb9b1a48e681a239aa282c7b0e3d4234d`. `status` on its console answers `board=bird3_fc-0.1-B`.
+- Debug image with symbols: `firmware\build\A3-v4-e9ba5e1c-d1893f56-locked.elf`.
 
 Python 3.9+ with the standard library. Native tests need GCC/G++ with C11 and C++17; board builds need Arm GNU Toolchain with newlib-nano. From PowerShell:
 
@@ -37,7 +55,7 @@ A separate, explicit `--commissioned` build enables the **possibility** of RC ar
 | `firmware\pcb_reference.json` | SHA-256 of the three KiCad files of the last accepted comparison |
 | `firmware\airframe_reference.json` | Snapshot of the 421.046 g model used for this tune |
 | `firmware\docs\tuning-421g.csv` | Candidate parameters and outcomes from the tuning study |
-| `firmware\build\bird3-flights.csv` | Final host simulation traces, sampled at 50 Hz |
+| `firmware\build\A3-v4-SIL.csv` | Final host simulation traces, sampled at 50 Hz |
 | `firmware\docs\bird3-421g-flights.png` | Response plots from those traces |
 | `firmware\docs\imu_axes.py` | Draws `firmware\docs\imu_axes.png` from the KiCad board file and `board.h` (needs matplotlib) |
 | `firmware\build.py` | Board comparison, native tests, dependency integrity, board build, vector and size checks |

@@ -24,7 +24,7 @@ import numpy as np
 ROOT = Path(__file__).resolve().parents[1]
 PROBE = ROOT / "build/fea/probe"
 GMSH = r"D:\FreeCAD\bin\gmsh.exe"
-RUNTIME = ROOT / ".tools/gmsh_runtime"          # libomp140.x86_64.dll for gmsh.exe (development log 26)
+RUNTIME = ROOT / ".tools/gmsh_runtime"          # libomp140.x86_64.dll for gmsh.exe (FAILURES.md 26)
 GAUSS_A, GAUSS_B = 0.58541020, 0.13819660
 GAUSS = [(GAUSS_B, GAUSS_B, GAUSS_B), (GAUSS_A, GAUSS_B, GAUSS_B), (GAUSS_B, GAUSS_A, GAUSS_B), (GAUSS_B, GAUSS_B, GAUSS_A)]
 
